@@ -557,7 +557,65 @@ Rotate any secret immediately if it appears in logs, chat, or a commit.
 - Attribution page for CC BY-SA content (Stack Exchange) and data sources.
 - **Terms:** guides are provided as-is; check costs before paying anything.
 
-### B11.7 Backups & recovery
+### B11.7 Hardening additions (API misuse, fraud, CI, admin)
+
+**Honest baseline:** no system is unhackable. The goal is to make realistic attacks hard, make abuse pointless, detect it fast, and limit damage.
+
+**1. Stop people using HEX as a free AI proxy**
+- **Grounded-only answers make abuse pointless:** HEX refuses anything not covered by site content, so it's useless as a general chatbot.
+- **Turnstile → short session token:** first request passes Turnstile; the Worker verifies the token server-side (checks `success`, `hostname = helpinhex.me`, single use) and issues a short-lived HMAC-signed token (15 min, tied to session_hash). Every `/api/ask` call must carry a valid token. Scripts without a browser can't easily get one.
+- **Limits:** per-session (10/min, 100/day), per-endpoint max body size, max output tokens, global daily budget breaker (already in §B9.1).
+- **Origin/Referer check** on write endpoints (reject other origins). Not real security on its own, but blocks casual cross-site use.
+- **No streaming without a token**; no endpoint returns raw model output for arbitrary prompts.
+
+**2. Cloudflare edge settings (free)**
+- Enable **Bot Fight Mode** and the **free managed WAF rules**.
+- Use the free zone-level **rate limiting rule** on `/api/*` as a second layer behind the Worker binding.
+- **Cloudflare Access (Zero Trust free tier)** in front of any `/admin` pages — login required before the request even reaches the Worker.
+
+**3. Fake feedback & rating fraud** (protects the confidence score)
+- Count at most one "worked / didn't work" vote per step per session_hash per day.
+- Ignore steps with < 30 votes; cap any single day's influence on the score.
+- **Spike detection:** if votes on a step jump > 5× its daily average, freeze the score for that step and alert the owner.
+- Signed-in votes weigh more than anonymous ones (Phase 7+).
+- Reports are never published automatically; owner reviews them.
+
+**4. Anti-phishing & impersonation**
+- Site-wide statement: *"HEX never asks for your passwords, API keys, or payment details."*
+- DMARC `p=reject` (already) stops email spoofing of the domain.
+- Key safety coach redacts any pasted key and tells the user to revoke it.
+
+**5. No server-side fetching of user input (SSRF prevention)**
+- No endpoint ever fetches a URL supplied by a user. Scrapers fetch only URLs from the repo's own config/content.
+
+**6. Supabase hardening**
+- RLS **enabled on every table by default**; `anon` role gets **no insert/update/delete** on feedback/report/log tables (writes only via the Worker with the service key).
+- Expose only the `public` schema through the Data API; keep admin views in a separate schema.
+- Auth: only GitHub + Google providers enabled; **allowed redirect URLs** limited to `https://helpinhex.me/*` and preview domains (prevents open redirects); sensible JWT expiry.
+- API uses `Authorization: Bearer <JWT>` (not cookies) → CSRF doesn't apply. If cookies are ever used: `HttpOnly; Secure; SameSite=Lax` + CSRF token.
+
+**7. CI/CD & GitHub Actions security**
+- Workflow `permissions:` set to the minimum per job (read-only by default; `contents: write` only for the scraper commit job).
+- **Pin third-party actions to a commit SHA**, not a tag.
+- Never use `pull_request_target` with secrets; pull requests from forks get no secrets.
+- `npm ci` with committed lockfile; Dependabot alerts on; `npm audit --audit-level=high` fails CI.
+- Scraper output is **schema-validated and escaped** before it's committed or rendered (scraped data is untrusted).
+- Cloudflare API token (if used in CI) scoped to one account, Workers deploy only.
+
+**8. Detection & alerts**
+- Alert (email/Discord webhook) when: AI budget breaker trips, 429s spike, Turnstile failures spike, Supabase errors spike, uptime check fails.
+- Review Workers logs weekly during weekend study.
+
+**9. Security testing**
+- **OWASP ZAP baseline scan** (free) against the preview deploy in CI before major releases.
+- Headers check with Mozilla Observatory / securityheaders-style tools after each deploy change.
+- Manual abuse tests each phase: spam `/api/ask` without a token, replay a token, send oversized bodies, try reading another user's rows.
+
+**10. Disclosure & incident response**
+- Publish `/.well-known/security.txt` with a contact email for responsible disclosure.
+- Incident steps (in RUNBOOK): 1) contain (disable endpoint via feature flag in KV, rotate keys) 2) assess (logs) 3) fix 4) tell affected users if personal data was involved 5) write a short post-mortem.
+
+### B11.8 Backups & recovery
 - Content: Git is the backup.
 - DB: Supabase free has **no automatic backups** → weekly GitHub Action runs `pg_dump` of non-sensitive tables, **encrypted** (e.g., `age`) and stored as a private artifact with 30-day retention. Test a restore once per phase.
 - Runbook in `/docs/RUNBOOK.md`: site down, Supabase paused, AI budget exhausted, secret leaked, bad deploy (roll back to previous Worker version).
@@ -611,6 +669,65 @@ Tiers (use whichever brand you have access to; examples given):
 | **Tutor mode** | Parts **you** write: ask for hints and explanations only, never the full solution | Any tier, instructed "hints only" |
 
 Rule: if the fast tier gets something subtly wrong twice → move up a tier. Anything touching secrets, auth, or security for the first time → Deep tier, and you review it line by line.
+
+### Working rhythm
+
+- **Weekdays (5 days): build** with an AI coding assistant, one or two features per week.
+- **Weekends: study** what was built — explain it out loud, make one small change by hand, add a section to `docs/HOW-IT-WORKS.md`.
+- **Weekly gate:** next week's build starts only when last week's work can be explained (input → output → what breaks → why).
+
+### Git workflow (every session)
+
+Pushing to `main` deploys to the live site, so day-to-day work happens on branches.
+
+**Start of a session**
+```bash
+git checkout main
+git pull                                   # get the latest
+git checkout -b feat/short-name            # new branch per feature (or reuse yesterday's)
+```
+
+**During the session — commit after every change that works**
+```bash
+npm run build                              # (in /site) must pass before committing
+git status                                 # check: no .env, .dev.vars, keys, or big files
+git diff                                   # read what changed
+git add -A
+git commit -m "feat: add link checker scraper"   # small, specific message
+```
+Commit often: every working step, at least every ~30–60 minutes. Small commits make it easy to undo one mistake and to study the week later.
+
+**End of every session — always push (this is your backup and gives a preview URL)**
+```bash
+git push -u origin feat/short-name         # first push of a branch
+git push                                   # later pushes
+```
+
+**When a feature is done and CI is green**
+1. Open a Pull Request on GitHub → read the diff → check the preview deploy.
+2. Merge into `main` → production deploys automatically.
+3. Delete the branch.
+
+**Friday (before weekend study) — tag the week**
+```bash
+git checkout main && git pull
+git tag week-01 && git push origin week-01    # fixed snapshot to study
+```
+Compare weeks later with `git diff week-01 week-02 --stat`.
+
+**Commit message prefixes:** `feat:` new feature · `fix:` bug fix · `docs:` documentation · `content:` guide/data change · `chore:` cleanup/config · `test:` tests.
+
+**Rules for the AI assistant (paste into its instructions)**
+- Never commit secrets, `.env`, or `.dev.vars`; check `git status` before every commit.
+- Never `git push --force`, never push directly to `main`, never rewrite history.
+- Run the build (and tests, once they exist) before every commit; report the result honestly.
+- One feature per branch; small commits with clear messages.
+
+**If something goes wrong**
+- Undo uncommitted changes to a file: `git restore <file>`
+- Undo the last commit but keep the changes: `git reset --soft HEAD~1`
+- Bad deploy on `main`: revert the merge (`git revert <commit>`) and push, or roll back to the previous version in the Cloudflare dashboard.
+- Secret committed by mistake: **rotate the secret immediately** (removing it from Git is not enough), then clean history with help.
 
 ### Phase overview
 
@@ -802,6 +919,7 @@ Community re-tests & contributor PRs, workshop mode, embeddable widget, Hinglish
 - [ ] Worker static assets deploy; custom domain; HTTPS only; TLS ≥ 1.2; HSTS
 - [ ] Cache rules per §B3.3; compression on (default)
 - [ ] Preview deploys per branch; production on `main` only; one-click rollback known
+- [ ] Git routine followed: feature branches, frequent commits, push every session, weekly tags
 
 **Backend**
 - [ ] API validation, error format, request IDs
@@ -815,6 +933,13 @@ Community re-tests & contributor PRs, workshop mode, embeddable widget, Hinglish
 - [ ] XSS audit of all `set:html`; sanitized Markdown
 - [ ] AI guardrails + budget breaker
 - [ ] 2FA on GitHub, Cloudflare, Supabase, registrar, OpenRouter
+- [ ] Turnstile → signed session token on `/api/ask`; Origin check on writes
+- [ ] Bot Fight Mode, free WAF rules, zone rate-limit rule on `/api/*`
+- [ ] Cloudflare Access in front of `/admin`
+- [ ] Vote-fraud limits + spike detection on feedback
+- [ ] Actions pinned to SHAs, minimal permissions, no secrets for fork PRs
+- [ ] Supabase: anon has no write grants; redirect URLs locked; only `public` schema exposed
+- [ ] Alerts on budget/429/Turnstile/DB spikes; `security.txt` published; ZAP baseline scan passed
 
 **Frontend & UX**
 - [ ] Mobile-first, low-data mode, reduced motion
