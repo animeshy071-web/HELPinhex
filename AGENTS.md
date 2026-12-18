@@ -33,6 +33,14 @@ After every change, say in plain words:
 
 Tasks marked **"You write"** in the plan belong to the owner: the Bobby 404 page, `docs/HOW-IT-WORKS.md`, the content validator in `load.ts`, the link checker, BM25 search, the ML notebooks, and the hidden easter egg. For these, explain and give hints only. Never write the solution.
 
+## 6. Git (from the plan's "Git workflow")
+
+- Never commit secrets, `.env`, or `.dev.vars`. Check `git status` before every commit.
+- Never `git push --force`, never push directly to `main`, never rewrite history.
+- Run the build (and tests, once they exist) before every commit, and report the result honestly.
+- One feature per branch. Small commits with clear messages.
+- Commit prefixes: `feat:` new feature · `fix:` bug fix · `docs:` documentation · `content:` guide/data change · `chore:` cleanup/config · `test:` tests.
+
 ## Other rules from the plan
 
 - **Design comes last (Phase 9).** Until then the current Astro UI stays as a working shell. Build features as data + API first.
