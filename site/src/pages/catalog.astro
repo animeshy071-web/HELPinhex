@@ -28,7 +28,7 @@ const byCategory = [...new Set(tools.map((t) => t.category))];
 
       <div class="section-head mt-3">
         <h2>Model families</h2>
-        <span class="muted small">{models.length} families · live prices arrive with the Phase 2 feed</span>
+        <span class="muted small">{models.length} families</span>
       </div>
       <div class="grid">
         {models.map((m) => <ModelCard model={m} />)}

@@ -14,8 +14,8 @@ const terms = getTerms();
 const livePrice = getPriceForFamily(model.family);
 const priceLine = livePrice
   ? livePrice.free
-    ? 'free via OpenRouter right now'
-    : `~$${livePrice.promptPerM} in / ~$${livePrice.completionPerM} out per 1M tokens (live from OpenRouter)`
+    ? 'free via OpenRouter'
+    : `~$${livePrice.promptPerM} in / ~$${livePrice.completionPerM} out per 1M tokens (from OpenRouter)`
   : null;
 ---
 

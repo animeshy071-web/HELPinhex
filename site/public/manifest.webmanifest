@@ -1,7 +1,7 @@
 {
   "name": "HELPinhex",
   "short_name": "HELPinhex",
-  "description": "A living map of tech — everything new caught daily, everything old explained, a path for every beginner.",
+  "description": "A map of tech for beginners — tools, models and terms explained, with a path to follow.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0e16",

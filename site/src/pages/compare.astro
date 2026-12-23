@@ -9,14 +9,14 @@ const rows = models.map((m) => ({ m, price: getPriceForFamily(m.family) }));
 const fmt = (n: number | null) => (n === null ? '—' : `$${n}`);
 ---
 
-<Base title="Compare — every model family, honestly · HELPinhex" description="Model comparison with live prices from the daily OpenRouter feed: free tier, price per million tokens, context, best use.">
+<Base title="Compare — every model family, honestly · HELPinhex" description="Model comparison with prices from OpenRouter: free tier, price per million tokens, context, best use.">
   <section class="section">
     <div class="container">
       <h1 style="font-size:2.2rem">Compare</h1>
       <p class="muted">
-        One honest table instead of hype. Prices come live from the daily OpenRouter feed
+        One honest table instead of hype. Prices come from OpenRouter
         {feed ? `(last catch: ${new Date(feed.fetchedAt).toLocaleDateString()})` : ''}
-        — if a number looks stale, it tells you so.
+        — check openrouter.ai before you pay for anything.
       </p>
 
       <div class="card mt-2" style="overflow-x:auto">

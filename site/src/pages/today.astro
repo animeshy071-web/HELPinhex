@@ -26,13 +26,13 @@ const gh = bySource('github');
 const hn = bySource('hackernews');
 ---
 
-<Base title={`Today — ${today} · HELPinhex`} description="Your daily briefing: what's new in AI, one tip, one deadline. Caught and explained fresh every day.">
+<Base title={`Today — ${today} · HELPinhex`} description="New AI launches and repos from our last scrape, one tip, and events.">
   <section class="section">
     <div class="container">
       <div class="section-head">
         <h1 style="font-size:2.2rem">Today</h1>
         <div>
-          {fetched && <Badge tone="accent">freshness engine: last catch {fetched}</Badge>}
+          {fetched && <Badge tone="accent">last catch: {fetched}</Badge>}
         </div>
       </div>
 
@@ -43,7 +43,7 @@ const hn = bySource('hackernews');
 
       <h2>Fresh catches</h2>
       <p class="muted small">
-        Caught automatically from Hugging Face, GitHub and Hacker News — dated, sourced, no editorializing until a human verifies it.
+        Collected by our scrapers from Hugging Face, GitHub and Hacker News — dated and sourced, but not checked by a human.
       </p>
       <div class="grid">
         <div class="card">

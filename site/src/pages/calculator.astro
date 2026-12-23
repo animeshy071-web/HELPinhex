@@ -13,13 +13,13 @@ const fetched = feed ? new Date(feed.fetchedAt).toLocaleDateString() : null;
 const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
 ---
 
-<Base title="Cost calculator — what will your AI project cost? · HELPinhex" description="Estimate your real monthly AI API cost from live prices — messages per day, tokens per message, done.">
+<Base title="Cost calculator — what will your AI project cost? · HELPinhex" description="Estimate your real monthly AI API cost from OpenRouter prices — messages per day, tokens per message, done.">
   <section class="section">
     <div class="container">
       <h1 style="font-size:2.2rem">Cost calculator</h1>
       <p class="muted">
         The question every tutorial skips: "so what would this cost me per month?"
-        Answer honestly with live prices{fetched ? ` (fetched ${fetched} from OpenRouter)` : ''} —
+        Answer honestly with real prices{fetched ? ` (fetched ${fetched} from OpenRouter)` : ''} —
         tokens are what you pay for, so the estimate is all about them.
       </p>
 
@@ -31,7 +31,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
               <optgroup label="Free (cost: $0)">
                 {freeModels.map((m) => <option value={m.id}>{m.id}</option>)}
               </optgroup>
-              <optgroup label="Paid (live prices)">
+              <optgroup label="Paid">
                 {cheapModels.map((m) => <option value={m.id}>{m.id} — ${m.promptPerM} / ${m.completionPerM} per M</option>)}
               </optgroup>
             </select>
