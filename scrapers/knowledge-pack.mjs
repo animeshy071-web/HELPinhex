@@ -1,5 +1,5 @@
 // HELPinhex — Knowledge Pack builder
-// Compiles the verified catalog (tools, models, guides, workflows, terms...)
+// Compiles the catalog (tools, models, guides, workflows, terms...)
 // PLUS the live scraped feeds (GitHub radar, HN, Product Hunt, DEV.to, prices)
 // into one compact RAG corpus: site/public/knowledge.json
 // This file is the brain of the HEX chatbot — LLMs speak, this knows.
@@ -19,13 +19,13 @@ const clip = (s, n) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
 
 const docs = [];
 
-// ===== Verified catalog =====
+// ===== Catalog =====
 for (const t of readJson(path.join(CONTENT, 'tools.json')) ?? []) {
   docs.push({
     id: t.id, title: t.name, kind: 'tool', url: `/tools/${t.slug}/`,
     extra: clip(`${t.tagline} What it is: ${t.whatItIs} Why it matters: ${t.whyMatters} Pricing: ${t.pricing}`, 620),
     keywords: [...(t.keywords ?? []), t.category],
-    when: t.lastVerified, freeTier: t.freeTier,
+    freeTier: t.freeTier,
   });
 }
 
@@ -34,7 +34,7 @@ for (const m of readJson(path.join(CONTENT, 'models.json')) ?? []) {
     id: m.id, title: m.name, kind: 'model', url: `/models/${m.slug}/`,
     extra: clip(`Made by ${m.by}. Best for: ${m.bestFor} Context: ${m.context} Strengths: ${m.strengths.join('; ')} Weaknesses: ${m.weaknesses.join('; ')} Pricing: ${m.pricingNote}`, 620),
     keywords: [m.by, m.family, ...m.modalities],
-    when: m.lastVerified, freeTier: m.freeTier,
+    freeTier: m.freeTier,
   });
 }
 

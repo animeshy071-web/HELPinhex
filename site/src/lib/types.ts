@@ -18,7 +18,7 @@ export interface Tool {
   alternatives: string[];
   links: { official: string };
   status: 'alive' | 'dead' | 'possibly-dead';
-  lastVerified: string;
+  verified: boolean; // true only after the owner has tested it
 }
 
 export interface Model {
@@ -35,7 +35,7 @@ export interface Model {
   strengths: string[];
   weaknesses: string[];
   bestFor: string;
-  lastVerified: string;
+  verified: boolean; // true only after the owner has tested it
 }
 
 export interface Term {

@@ -19,6 +19,5 @@ const { model } = Astro.props;
   <div class="chips" style="margin-top:0.75rem">
     {model.modalities.slice(0, 3).map((m) => <Badge tone="violet">{m}</Badge>)}
     {model.freeTier && <Badge tone="ok">free tier</Badge>}
-    <Badge tone="accent">✓ {model.lastVerified}</Badge>
   </div>
 </a>

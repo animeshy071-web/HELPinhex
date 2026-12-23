@@ -31,7 +31,7 @@ const systemPrompt = [
   'HELPinhex site knowledge:',
   `- Tools: ${tools.map((t) => `${t.name} (${t.tagline})`).join('; ')}.`,
   `- Guides: ${guides.map((g) => `'${g.title}'`).join(', ')}.`,
-  `- Verified workflows: ${workflows.map((w) => `'${w.title}'`).join(', ')}.`,
+  `- Workflows: ${workflows.map((w) => `'${w.title}'`).join(', ')}.`,
 ].join('\n');
 
 const depthSuffix: Record<string, string> = {
@@ -49,7 +49,7 @@ const hexModels = { freeModels, cheapModels, fetchedAt: feed?.fetchedAt ?? null 
     <div class="container">
       <h1 style="font-size:2.2rem">Ask for a <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">plan</span>, not links.</h1>
       <p class="muted">
-        <strong>Instant mode</strong> matches against our {workflows.length} verified workflows — deterministic, offline, free.
+        <strong>Instant mode</strong> matches against our {workflows.length} workflows — deterministic, offline, free.
         <Badge tone="accent" style="margin-left:0.35rem">live</Badge>
         Below it: <strong>Ask HEX+</strong>, the AI mode — bring your own free key.
       </p>
@@ -65,7 +65,7 @@ const hexModels = { freeModels, cheapModels, fetchedAt: feed?.fetchedAt ?? null 
         <h2>⚡ Ask HEX+ (AI mode)</h2>
         <Badge tone="violet">bring your own key — free tiers work</Badge>
       </div>
-      <p class="muted small" set:html={linkTerms('Instant mode answers from our verified library. HEX+ composes a custom answer for questions the library does not cover, using your own OpenRouter key. The key is stored in this browser only and sent directly to openrouter.ai — HELPinhex has no server, so nothing passes through us.', terms)} />
+      <p class="muted small" set:html={linkTerms('Instant mode answers from our own library. HEX+ composes a custom answer for questions the library does not cover, using your own OpenRouter key. The key is stored in this browser only and sent directly to openrouter.ai — HELPinhex has no server, so nothing passes through us.', terms)} />
 
       <div class="card mt-2">
         <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
@@ -116,7 +116,7 @@ const hexModels = { freeModels, cheapModels, fetchedAt: feed?.fetchedAt ?? null 
     <div class="container">
       <div class="section-head">
         <h2>The workflow library</h2>
-        <span class="muted small">{workflows.length} verified workflows · grows from your unanswered questions</span>
+        <span class="muted small">{workflows.length} workflows · grows from your unanswered questions</span>
       </div>
       {
         workflows.map((w) => (

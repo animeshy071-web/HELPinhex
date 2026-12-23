@@ -11,14 +11,14 @@ The site (`/site`) reads these at build time. Scrapers (`/scrapers`, Phase 2) wi
 ```
 id, slug, name, category, tagline, freeTier, pricing (plain-language string),
 whatItIs, whyMatters, howToUse: string[], whenNotToUse, alternatives: string[],
-links: { official }, status: "alive", lastVerified (YYYY-MM-DD)
+links: { official }, status: "alive", verified (true/false)
 ```
 
 ### models.json — `Model[]`
 ```
 id, slug, name, family, by, modalities: string[], context (plain-language),
 access: string[], freeTier, pricingNote, strengths: string[], weaknesses: string[],
-bestFor, lastVerified
+bestFor, verified (true/false)
 ```
 Pricing is deliberately plain-language: **live prices auto-arrive in Phase 2** (OpenRouter feed). Never hardcode prices here.
 
@@ -52,7 +52,7 @@ date, source, whatHappened, whyItMatters, impact ("game-changer"|"useful"|"meh")
 
 ## Rules (from PLAN.md §8 — the trust system)
 
-1. **Every entry carries `lastVerified`.** No fake freshness, ever.
+1. **Every tool and model says `"verified": false`** until the owner has tested it on a real computer. Phase 2 adds real test records.
 2. Auto-generated content must be labeled `auto: true` → rendered with the `auto-explained` badge.
 3. Prices never hardcode — pricingNote points at the Phase 2 price feed.
 4. Unsure about a fact? Leave it out. The site teaches trust or nothing.

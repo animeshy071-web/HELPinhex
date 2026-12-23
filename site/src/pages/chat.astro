@@ -26,7 +26,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
         <span class="muted small" id="hex-brain-status">loading brain…</span>
       </div>
       <p class="muted small">
-        HEX answers <strong>from our data</strong> — {knowledgeDate ? `prices + feeds fetched ${knowledgeDate}` : 'the verified catalog'} — not from a model's stale memory.
+        HEX answers <strong>from our data</strong> — {knowledgeDate ? `prices + feeds fetched ${knowledgeDate}` : 'our catalog'} — not from a model's stale memory.
         Every reply lists its sources. It streams via OpenRouter with your free key, or keylessly through our Firebase function once deployed.
       </p>
     </div>
@@ -165,7 +165,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
       return [
         `You are HEX, the chatbot of HELPinhex — a beginner-first map of tech and AI. Today is ${today}.`,
         'RULES:',
-        '1. Answer using the CONTEXT below — it is freshly scraped and verified site data. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
+        '1. Answer using the CONTEXT below — it is our site data, and its dates show how old it is. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
         '2. Cite sources inline like [1], [2] matching the context numbers.',
         '3. When the question asks for "latest/new" items, prefer the most recent dates in the context and say each item\'s date.',
         '4. If the context does not cover the question, say so in one line, then answer from general knowledge clearly labeled "general knowledge — not from our live data".',

@@ -1,6 +1,6 @@
 // HEX Firebase function — keyless answers for every visitor.
 // Receives { question, model? } → retrieves from the bundled knowledge pack
-// (the same scraped + verified corpus) → asks OpenRouter with the SERVER key.
+// (the same catalog + scraped corpus) → asks OpenRouter with the SERVER key.
 // The visitor never sees a key; the model never answers without our data.
 
 const { onRequest } = require('firebase-functions/v2/https');
@@ -91,7 +91,7 @@ function retrieve(question, k = 10) {
 function buildContext(docs) {
   if (!docs.length) return 'CONTEXT: (nothing relevant found in the knowledge base for this question)';
   return (
-    'CONTEXT (verified knowledge base of HELPinhex — catalog entries are human-verified; ' +
+    'CONTEXT (knowledge base of HELPinhex — catalog entries are not human-tested yet; ' +
     'fresh/repo items are auto-scraped from GitHub, Hacker News, Product Hunt and DEV.to with their dates):\n' +
     docs
       .map((d, i) => {
@@ -126,7 +126,7 @@ exports.hexAsk = onRequest(
       const system = [
         `You are HEX, the chatbot of HELPinhex — a beginner-first map of tech and AI. Today is ${today}.`,
         'RULES:',
-        '1. Answer using the CONTEXT below — it is freshly scraped and verified site data. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
+        '1. Answer using the CONTEXT below — it is our site data, and its dates show how old it is. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
         '2. Cite sources inline like [1], [2] matching the context numbers.',
         "3. When the question asks for 'latest/new' items, prefer the most recent dates in the context and say each item's date.",
         '4. If the context does not cover the question, say so in one line, then answer from general knowledge clearly labeled "general knowledge — not from our live data".',
