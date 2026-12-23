@@ -141,3 +141,41 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Study this weekend**
 - `scrapers/openrouter.mjs`, `toPerM`: what goes in, what comes out, and what does it do with `-1`?
 - `site/src/components/AskBox.astro`: what does it show when no workflow matches?
+
+## 2026-12-23 — Phase 0 cleanup finished
+
+**In simple words: what changed, and why**
+- **Deleted about 36,400 lines nobody used** (`.agents/`, `skills-lock.json`, `AGENTS.md`), so the repo only holds things you need to understand.
+- **GitHub now builds the site on every push and pull request**, so a broken change is caught before it reaches `main`.
+- **`main` is locked:** changes only come in through pull requests, the build check must pass, and nobody can force-push. No approvals are needed.
+- **The scrapers have a button on GitHub.** The new data goes to its own branch first, because a scraper that finds nothing can wipe the old data.
+- **The site and README stopped claiming things that aren't true**, like "scraped every 6 hours". Trust is the product.
+- **The name is HELPinhex everywhere.**
+- **Fixed the cost calculator.** OpenRouter sends `-1` when a price varies, and the site showed that as $-24000 a day.
+- **Turned on Dependabot**, which warns about security problems in the packages we use. Secret scanning and push protection were already on.
+
+**What was run, and the results**
+- The build passed on GitHub for every merged pull request.
+- The scraper button was run for real: it finished without errors, and `main` was not touched.
+- The site was used in Microsoft Edge with the new data: no negative prices, no page errors.
+- Not tested: Chat with HEX, Ask HEX+ and the playground. They need an OpenRouter key.
+
+**Phase 0 "Done when" check**
+- CI is green: **yes**.
+- README has no claim we can't show: **yes**.
+- You can explain the four pieces out loud: **not yet**, this one is yours.
+
+**Skipped and written down**
+- Pull request #5 (new merge rules, and no question before each push) is still open. Claude Code's auto mode blocked Claude from merging it, because it loosens Claude's own limits.
+- Five Dependabot pull requests (#6, #8, #9, #10, #11). Three of them jump from Astro 5 to 7, a big upgrade that needs its own careful test before the site goes public.
+- "Verified" and "tested" labels on the tools, models, guides, workflows and prompts. There is no record of who checked them.
+- All 7 scrapers can still overwrite good data with an empty list, and Hugging Face and MLH events find nothing. Phase 3.
+
+**What's left in Phase 0**
+- Owner: the Bobby 404 page and `docs/HOW-IT-WORKS.md`.
+
+**4 study questions**
+1. `site/src/lib/load.ts`: what happens to the site if a file in `content/` has a mistake in it?
+2. `scrapers/github.mjs`: what does it save if GitHub refuses one of its searches?
+3. `site/src/lib/score.ts` and `retrieve.ts`: why does a question with the word "latest" give different results?
+4. `functions/index.js` and `site/src/lib/openrouter-client.ts`: where is the OpenRouter key kept in each one, and which is safer for visitors?
