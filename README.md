@@ -38,7 +38,7 @@ In this order. None of it exists yet.
 
 ## Run it on your computer
 
-You need [Node.js](https://nodejs.org) 22 or newer.
+You need [Node.js](https://nodejs.org) 22.23.4 or newer.
 
 ```bash
 git clone https://github.com/animeshy071-web/HELPinhex.git

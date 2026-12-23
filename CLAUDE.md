@@ -27,7 +27,7 @@ node scrapers/run-all.mjs       # run scrapers (from repo root)
 - `content/` source-of-truth JSON · `content/generated/` scraper output
 - `scrapers/` Node scrapers (run in GitHub Actions)
 - `functions/` old Firebase chat function — to be replaced by `worker/` in Phase 6
-- `docs/` PRD-TRD, HOW-IT-WORKS (owner's own words), BUILD-LOG, RUNBOOK
+- `docs/` PRD-TRD, BUILD-LOG, RUNBOOK, HOW-IT-WORKS (the owner writes it separately: never create or edit it, and no phase waits for it)
 
 ## How to work
 
