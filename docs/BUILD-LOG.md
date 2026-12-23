@@ -63,3 +63,25 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Study this weekend**
 - `CLAUDE.md`, "When to push and when to stop": what must happen before Phase 1 is allowed to start?
 - `workflows/freshness.yml`: why does GitHub not run this file where it is now?
+
+## 2026-12-23 — Phase 0, cleanup 1: unused and generated files
+
+**Branch:** `chore/clean-repo`
+
+**What changed**
+- Deleted `.agents/`, `skills-lock.json` and `AGENTS.md`: 45 files, about 36,400 lines. Nothing in the project used them.
+- `.gitignore`: now ignores `site/public/knowledge.json` and `functions/knowledge.json`, and Git no longer tracks them.
+
+**What was run, and the results**
+- `npm run build` before each commit: passed, 51 pages.
+- Fresh-clone test: deleted both `knowledge.json` files, then built. The build recreated both (212 entries), and `git status` no longer lists them.
+
+**What's left in Phase 0**
+- `ci.yml` and the scraper workflow (manual button only).
+- README: only true claims, and the name HELPinhex everywhere.
+- Dependabot and branch protection on `main`.
+- Owner: Bobby 404 page, `docs/HOW-IT-WORKS.md`.
+
+**Study this weekend**
+- `scrapers/knowledge-pack.mjs`: which files go in, and what comes out?
+- `.gitignore`: why did adding the two files there not stop Git from tracking them by itself?
