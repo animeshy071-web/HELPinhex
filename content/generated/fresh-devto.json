@@ -1,96 +1,96 @@
 {
   "source": "devto",
-  "fetchedAt": "2026-10-18T13:50:36.524Z",
+  "fetchedAt": "2026-12-23T05:42:16.186Z",
   "items": [
     {
       "kind": "article",
       "source": "devto",
-      "title": "Your Browser Can Do WHAT?! 5 AI Features That Actually Work",
-      "url": "https://dev.to/sylwia-lask/your-browser-can-do-what-5-ai-features-that-actually-work-1blb",
-      "detail": "Are AI models running directly in the browser finally good enough to use in production? Let's find...",
-      "stats": "♥ 173 · 💬 113",
-      "when": "2026-10-14T07:05:48Z"
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "detail": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "stats": "♥ 195 · 💬 204",
+      "when": "2026-12-16T08:37:07Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "AI Fatigue? Yea I know.",
-      "url": "https://dev.to/francistrdev/ai-fatigue-yea-i-know-f9",
-      "detail": "I don't know how to start this off really haha. Though to be fair, everyone is talking about AI...",
-      "stats": "♥ 161 · 💬 99",
-      "when": "2026-10-13T14:57:34Z"
+      "title": "Can you prove why your AI declined a customer?",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "detail": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+      "stats": "♥ 133 · 💬 203",
+      "when": "2026-12-19T18:19:54Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "One Weekend: 3,000 Open-Source AI Projects",
-      "url": "https://dev.to/dailycontext/one-weekend-3000-open-source-ai-projects-3g65",
-      "detail": "Every October for the past twelve years, developers around the world have taken part in...",
-      "stats": "♥ 52 · 💬 6",
-      "when": "2026-10-11T19:43:45Z"
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "detail": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
+      "stats": "♥ 148 · 💬 174",
+      "when": "2026-12-18T15:17:01Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪",
-      "url": "https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3",
-      "detail": "Intro   AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its...",
-      "stats": "♥ 59 · 💬 27",
-      "when": "2026-10-14T11:12:17Z"
+      "title": "The Third Cup: Less Is More",
+      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+      "detail": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
+      "stats": "♥ 117 · 💬 60",
+      "when": "2026-12-17T06:00:57Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "Design for Churn",
-      "url": "https://dev.to/dailycontext/design-for-churn-5c6h",
-      "detail": "The biggest design shift of the AI era isn’t about who writes the code. It’s about how long the code...",
-      "stats": "♥ 48 · 💬 8",
-      "when": "2026-10-14T12:03:29Z"
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "detail": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+      "stats": "♥ 74 · 💬 52",
+      "when": "2026-12-18T10:45:00Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "\"Light don go\": when Nigeria''s power cuts out, my laptop sends me outside",
-      "url": "https://dev.to/dannwaneri/light-don-go-when-nigerias-power-cuts-out-my-laptop-sends-me-outside-38k8",
-      "detail": "This is a submission for the Hacktoberfest Open-Source AI Challenge Week 1: Touch Grass          ...",
-      "stats": "♥ 35 · 💬 34",
-      "when": "2026-10-12T04:00:00Z"
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "detail": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's...",
+      "stats": "♥ 44 · 💬 37",
+      "when": "2026-12-21T07:37:08Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "Georgian Language Benchmark: Two Biggest AI Labs Clash in a Language That Doesn't Play by Anyone's Rules",
-      "url": "https://dev.to/georgekobaidze/georgian-language-benchmark-two-biggest-ai-labs-clash-in-a-language-that-doesnt-play-by-anyones-5b22",
-      "detail": "This is a submission for the Kaggle Benchmarking Challenge           Table of Contents    One Eye,...",
-      "stats": "♥ 72 · 💬 36",
-      "when": "2026-10-11T19:40:43Z"
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+      "detail": "Sometimes the fastest way to make your work look finished is also the fastest way to make people...",
+      "stats": "♥ 72 · 💬 47",
+      "when": "2026-12-21T14:22:56Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "Building Better Agents through End-to-End Evals",
-      "url": "https://dev.to/dailycontext/building-better-agents-through-end-to-end-evals-pgh",
-      "detail": "Deeply understand the task at hand   The biggest mistake teams make with agents is...",
-      "stats": "♥ 36 · 💬 11",
-      "when": "2026-10-14T12:05:13Z"
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "detail": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "stats": "♥ 85 · 💬 41",
+      "when": "2026-12-20T13:51:21Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "I Vibe-Coded My Way Out of Angular Upgrades",
-      "url": "https://dev.to/gramli/i-vibe-coded-my-way-out-of-angular-upgrades-4fkh",
-      "detail": "Do you also hate upgrading Angular versions? Because I do. I maintain a few open-source projects, and...",
-      "stats": "♥ 60 · 💬 40",
-      "when": "2026-10-15T07:10:18Z"
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "detail": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+      "stats": "♥ 46 · 💬 88",
+      "when": "2026-12-20T00:19:07Z"
     },
     {
       "kind": "article",
       "source": "devto",
-      "title": "What 9,050 AI-Written Scripts Taught Me About Slop",
-      "url": "https://dev.to/dailycontext/what-9050-ai-written-scripts-taught-me-about-slop-1g5n",
-      "detail": "You’ve read way too many versions of this paragraph already. Probably even this week:   “In today’s...",
-      "stats": "♥ 36 · 💬 3",
-      "when": "2026-10-12T21:03:36Z"
+      "title": "To Ship or Not to Ship... Not Quite",
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "detail": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return...",
+      "stats": "♥ 53 · 💬 44",
+      "when": "2026-12-20T01:02:25Z"
     }
   ]
 }

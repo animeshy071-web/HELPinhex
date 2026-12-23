@@ -1,19 +1,19 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2026-10-18T13:50:36.950Z",
+  "fetchedAt": "2026-12-23T05:42:16.331Z",
   "models": [
     {
-      "id": "cohere/north-mini-code:free",
-      "name": "Cohere: North Mini Code (free)",
-      "contextLength": 256000,
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "contextLength": 262144,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
     },
     {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "contextLength": 512000,
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "contextLength": 1048576,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
@@ -51,9 +51,17 @@
       "free": true
     },
     {
-      "id": "liquid/lfm-2.5-2.6b:free",
-      "name": "LiquidAI: LFM2.5-2.6B (free)",
-      "contextLength": 65536,
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "contextLength": 1048576,
+      "promptPerM": 0,
+      "completionPerM": 0,
+      "free": true
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "contextLength": 262144,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
@@ -67,25 +75,9 @@
       "free": true
     },
     {
-      "id": "nvidia/nemotron-3-super-120b-a12b:free",
-      "name": "NVIDIA: Nemotron 3 Super (free)",
-      "contextLength": 262144,
-      "promptPerM": 0,
-      "completionPerM": 0,
-      "free": true
-    },
-    {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "name": "NVIDIA: Nemotron 3 Ultra (free)",
       "contextLength": 1000000,
-      "promptPerM": 0,
-      "completionPerM": 0,
-      "free": true
-    },
-    {
-      "id": "nvidia/nemotron-3.5-content-safety:free",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
-      "contextLength": 128000,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
@@ -115,41 +107,41 @@
       "free": true
     },
     {
-      "id": "poolside/laguna-s-2.1:free",
-      "name": "Poolside: Laguna S 2.1 (free)",
-      "contextLength": 262144,
-      "promptPerM": 0,
-      "completionPerM": 0,
-      "free": true
-    },
-    {
-      "id": "poolside/laguna-xs-2.1:free",
-      "name": "Poolside: Laguna XS 2.1 (free)",
-      "contextLength": 262144,
-      "promptPerM": 0,
-      "completionPerM": 0,
-      "free": true
-    },
-    {
-      "id": "thinkingmachines/inkling-small:free",
-      "name": "Thinking Machines: Inkling Small (free)",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
       "contextLength": 1048576,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
     },
     {
-      "id": "thinkingmachines/inkling:free",
-      "name": "Thinking Machines: Inkling (free)",
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
       "contextLength": 1048576,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
     },
     {
-      "id": "xingchen-agi/xing4.0-29b-a4b:free",
-      "name": "XingChen: Xing4.0 29B A4B (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "contextLength": 262144,
+      "promptPerM": 0,
+      "completionPerM": 0,
+      "free": true
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "contextLength": 1000000,
+      "promptPerM": 0,
+      "completionPerM": 0,
+      "free": true
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "contextLength": 1048576,
       "promptPerM": 0,
       "completionPerM": 0,
       "free": true
@@ -158,8 +150,8 @@
       "id": "~anthropic/claude-fable-latest",
       "name": "Anthropic: Claude Fable Latest",
       "contextLength": 1000000,
-      "promptPerM": 10,
-      "completionPerM": 50,
+      "promptPerM": 8,
+      "completionPerM": 40,
       "free": false
     },
     {
@@ -190,56 +182,112 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.05,
-      "completionPerM": 0.6,
+      "promptPerM": 0.019,
+      "completionPerM": 0.13,
+      "free": false
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.55,
+      "completionPerM": 1.4,
       "free": false
     },
     {
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.12,
-      "completionPerM": 8,
+      "promptPerM": 0.66,
+      "completionPerM": 1.98,
       "free": false
     },
     {
       "id": "~deepseek/deepseek-v4-flash-latest",
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.0121,
-      "completionPerM": 0.1436,
+      "promptPerM": 0.06,
+      "completionPerM": 0.18,
+      "free": false
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "contextLength": 1048576,
+      "promptPerM": 4,
+      "completionPerM": 20,
       "free": false
     },
     {
       "id": "~google/gemini-flash-latest",
       "name": "Google: Gemini Flash Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.75,
-      "completionPerM": 3.75,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "contextLength": 1048576,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "contextLength": 1048576,
+      "promptPerM": 3,
+      "completionPerM": 15,
       "free": false
     },
     {
       "id": "~google/gemini-pro-latest",
       "name": "Google: Gemini Pro Latest",
       "contextLength": 1048576,
-      "promptPerM": 2,
-      "completionPerM": 10,
+      "promptPerM": 4,
+      "completionPerM": 20,
       "free": false
     },
     {
       "id": "~moonshotai/kimi-latest",
       "name": "MoonshotAI: Kimi Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.25,
-      "completionPerM": 8,
+      "promptPerM": 0.192,
+      "completionPerM": 15.9,
+      "free": false
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 1.85,
+      "completionPerM": 9.5,
+      "free": false
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "contextLength": 1048576,
+      "promptPerM": 1.41,
+      "completionPerM": 7.087,
+      "free": false
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 4,
+      "completionPerM": 20,
       "free": false
     },
     {
       "id": "~openai/gpt-astra-latest",
       "name": "OpenAI: GPT Astra Latest",
       "contextLength": 1050000,
-      "promptPerM": 10,
-      "completionPerM": 50,
+      "promptPerM": 8,
+      "completionPerM": 40,
       "free": false
     },
     {
@@ -270,16 +318,16 @@
       "id": "~openai/gpt-terra-latest",
       "name": "OpenAI: GPT Terra Latest",
       "contextLength": 1050000,
-      "promptPerM": 2,
-      "completionPerM": 12,
+      "promptPerM": 1,
+      "completionPerM": 5,
       "free": false
     },
     {
       "id": "~unbiased/pareto-latest",
       "name": "Pareto Latest",
-      "contextLength": 1048576,
-      "promptPerM": 0.8,
-      "completionPerM": 3.2,
+      "contextLength": 262144,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
@@ -294,16 +342,32 @@
       "id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.048,
-      "completionPerM": 0.2,
+      "promptPerM": 0.075,
+      "completionPerM": 0.25,
+      "free": false
+    },
+    {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.08,
+      "completionPerM": 0.5,
       "free": false
     },
     {
       "id": "~z-ai/glm-latest",
       "name": "Z.ai: GLM Latest",
       "contextLength": 1048576,
-      "promptPerM": 0.075,
-      "completionPerM": 2.2,
+      "promptPerM": 1.4,
+      "completionPerM": 4.4,
+      "free": false
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 1.8,
+      "completionPerM": 5.75,
       "free": false
     },
     {
@@ -355,11 +419,35 @@
       "free": false
     },
     {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "contextLength": 1048576,
+      "promptPerM": 1,
+      "completionPerM": 3,
+      "free": false
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.448,
+      "completionPerM": 1.357,
+      "free": false
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.85,
+      "completionPerM": 2.65,
+      "free": false
+    },
+    {
       "id": "amazon/nova-2-lite-v1",
       "name": "Amazon: Nova 2 Lite",
       "contextLength": 1000000,
-      "promptPerM": 0.3,
-      "completionPerM": 2.5,
+      "promptPerM": 0.33,
+      "completionPerM": 2.75,
       "free": false
     },
     {
@@ -379,27 +467,11 @@
       "free": false
     },
     {
-      "id": "amazon/nova-premier-v1",
-      "name": "Amazon: Nova Premier 1.0",
-      "contextLength": 1000000,
-      "promptPerM": 2.5,
-      "completionPerM": 12.5,
-      "free": false
-    },
-    {
       "id": "amazon/nova-pro-v1",
       "name": "Amazon: Nova Pro 1.0",
       "contextLength": 300000,
       "promptPerM": 0.8,
       "completionPerM": 3.2,
-      "free": false
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "contextLength": 32768,
-      "promptPerM": 2.5,
-      "completionPerM": 5,
       "free": false
     },
     {
@@ -435,6 +507,22 @@
       "free": false
     },
     {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "contextLength": 1000000,
+      "promptPerM": 8,
+      "completionPerM": 40,
+      "free": false
+    },
+    {
+      "id": "anthropic/claude-fable-5.2:batch",
+      "name": "Anthropic: Claude Fable 5.2 (batch)",
+      "contextLength": 1000000,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
       "id": "anthropic/claude-haiku-4.5",
       "name": "Anthropic: Claude Haiku 4.5",
       "contextLength": 200000,
@@ -464,6 +552,30 @@
       "contextLength": 1000000,
       "promptPerM": 0.05,
       "completionPerM": 0.25,
+      "free": false
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "contextLength": 1000000,
+      "promptPerM": 10,
+      "completionPerM": 50,
+      "free": false
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "contextLength": 1000000,
+      "promptPerM": 10,
+      "completionPerM": 50,
+      "free": false
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "contextLength": 1000000,
+      "promptPerM": 8,
+      "completionPerM": 40,
       "free": false
     },
     {
@@ -579,19 +691,27 @@
       "free": false
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "contextLength": 1000000,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "contextLength": 1000000,
+      "promptPerM": 2,
+      "completionPerM": 10,
+      "free": false
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "name": "Anthropic: Claude Sonnet 4.5",
       "contextLength": 1000000,
       "promptPerM": 3,
       "completionPerM": 15,
-      "free": false
-    },
-    {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "contextLength": 1000000,
-      "promptPerM": 1.5,
-      "completionPerM": 7.5,
       "free": false
     },
     {
@@ -643,27 +763,35 @@
       "free": false
     },
     {
-      "id": "arcee-ai/trinity-large-thinking",
-      "name": "Arcee AI: Trinity Large Thinking",
-      "contextLength": 262144,
-      "promptPerM": 0.25,
-      "completionPerM": 0.8,
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "contextLength": 1000000,
+      "promptPerM": 2,
+      "completionPerM": 10,
       "free": false
     },
     {
-      "id": "bytedance-seed/seed-1.6",
-      "name": "ByteDance Seed: Seed 1.6",
-      "contextLength": 262144,
-      "promptPerM": 0.25,
-      "completionPerM": 2,
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "contextLength": 1000000,
+      "promptPerM": 1,
+      "completionPerM": 5,
       "free": false
     },
     {
-      "id": "bytedance-seed/seed-1.6-flash",
-      "name": "ByteDance Seed: Seed 1.6 Flash",
-      "contextLength": 262144,
-      "promptPerM": 0.075,
-      "completionPerM": 0.3,
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "contextLength": 1024000,
+      "promptPerM": 0.28,
+      "completionPerM": 1.13,
+      "free": false
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "Baidu: ERNIE-Light-DT-1.0",
+      "contextLength": 1024000,
+      "promptPerM": 1.13,
+      "completionPerM": 3.94,
       "free": false
     },
     {
@@ -672,14 +800,6 @@
       "contextLength": 262144,
       "promptPerM": 0.5,
       "completionPerM": 2.5,
-      "free": false
-    },
-    {
-      "id": "bytedance-seed/seed-2.0-code",
-      "name": "ByteDance Seed: Seed-2.0-Code",
-      "contextLength": 262144,
-      "promptPerM": 0.5,
-      "completionPerM": 3,
       "free": false
     },
     {
@@ -710,8 +830,8 @@
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice: Uncensored",
       "contextLength": 128000,
-      "promptPerM": 0.2,
-      "completionPerM": 0.9,
+      "promptPerM": 0.1,
+      "completionPerM": 0.45,
       "free": false
     },
     {
@@ -758,16 +878,16 @@
       "id": "deepseek/deepseek-chat",
       "name": "DeepSeek: DeepSeek V3",
       "contextLength": 163840,
-      "promptPerM": 0.32,
-      "completionPerM": 0.89,
+      "promptPerM": 0.2574,
+      "completionPerM": 1.0287,
       "free": false
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
       "name": "DeepSeek: DeepSeek V3 0324",
       "contextLength": 163840,
-      "promptPerM": 0.29,
-      "completionPerM": 1.14,
+      "promptPerM": 0.25,
+      "completionPerM": 1,
       "free": false
     },
     {
@@ -776,14 +896,6 @@
       "contextLength": 163840,
       "promptPerM": 0.25,
       "completionPerM": 0.95,
-      "free": false
-    },
-    {
-      "id": "deepseek/deepseek-r1",
-      "name": "DeepSeek: R1",
-      "contextLength": 64000,
-      "promptPerM": 0.7,
-      "completionPerM": 2.5,
       "free": false
     },
     {
@@ -806,8 +918,8 @@
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "contextLength": 163840,
-      "promptPerM": 0.28,
-      "completionPerM": 0.42,
+      "promptPerM": 0.26,
+      "completionPerM": 0.38,
       "free": false
     },
     {
@@ -822,16 +934,24 @@
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "contextLength": 1048576,
-      "promptPerM": 0.091,
-      "completionPerM": 0.182,
+      "promptPerM": 0.09,
+      "completionPerM": 0.18,
       "free": false
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "contextLength": 1048576,
-      "promptPerM": 0.0151,
-      "completionPerM": 0.45,
+      "promptPerM": 0.06,
+      "completionPerM": 0.18,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731:batch",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.048,
+      "completionPerM": 0.144,
       "free": false
     },
     {
@@ -846,8 +966,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "contextLength": 1048576,
-      "promptPerM": 0.2088,
-      "completionPerM": 0.4176,
+      "promptPerM": 0.8882,
+      "completionPerM": 1.5082,
       "free": false
     },
     {
@@ -862,16 +982,56 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "contextLength": 1048576,
-      "promptPerM": 0.04,
-      "completionPerM": 0.144,
+      "promptPerM": 0.13,
+      "completionPerM": 0.59,
       "free": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "contextLength": 1048576,
-      "promptPerM": 0.15,
-      "completionPerM": 0.6,
+      "promptPerM": 0.098,
+      "completionPerM": 0.294,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.035,
+      "completionPerM": 0.149,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.3,
+      "completionPerM": 1.2,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "contextLength": 1048576,
+      "promptPerM": 0.019,
+      "completionPerM": 0.13,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.037,
+      "completionPerM": 0.144,
+      "free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.55,
+      "completionPerM": 1.4,
       "free": false
     },
     {
@@ -899,14 +1059,6 @@
       "free": false
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "contextLength": 1048576,
-      "promptPerM": 0.3,
-      "completionPerM": 2.5,
-      "free": false
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "contextLength": 32768,
@@ -923,43 +1075,11 @@
       "free": false
     },
     {
-      "id": "google/gemini-2.5-flash-lite:batch",
-      "name": "Google: Gemini 2.5 Flash Lite (batch)",
-      "contextLength": 1048576,
-      "promptPerM": 0.05,
-      "completionPerM": 0.2,
-      "free": false
-    },
-    {
-      "id": "google/gemini-2.5-flash:batch",
-      "name": "Google: Gemini 2.5 Flash (batch)",
-      "contextLength": 1048576,
-      "promptPerM": 0.15,
-      "completionPerM": 1.25,
-      "free": false
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "contextLength": 1048576,
-      "promptPerM": 1.25,
-      "completionPerM": 10,
-      "free": false
-    },
-    {
       "id": "google/gemini-2.5-pro-preview",
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
       "contextLength": 1048576,
       "promptPerM": 1.25,
       "completionPerM": 10,
-      "free": false
-    },
-    {
-      "id": "google/gemini-2.5-pro:batch",
-      "name": "Google: Gemini 2.5 Pro (batch)",
-      "contextLength": 1048576,
-      "promptPerM": 0.625,
-      "completionPerM": 5,
       "free": false
     },
     {
@@ -1024,6 +1144,14 @@
       "contextLength": 65536,
       "promptPerM": 0.25,
       "completionPerM": 1.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "contextLength": 65536,
+      "promptPerM": 0.125,
+      "completionPerM": 0.75,
       "free": false
     },
     {
@@ -1150,16 +1278,80 @@
       "id": "google/gemini-4-argon",
       "name": "Google: Gemini 4 Argon",
       "contextLength": 1048576,
-      "promptPerM": 2,
-      "completionPerM": 10,
+      "promptPerM": 4,
+      "completionPerM": 20,
       "free": false
     },
     {
       "id": "google/gemini-4-argon:batch",
       "name": "Google: Gemini 4 Argon (batch)",
       "contextLength": 1048576,
-      "promptPerM": 1,
-      "completionPerM": 5,
+      "promptPerM": 2,
+      "completionPerM": 10,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "contextLength": 1048576,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-carbon:batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 2,
+      "completionPerM": 10,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "contextLength": 1048576,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-hydrogen:batch",
+      "name": "Google: Gemini 4 Hydrogen (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.75,
+      "completionPerM": 3.75,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "contextLength": 1048576,
+      "promptPerM": 3,
+      "completionPerM": 15,
+      "free": false
+    },
+    {
+      "id": "google/gemini-4-neon:batch",
+      "name": "Google: Gemini 4 Neon (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "contextLength": 1048576,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.75,
+      "completionPerM": 3.75,
       "free": false
     },
     {
@@ -1168,6 +1360,46 @@
       "contextLength": 65536,
       "promptPerM": 1.5,
       "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "contextLength": 65536,
+      "promptPerM": 0.75,
+      "completionPerM": 3.75,
+      "free": false
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "contextLength": 131072,
+      "promptPerM": 1.5,
+      "completionPerM": 7.5,
+      "free": false
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "contextLength": 131072,
+      "promptPerM": 0.75,
+      "completionPerM": 3.75,
+      "free": false
+    },
+    {
+      "id": "google/gemini-omni-1.1-flash",
+      "name": "Google: Gemini Omni 1.1 Flash",
+      "contextLength": 131072,
+      "promptPerM": 1.5,
+      "completionPerM": 9,
+      "free": false
+    },
+    {
+      "id": "google/gemini-omni-1.2-flash",
+      "name": "Google: Gemini Omni 1.2 Flash",
+      "contextLength": 131072,
+      "promptPerM": 1.5,
+      "completionPerM": 9,
       "free": false
     },
     {
@@ -1191,23 +1423,31 @@
       "name": "Google: Gemma 3 27B",
       "contextLength": 131072,
       "promptPerM": 0.08,
-      "completionPerM": 0.35,
+      "completionPerM": 0.16,
       "free": false
     },
     {
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "contextLength": 131072,
-      "promptPerM": 0.05,
-      "completionPerM": 0.1,
+      "promptPerM": 0.04,
+      "completionPerM": 0.05,
       "free": false
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "contextLength": 262144,
-      "promptPerM": 0.0675,
-      "completionPerM": 0.225,
+      "promptPerM": 0.0638,
+      "completionPerM": 0.1913,
+      "free": false
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.032,
+      "completionPerM": 0.117,
       "free": false
     },
     {
@@ -1219,19 +1459,19 @@
       "free": false
     },
     {
-      "id": "gryphe/mythomax-l2-13b",
-      "name": "MythoMax 13B",
-      "contextLength": 8192,
-      "promptPerM": 0.08,
-      "completionPerM": 0.11,
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.096,
+      "completionPerM": 0.296,
       "free": false
     },
     {
-      "id": "ibm-granite/granite-4.0-h-micro",
-      "name": "IBM: Granite 4.0 Micro",
-      "contextLength": 131000,
-      "promptPerM": 0.017,
-      "completionPerM": 0.112,
+      "id": "gryphe/mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "contextLength": 4096,
+      "promptPerM": 0.08,
+      "completionPerM": 0.11,
       "free": false
     },
     {
@@ -1239,47 +1479,39 @@
       "name": "IBM: Granite 4.2 8B",
       "contextLength": 131072,
       "promptPerM": 0.06,
-      "completionPerM": 0.25,
-      "free": false
-    },
-    {
-      "id": "inception/mercury-2",
-      "name": "Inception: Mercury 2",
-      "contextLength": 128000,
-      "promptPerM": 0.25,
-      "completionPerM": 0.75,
-      "free": false
-    },
-    {
-      "id": "inception/mercury-2.5",
-      "name": "Inception: Mercury 2.5",
-      "contextLength": 260000,
-      "promptPerM": 0.04,
       "completionPerM": 0.15,
-      "free": false
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "contextLength": 262144,
-      "promptPerM": 0.021,
-      "completionPerM": 0.063,
-      "free": false
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "name": "inclusionAI: Ling 3.0 Flash VL",
-      "contextLength": 131072,
-      "promptPerM": 0.06,
-      "completionPerM": 0.18,
       "free": false
     },
     {
       "id": "inclusionai/ling-3.1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
-      "contextLength": 262144,
+      "contextLength": 1048576,
       "promptPerM": 0.075,
       "completionPerM": 0.225,
+      "free": false
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "contextLength": 262144,
+      "promptPerM": 0.5,
+      "completionPerM": 1,
+      "free": false
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "contextLength": 262144,
+      "promptPerM": 0.3,
+      "completionPerM": 0.9,
+      "free": false
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "contextLength": 131072,
+      "promptPerM": 0.12,
+      "completionPerM": 0.36,
       "free": false
     },
     {
@@ -1299,6 +1531,22 @@
       "free": false
     },
     {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "contextLength": 32000,
+      "promptPerM": 3.2,
+      "completionPerM": 17.6,
+      "free": false
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "name": "KT: Mi:dm K 3.0 Pro",
+      "contextLength": 261795,
+      "promptPerM": 0.2,
+      "completionPerM": 0.8,
+      "free": false
+    },
+    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "name": "LiquidAI: LFM2.5-24B-A2B",
       "contextLength": 128000,
@@ -1307,27 +1555,19 @@
       "free": false
     },
     {
-      "id": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "contextLength": 8000,
-      "promptPerM": 0.4,
-      "completionPerM": 0.75,
-      "free": false
-    },
-    {
-      "id": "meituan/longcat-2.0",
-      "name": "Meituan: LongCat 2.0",
-      "contextLength": 1048756,
-      "promptPerM": 0.3,
-      "completionPerM": 1.2,
+      "id": "liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "contextLength": 262144,
+      "promptPerM": 0.08,
+      "completionPerM": 0.2,
       "free": false
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
       "name": "Meta: Llama 3.1 70B Instruct",
       "contextLength": 131072,
-      "promptPerM": 0.4,
-      "completionPerM": 0.4,
+      "promptPerM": 0.72,
+      "completionPerM": 0.72,
       "free": false
     },
     {
@@ -1336,14 +1576,6 @@
       "contextLength": 131072,
       "promptPerM": 0.05,
       "completionPerM": 0.08,
-      "free": false
-    },
-    {
-      "id": "meta-llama/llama-3.2-1b-instruct",
-      "name": "Meta: Llama 3.2 1B Instruct",
-      "contextLength": 60000,
-      "promptPerM": 0.027,
-      "completionPerM": 0.201,
       "free": false
     },
     {
@@ -1358,16 +1590,16 @@
       "id": "meta-llama/llama-3.3-70b-instruct",
       "name": "Meta: Llama 3.3 70B Instruct",
       "contextLength": 131072,
-      "promptPerM": 0.1,
-      "completionPerM": 0.32,
+      "promptPerM": 0.59,
+      "completionPerM": 0.79,
       "free": false
     },
     {
       "id": "meta-llama/llama-4-maverick",
       "name": "Meta: Llama 4 Maverick",
-      "contextLength": 1048576,
-      "promptPerM": 0.1875,
-      "completionPerM": 0.6525,
+      "contextLength": 524288,
+      "promptPerM": 0.35,
+      "completionPerM": 1,
       "free": false
     },
     {
@@ -1387,11 +1619,43 @@
       "free": false
     },
     {
+      "id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "contextLength": 1048576,
+      "promptPerM": 0.1,
+      "completionPerM": 0.5,
+      "free": false
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
+      "contextLength": 1048576,
+      "promptPerM": 0.07,
+      "completionPerM": 0.35,
+      "free": false
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "contextLength": 1048576,
+      "promptPerM": 0.3,
+      "completionPerM": 1.2,
+      "free": false
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "name": "Meta: Muse Glimmer 30B",
       "contextLength": 131072,
       "promptPerM": 0.3,
       "completionPerM": 1.2,
+      "free": false
+    },
+    {
+      "id": "meta/muse-glimmer-30b:batch",
+      "name": "Meta: Muse Glimmer 30B (batch)",
+      "contextLength": 131072,
+      "promptPerM": 0.24,
+      "completionPerM": 0.96,
       "free": false
     },
     {
@@ -1411,27 +1675,11 @@
       "free": false
     },
     {
-      "id": "meta/muse-spark-1.2-contributor",
-      "name": "Meta: Muse Spark 1.2 Contributor",
-      "contextLength": 1048576,
-      "promptPerM": 0.1,
-      "completionPerM": 0.2,
-      "free": false
-    },
-    {
       "id": "meta/muse-spark-1.3",
       "name": "Meta: Muse Spark 1.3",
       "contextLength": 1048576,
       "promptPerM": 1.25,
       "completionPerM": 4.25,
-      "free": false
-    },
-    {
-      "id": "meta/muse-spark-1.3-contributor",
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "contextLength": 1048576,
-      "promptPerM": 0.1,
-      "completionPerM": 0.2,
       "free": false
     },
     {
@@ -1459,67 +1707,19 @@
       "free": false
     },
     {
-      "id": "microsoft/wizardlm-2-8x22b",
-      "name": "WizardLM-2 8x22B",
-      "contextLength": 65535,
-      "promptPerM": 0.62,
-      "completionPerM": 0.62,
-      "free": false
-    },
-    {
-      "id": "minimax/minimax-01",
-      "name": "MiniMax: MiniMax-01",
-      "contextLength": 1000192,
-      "promptPerM": 0.2,
-      "completionPerM": 1.1,
-      "free": false
-    },
-    {
-      "id": "minimax/minimax-m1",
-      "name": "MiniMax: MiniMax M1",
-      "contextLength": 1000000,
-      "promptPerM": 0.55,
-      "completionPerM": 2.2,
-      "free": false
-    },
-    {
-      "id": "minimax/minimax-m2",
-      "name": "MiniMax: MiniMax M2",
-      "contextLength": 204800,
-      "promptPerM": 0.255,
-      "completionPerM": 1.02,
-      "free": false
-    },
-    {
-      "id": "minimax/minimax-m2-her",
-      "name": "MiniMax: MiniMax M2-her",
+      "id": "minimax/minimax-m2.5",
+      "name": "MiniMax: MiniMax M2.5",
       "contextLength": 65536,
       "promptPerM": 0.3,
       "completionPerM": 1.2,
       "free": false
     },
     {
-      "id": "minimax/minimax-m2.1",
-      "name": "MiniMax: MiniMax M2.1",
-      "contextLength": 204800,
-      "promptPerM": 0.3,
-      "completionPerM": 1.2,
-      "free": false
-    },
-    {
-      "id": "minimax/minimax-m2.5",
-      "name": "MiniMax: MiniMax M2.5",
-      "contextLength": 204800,
-      "promptPerM": 0.27,
-      "completionPerM": 0.95,
-      "free": false
-    },
-    {
       "id": "minimax/minimax-m2.7",
       "name": "MiniMax: MiniMax M2.7",
-      "contextLength": 204800,
-      "promptPerM": 0.3,
-      "completionPerM": 1.2,
+      "contextLength": 196608,
+      "promptPerM": 0.6,
+      "completionPerM": 1.8,
       "free": false
     },
     {
@@ -1528,6 +1728,30 @@
       "contextLength": 1048576,
       "promptPerM": 0.3,
       "completionPerM": 1.2,
+      "free": false
+    },
+    {
+      "id": "minimax/minimax-m3:batch",
+      "name": "MiniMax: MiniMax M3 (batch)",
+      "contextLength": 524288,
+      "promptPerM": 0.224,
+      "completionPerM": 0.88,
+      "free": false
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "contextLength": 1048576,
+      "promptPerM": 0.15,
+      "completionPerM": 0.6,
+      "free": false
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "contextLength": 1048576,
+      "promptPerM": 0.8,
+      "completionPerM": 3.1,
       "free": false
     },
     {
@@ -1544,14 +1768,6 @@
       "contextLength": 256000,
       "promptPerM": 0.15,
       "completionPerM": 0.45,
-      "free": false
-    },
-    {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "contextLength": 262144,
-      "promptPerM": 0.4,
-      "completionPerM": 2,
       "free": false
     },
     {
@@ -1587,19 +1803,19 @@
       "free": false
     },
     {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "contextLength": 128000,
-      "promptPerM": 2,
-      "completionPerM": 6,
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "contextLength": 1048576,
+      "promptPerM": 0.084,
+      "completionPerM": 0.24,
       "free": false
     },
     {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "contextLength": 131072,
-      "promptPerM": 2,
-      "completionPerM": 6,
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "contextLength": 1048576,
+      "promptPerM": 0.042,
+      "completionPerM": 0.12,
       "free": false
     },
     {
@@ -1622,16 +1838,8 @@
       "id": "mistralai/mistral-large-4-0",
       "name": "Mistral: Mistral Large 4",
       "contextLength": 1048576,
-      "promptPerM": 0.68,
-      "completionPerM": 2.09,
-      "free": false
-    },
-    {
-      "id": "mistralai/mistral-medium-3",
-      "name": "Mistral: Mistral Medium 3",
-      "contextLength": 131072,
-      "promptPerM": 0.4,
-      "completionPerM": 2,
+      "promptPerM": 0.7,
+      "completionPerM": 2.1,
       "free": false
     },
     {
@@ -1651,35 +1859,11 @@
       "free": false
     },
     {
-      "id": "mistralai/mistral-medium-3.1",
-      "name": "Mistral: Mistral Medium 3.1",
-      "contextLength": 131072,
-      "promptPerM": 0.4,
-      "completionPerM": 2,
-      "free": false
-    },
-    {
-      "id": "mistralai/mistral-medium-3.1:batch",
-      "name": "Mistral: Mistral Medium 3.1 (batch)",
-      "contextLength": 131072,
-      "promptPerM": 0.2,
-      "completionPerM": 1,
-      "free": false
-    },
-    {
       "id": "mistralai/mistral-nemo",
       "name": "Mistral: Mistral Nemo",
       "contextLength": 131072,
       "promptPerM": 0.029,
       "completionPerM": 0.03,
-      "free": false
-    },
-    {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "contextLength": 32768,
-      "promptPerM": 0.2,
-      "completionPerM": 0.6,
       "free": false
     },
     {
@@ -1717,15 +1901,15 @@
     {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
-      "contextLength": 256000,
-      "promptPerM": 0.0938,
-      "completionPerM": 0.25,
+      "contextLength": 131072,
+      "promptPerM": 0.075,
+      "completionPerM": 0.2,
       "free": false
     },
     {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "contextLength": 65536,
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Mistral: Pixtral Large 2502",
+      "contextLength": 128000,
       "promptPerM": 2,
       "completionPerM": 6,
       "free": false
@@ -1739,51 +1923,11 @@
       "free": false
     },
     {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "contextLength": 32000,
-      "promptPerM": 0.3,
-      "completionPerM": 2.5,
-      "free": false
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream: Moondream 3.1",
-      "contextLength": 32000,
-      "promptPerM": 0.3,
-      "completionPerM": 2.5,
-      "free": false
-    },
-    {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "contextLength": 131072,
-      "promptPerM": 0.57,
-      "completionPerM": 2.3,
-      "free": false
-    },
-    {
-      "id": "moonshotai/kimi-k2-0905",
-      "name": "MoonshotAI: Kimi K2 0905",
-      "contextLength": 262144,
-      "promptPerM": 0.6,
-      "completionPerM": 2.5,
-      "free": false
-    },
-    {
-      "id": "moonshotai/kimi-k2-thinking",
-      "name": "MoonshotAI: Kimi K2 Thinking",
-      "contextLength": 262144,
-      "promptPerM": 0.6,
-      "completionPerM": 2.5,
-      "free": false
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "contextLength": 262144,
-      "promptPerM": 0.5,
-      "completionPerM": 2.5,
+      "promptPerM": 0.6,
+      "completionPerM": 3,
       "free": false
     },
     {
@@ -1798,16 +1942,16 @@
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "contextLength": 262144,
-      "promptPerM": 0.6712,
-      "completionPerM": 3.35,
+      "promptPerM": 0.63,
+      "completionPerM": 3.5,
       "free": false
     },
     {
       "id": "moonshotai/kimi-k3",
       "name": "MoonshotAI: Kimi K3",
       "contextLength": 1048576,
-      "promptPerM": 0.304,
-      "completionPerM": 11.936,
+      "promptPerM": 0.192,
+      "completionPerM": 15.9,
       "free": false
     },
     {
@@ -1819,9 +1963,41 @@
       "free": false
     },
     {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 1.85,
+      "completionPerM": 9.5,
+      "free": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "contextLength": 1048576,
+      "promptPerM": 1.41,
+      "completionPerM": 7.087,
+      "free": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:batch",
+      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.372,
+      "completionPerM": 5.583,
+      "free": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
       "id": "morph/morph-v3-fast",
       "name": "Morph: Morph V3 Fast",
-      "contextLength": 81920,
+      "contextLength": 262144,
       "promptPerM": 0.8,
       "completionPerM": 1.2,
       "free": false
@@ -1835,163 +2011,67 @@
       "free": false
     },
     {
-      "id": "nex-agi/nex-n2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
+      "id": "morph/morph-v3-large:batch",
+      "name": "Morph: Morph V3 Large (batch)",
       "contextLength": 262144,
-      "promptPerM": 0.025,
-      "completionPerM": 0.1,
+      "promptPerM": 0.45,
+      "completionPerM": 0.95,
       "free": false
     },
     {
-      "id": "nex-agi/nex-n2.5-pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
+      "id": "motif-technologies/motif-3",
+      "name": "Motif Technologies: Motif 3",
       "contextLength": 262144,
-      "promptPerM": 0.075,
-      "completionPerM": 0.25,
+      "promptPerM": 0.3,
+      "completionPerM": 1.2,
       "free": false
     },
     {
-      "id": "nousresearch/hermes-3-llama-3.1-405b",
-      "name": "Nous: Hermes 3 405B Instruct",
-      "contextLength": 131072,
-      "promptPerM": 1,
-      "completionPerM": 1,
-      "free": false
-    },
-    {
-      "id": "nousresearch/hermes-3-llama-3.1-70b",
-      "name": "Nous: Hermes 3 70B Instruct",
-      "contextLength": 131072,
-      "promptPerM": 0.7,
-      "completionPerM": 0.7,
-      "free": false
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "contextLength": 131072,
-      "promptPerM": 1,
-      "completionPerM": 3,
-      "free": false
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "contextLength": 262144,
-      "promptPerM": 0.06,
-      "completionPerM": 0.24,
-      "free": false
-    },
-    {
-      "id": "nvidia/nemotron-3-super-120b-a12b",
-      "name": "NVIDIA: Nemotron 3 Super",
-      "contextLength": 262144,
-      "promptPerM": 0.08,
-      "completionPerM": 0.45,
-      "free": false
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "name": "NVIDIA: Nemotron 3 Ultra",
+      "id": "nex-agi/nex-ic",
+      "name": "Nex AGI: Nex-IC",
       "contextLength": 262144,
       "promptPerM": 0.6,
       "completionPerM": 2.4,
       "free": false
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "contextLength": 131072,
-      "promptPerM": 0.2,
-      "completionPerM": 0.2,
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "name": "NVIDIA: Nemotron 3 Super",
+      "contextLength": 262144,
+      "promptPerM": 0.075,
+      "completionPerM": 0.4,
+      "free": false
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "contextLength": 262144,
+      "promptPerM": 0.3,
+      "completionPerM": 1.2,
       "free": false
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "contextLength": 262144,
-      "promptPerM": 0.07,
-      "completionPerM": 0.2,
+      "promptPerM": 0.025,
+      "completionPerM": 0.1,
       "free": false
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
       "name": "NVIDIA: Nemotron 3.5 Super VL",
       "contextLength": 1048576,
-      "promptPerM": 0.1,
-      "completionPerM": 0.4,
+      "promptPerM": 0.15,
+      "completionPerM": 0.47,
       "free": false
     },
     {
       "id": "nvidia/switchyard",
       "name": "NVIDIA: Switchyard",
       "contextLength": 1000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo",
-      "name": "OpenAI: GPT-3.5 Turbo",
-      "contextLength": 16385,
-      "promptPerM": 0.5,
-      "completionPerM": 1.5,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "contextLength": 4095,
-      "promptPerM": 1,
-      "completionPerM": 2,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "contextLength": 16385,
-      "promptPerM": 3,
-      "completionPerM": 4,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-instruct",
-      "name": "OpenAI: GPT-3.5 Turbo Instruct",
-      "contextLength": 4095,
-      "promptPerM": 1.5,
-      "completionPerM": 2,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo:batch",
-      "name": "OpenAI: GPT-3.5 Turbo (batch)",
-      "contextLength": 16385,
-      "promptPerM": 0.25,
-      "completionPerM": 0.75,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "contextLength": 8191,
-      "promptPerM": 30,
-      "completionPerM": 60,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-4-turbo",
-      "name": "OpenAI: GPT-4 Turbo",
-      "contextLength": 128000,
-      "promptPerM": 10,
-      "completionPerM": 30,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-4-turbo:batch",
-      "name": "OpenAI: GPT-4 Turbo (batch)",
-      "contextLength": 128000,
-      "promptPerM": 5,
-      "completionPerM": 15,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
@@ -2024,14 +2104,6 @@
       "contextLength": 1047576,
       "promptPerM": 0.1,
       "completionPerM": 0.4,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-4.1-nano:batch",
-      "name": "OpenAI: GPT-4.1 Nano (batch)",
-      "contextLength": 1047576,
-      "promptPerM": 0.05,
-      "completionPerM": 0.2,
       "free": false
     },
     {
@@ -2115,22 +2187,6 @@
       "free": false
     },
     {
-      "id": "openai/gpt-5-image",
-      "name": "OpenAI: GPT-5 Image",
-      "contextLength": 400000,
-      "promptPerM": 10,
-      "completionPerM": 10,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "contextLength": 400000,
-      "promptPerM": 2.5,
-      "completionPerM": 2,
-      "free": false
-    },
-    {
       "id": "openai/gpt-5-mini",
       "name": "OpenAI: GPT-5 Mini",
       "contextLength": 400000,
@@ -2139,51 +2195,11 @@
       "free": false
     },
     {
-      "id": "openai/gpt-5-mini:batch",
-      "name": "OpenAI: GPT-5 Mini (batch)",
-      "contextLength": 400000,
-      "promptPerM": 0.125,
-      "completionPerM": 1,
-      "free": false
-    },
-    {
       "id": "openai/gpt-5-nano",
       "name": "OpenAI: GPT-5 Nano",
       "contextLength": 400000,
       "promptPerM": 0.05,
       "completionPerM": 0.4,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-5-nano:batch",
-      "name": "OpenAI: GPT-5 Nano (batch)",
-      "contextLength": 400000,
-      "promptPerM": 0.025,
-      "completionPerM": 0.2,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-5-pro",
-      "name": "OpenAI: GPT-5 Pro",
-      "contextLength": 400000,
-      "promptPerM": 15,
-      "completionPerM": 120,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-5-pro:batch",
-      "name": "OpenAI: GPT-5 Pro (batch)",
-      "contextLength": 400000,
-      "promptPerM": 7.5,
-      "completionPerM": 60,
-      "free": false
-    },
-    {
-      "id": "openai/gpt-5:batch",
-      "name": "OpenAI: GPT-5 (batch)",
-      "contextLength": 400000,
-      "promptPerM": 0.625,
-      "completionPerM": 5,
       "free": false
     },
     {
@@ -2387,6 +2403,14 @@
       "free": false
     },
     {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "contextLength": 400000,
+      "promptPerM": 12.5,
+      "completionPerM": 75,
+      "free": false
+    },
+    {
       "id": "openai/gpt-5.6-luna",
       "name": "OpenAI: GPT-5.6 Luna",
       "contextLength": 1050000,
@@ -2422,32 +2446,32 @@
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "contextLength": 1050000,
-      "promptPerM": 4,
-      "completionPerM": 20,
+      "promptPerM": 5.5,
+      "completionPerM": 33,
       "free": false
     },
     {
       "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI: GPT-5.6 Sol Pro",
       "contextLength": 1050000,
-      "promptPerM": 4,
-      "completionPerM": 20,
+      "promptPerM": 5,
+      "completionPerM": 30,
       "free": false
     },
     {
       "id": "openai/gpt-5.6-sol-pro:batch",
       "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
       "contextLength": 1050000,
-      "promptPerM": 2,
-      "completionPerM": 10,
+      "promptPerM": 2.5,
+      "completionPerM": 15,
       "free": false
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
       "name": "OpenAI: GPT-5.6 Sol (batch)",
       "contextLength": 1050000,
-      "promptPerM": 2,
-      "completionPerM": 10,
+      "promptPerM": 2.5,
+      "completionPerM": 15,
       "free": false
     },
     {
@@ -2611,6 +2635,126 @@
       "free": false
     },
     {
+      "id": "openai/gpt-6.1-terra",
+      "name": "OpenAI: GPT-6.1 Terra",
+      "contextLength": 1050000,
+      "promptPerM": 1,
+      "completionPerM": 5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro",
+      "name": "OpenAI: GPT-6.1 Terra Pro",
+      "contextLength": 1050000,
+      "promptPerM": 1,
+      "completionPerM": 5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro:batch",
+      "name": "OpenAI: GPT-6.1 Terra Pro (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 0.5,
+      "completionPerM": 2.5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.1-terra:batch",
+      "name": "OpenAI: GPT-6.1 Terra (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 0.5,
+      "completionPerM": 2.5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "contextLength": 1050000,
+      "promptPerM": 8,
+      "completionPerM": 40,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
+      "contextLength": 1050000,
+      "promptPerM": 8,
+      "completionPerM": 40,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro:batch",
+      "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-astra:batch",
+      "name": "OpenAI: GPT-6.2 Astra (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "contextLength": 1050000,
+      "promptPerM": 40,
+      "completionPerM": 200,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "contextLength": 1050000,
+      "promptPerM": 2,
+      "completionPerM": 10,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro",
+      "name": "OpenAI: GPT-6.2 Sol Pro",
+      "contextLength": 1050000,
+      "promptPerM": 2,
+      "completionPerM": 10,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro:batch",
+      "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 1,
+      "completionPerM": 5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.2-sol:batch",
+      "name": "OpenAI: GPT-6.2 Sol (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 1,
+      "completionPerM": 5,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "contextLength": 1050000,
+      "promptPerM": 8,
+      "completionPerM": 40,
+      "free": false
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "contextLength": 1050000,
+      "promptPerM": 4,
+      "completionPerM": 20,
+      "free": false
+    },
+    {
       "id": "openai/gpt-audio",
       "name": "OpenAI: GPT Audio",
       "contextLength": 128000,
@@ -2638,8 +2782,8 @@
       "id": "openai/gpt-oss-120b",
       "name": "OpenAI: gpt-oss-120b",
       "contextLength": 131072,
-      "promptPerM": 0.15,
-      "completionPerM": 0.6,
+      "promptPerM": 0.09,
+      "completionPerM": 0.36,
       "free": false
     },
     {
@@ -2654,8 +2798,8 @@
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "contextLength": 131072,
-      "promptPerM": 0.018,
-      "completionPerM": 0.09,
+      "promptPerM": 0.03,
+      "completionPerM": 0.13,
       "free": false
     },
     {
@@ -2670,136 +2814,64 @@
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "contextLength": 131072,
-      "promptPerM": 0.075,
-      "completionPerM": 0.3,
-      "free": false
-    },
-    {
-      "id": "openai/o1",
-      "name": "OpenAI: o1",
-      "contextLength": 200000,
-      "promptPerM": 15,
-      "completionPerM": 60,
-      "free": false
-    },
-    {
-      "id": "openai/o1-pro",
-      "name": "OpenAI: o1-pro",
-      "contextLength": 200000,
-      "promptPerM": 150,
-      "completionPerM": 600,
-      "free": false
-    },
-    {
-      "id": "openai/o3",
-      "name": "OpenAI: o3",
-      "contextLength": 200000,
-      "promptPerM": 2,
-      "completionPerM": 8,
-      "free": false
-    },
-    {
-      "id": "openai/o3-mini",
-      "name": "OpenAI: o3 Mini",
-      "contextLength": 200000,
-      "promptPerM": 1.1,
-      "completionPerM": 4.4,
-      "free": false
-    },
-    {
-      "id": "openai/o3-mini-high",
-      "name": "OpenAI: o3 Mini High",
-      "contextLength": 200000,
-      "promptPerM": 1.1,
-      "completionPerM": 4.4,
-      "free": false
-    },
-    {
-      "id": "openai/o3-mini:batch",
-      "name": "OpenAI: o3 Mini (batch)",
-      "contextLength": 200000,
-      "promptPerM": 0.55,
-      "completionPerM": 2.2,
-      "free": false
-    },
-    {
-      "id": "openai/o3-pro",
-      "name": "OpenAI: o3 Pro",
-      "contextLength": 200000,
-      "promptPerM": 20,
-      "completionPerM": 80,
-      "free": false
-    },
-    {
-      "id": "openai/o3:batch",
-      "name": "OpenAI: o3 (batch)",
-      "contextLength": 200000,
-      "promptPerM": 1,
-      "completionPerM": 4,
-      "free": false
-    },
-    {
-      "id": "openai/o4-mini",
-      "name": "OpenAI: o4 Mini",
-      "contextLength": 200000,
-      "promptPerM": 1.1,
-      "completionPerM": 4.4,
-      "free": false
-    },
-    {
-      "id": "openai/o4-mini-high",
-      "name": "OpenAI: o4 Mini High",
-      "contextLength": 200000,
-      "promptPerM": 1.1,
-      "completionPerM": 4.4,
-      "free": false
-    },
-    {
-      "id": "openai/o4-mini:batch",
-      "name": "OpenAI: o4 Mini (batch)",
-      "contextLength": 200000,
-      "promptPerM": 0.55,
-      "completionPerM": 2.2,
+      "promptPerM": 0.17,
+      "completionPerM": 0.36,
       "free": false
     },
     {
       "id": "openrouter/auto",
       "name": "Auto Router",
       "contextLength": 2000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
       "id": "openrouter/auto-beta",
       "name": "Auto Router (Beta)",
       "contextLength": 2000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
+      "free": false
+    },
+    {
+      "id": "openrouter/auto-code",
+      "name": "Auto Code",
+      "contextLength": 2000000,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
       "id": "openrouter/bodybuilder",
       "name": "Body Builder (beta)",
       "contextLength": 128000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
       "id": "openrouter/fusion",
       "name": "OpenRouter: Fusion",
       "contextLength": 1000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
       "id": "openrouter/pareto-code",
       "name": "Pareto Code Router",
       "contextLength": 2000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
+      "free": false
+    },
+    {
+      "id": "particle-ai/particle-1",
+      "name": "Particle AI: Particle-1",
+      "contextLength": 1048576,
+      "promptPerM": 0.07,
+      "completionPerM": 0.5,
       "free": false
     },
     {
@@ -2859,19 +2931,11 @@
       "free": false
     },
     {
-      "id": "poolside/laguna-s-2.1",
-      "name": "Poolside: Laguna S 2.1",
+      "id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
       "contextLength": 1048576,
-      "promptPerM": 0.09,
-      "completionPerM": 0.18,
-      "free": false
-    },
-    {
-      "id": "poolside/laguna-xs-2.1",
-      "name": "Poolside: Laguna XS 2.1",
-      "contextLength": 262144,
-      "promptPerM": 0.06,
-      "completionPerM": 0.12,
+      "promptPerM": 0.1,
+      "completionPerM": 0.4,
       "free": false
     },
     {
@@ -2883,19 +2947,19 @@
       "free": false
     },
     {
+      "id": "prism-ml/ternary-bonsai-2-9b",
+      "name": "PrismML: Ternary Bonsai 2 9B",
+      "contextLength": 262144,
+      "promptPerM": 0.08,
+      "completionPerM": 0.13,
+      "free": false
+    },
+    {
       "id": "qwen/qwen-2.5-72b-instruct",
       "name": "Qwen2.5 72B Instruct",
       "contextLength": 32768,
       "promptPerM": 0.36,
       "completionPerM": 0.4,
-      "free": false
-    },
-    {
-      "id": "qwen/qwen-2.5-7b-instruct",
-      "name": "Qwen: Qwen2.5 7B Instruct",
-      "contextLength": 32768,
-      "promptPerM": 0.1,
-      "completionPerM": 0.2,
       "free": false
     },
     {
@@ -2934,16 +2998,8 @@
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "contextLength": 262144,
-      "promptPerM": 0.09,
-      "completionPerM": 0.55,
-      "free": false
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-thinking-2507",
-      "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-      "contextLength": 128000,
-      "promptPerM": 0.45,
-      "completionPerM": 3.5,
+      "promptPerM": 0.14,
+      "completionPerM": 0.8,
       "free": false
     },
     {
@@ -2958,7 +3014,7 @@
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "contextLength": 262144,
-      "promptPerM": 0.09,
+      "promptPerM": 0.1,
       "completionPerM": 0.3,
       "free": false
     },
@@ -2982,8 +3038,8 @@
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "contextLength": 262144,
-      "promptPerM": 0.07,
-      "completionPerM": 0.28,
+      "promptPerM": 0.15,
+      "completionPerM": 0.6,
       "free": false
     },
     {
@@ -3011,14 +3067,6 @@
       "free": false
     },
     {
-      "id": "qwen/qwen3-next-80b-a3b-thinking",
-      "name": "Qwen: Qwen3 Next 80B A3B Thinking",
-      "contextLength": 262144,
-      "promptPerM": 0.15,
-      "completionPerM": 1.2,
-      "free": false
-    },
-    {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
       "contextLength": 262144,
@@ -3032,14 +3080,6 @@
       "contextLength": 262144,
       "promptPerM": 0.15,
       "completionPerM": 0.6,
-      "free": false
-    },
-    {
-      "id": "qwen/qwen3-vl-30b-a3b-thinking",
-      "name": "Qwen: Qwen3 VL 30B A3B Thinking",
-      "contextLength": 262144,
-      "promptPerM": 0.29,
-      "completionPerM": 1,
       "free": false
     },
     {
@@ -3067,6 +3107,14 @@
       "free": false
     },
     {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.225,
+      "completionPerM": 1.88,
+      "free": false
+    },
+    {
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "contextLength": 262144,
@@ -3078,16 +3126,16 @@
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen: Qwen3.5 397B A17B",
       "contextLength": 262144,
-      "promptPerM": 0.5,
-      "completionPerM": 3.6,
+      "promptPerM": 0.45,
+      "completionPerM": 3,
       "free": false
     },
     {
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "contextLength": 262144,
-      "promptPerM": 0.1,
-      "completionPerM": 0.15,
+      "promptPerM": 0.085,
+      "completionPerM": 0.125,
       "free": false
     },
     {
@@ -3118,16 +3166,24 @@
       "id": "qwen/qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
       "contextLength": 262144,
-      "promptPerM": 0.25,
-      "completionPerM": 2,
+      "promptPerM": 0.45,
+      "completionPerM": 3.2,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.31,
+      "completionPerM": 3.04,
       "free": false
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "contextLength": 262144,
-      "promptPerM": 0.15,
-      "completionPerM": 1,
+      "promptPerM": 0.12,
+      "completionPerM": 0.9,
       "free": false
     },
     {
@@ -3181,7 +3237,7 @@
     {
       "id": "qwen/qwen3.8-2.4t-a95b",
       "name": "Qwen: Qwen3.8 2.4T A95B",
-      "contextLength": 1048576,
+      "contextLength": 1000000,
       "promptPerM": 2,
       "completionPerM": 6,
       "free": false
@@ -3189,9 +3245,25 @@
     {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
-      "contextLength": 1000000,
-      "promptPerM": 0.24,
-      "completionPerM": 2.2,
+      "contextLength": 1024000,
+      "promptPerM": 0.06,
+      "completionPerM": 1.96,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen3.8-27b:batch",
+      "name": "Qwen: Qwen3.8 27B (batch)",
+      "contextLength": 262144,
+      "promptPerM": 0.16,
+      "completionPerM": 2,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.04,
+      "completionPerM": 1.25,
       "free": false
     },
     {
@@ -3211,6 +3283,14 @@
       "free": false
     },
     {
+      "id": "qwen/qwen3.8-max-0902:batch",
+      "name": "Qwen: Qwen3.8 Max (0902) (batch)",
+      "contextLength": 262144,
+      "promptPerM": 1.15,
+      "completionPerM": 3.45,
+      "free": false
+    },
+    {
       "id": "qwen/qwen3.8-max-prime",
       "name": "Qwen: Qwen3.8 Max Prime",
       "contextLength": 1000000,
@@ -3227,11 +3307,51 @@
       "free": false
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "contextLength": 1048576,
+      "promptPerM": 0.02,
+      "completionPerM": 0.15,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "contextLength": 1048576,
+      "promptPerM": 0.03,
+      "completionPerM": 0.18,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.029,
+      "completionPerM": 0.175,
+      "free": false
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "contextLength": 1000000,
+      "promptPerM": 1.425,
+      "completionPerM": 4.275,
+      "free": false
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "name": "RadixArk: DaisyRose 27B",
+      "contextLength": 262144,
+      "promptPerM": 0.2,
+      "completionPerM": 2.5,
+      "free": false
+    },
+    {
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "contextLength": 1048576,
-      "promptPerM": 1,
-      "completionPerM": 3,
+      "promptPerM": 0.125,
+      "completionPerM": 0.4,
       "free": false
     },
     {
@@ -3267,6 +3387,14 @@
       "free": false
     },
     {
+      "id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "contextLength": 131072,
+      "promptPerM": 0.2,
+      "completionPerM": 0.6,
+      "free": false
+    },
+    {
       "id": "sakana/fugu-max",
       "name": "Sakana: Fugu Max",
       "contextLength": 1000000,
@@ -3294,8 +3422,8 @@
       "id": "sakana/sakana-namazu",
       "name": "Sakana: Sakana Namazu",
       "contextLength": 262144,
-      "promptPerM": 0.95,
-      "completionPerM": 4,
+      "promptPerM": 1.9,
+      "completionPerM": 6,
       "free": false
     },
     {
@@ -3304,22 +3432,6 @@
       "contextLength": 8192,
       "promptPerM": 0.04,
       "completionPerM": 0.05,
-      "free": false
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "contextLength": 131072,
-      "promptPerM": 0.85,
-      "completionPerM": 0.85,
-      "free": false
-    },
-    {
-      "id": "sao10k/l3.3-euryale-70b",
-      "name": "Sao10K: Llama 3.3 Euryale 70B",
-      "contextLength": 131072,
-      "promptPerM": 0.65,
-      "completionPerM": 0.75,
       "free": false
     },
     {
@@ -3339,35 +3451,27 @@
       "free": false
     },
     {
-      "id": "stepfun/step-3.5-flash",
-      "name": "StepFun: Step 3.5 Flash",
-      "contextLength": 262144,
-      "promptPerM": 0.1,
-      "completionPerM": 0.3,
-      "free": false
-    },
-    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
-      "contextLength": 262144,
+      "contextLength": 256000,
       "promptPerM": 0.2,
       "completionPerM": 1.15,
       "free": false
     },
     {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
       "contextLength": 1048576,
       "promptPerM": 1,
       "completionPerM": 2.7,
       "free": false
     },
     {
-      "id": "tencent/hunyuan-a13b-instruct",
-      "name": "Tencent: Hunyuan A13B Instruct",
-      "contextLength": 131072,
-      "promptPerM": 0.14,
-      "completionPerM": 0.57,
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "contextLength": 4194304,
+      "promptPerM": 0.05,
+      "completionPerM": 0.25,
       "free": false
     },
     {
@@ -3395,27 +3499,19 @@
       "free": false
     },
     {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "contextLength": 262144,
-      "promptPerM": 0.132,
-      "completionPerM": 0.528,
-      "free": false
-    },
-    {
-      "id": "tencent/hy3-preview",
-      "name": "Tencent: Hy3 preview",
-      "contextLength": 262144,
-      "promptPerM": 0.18,
-      "completionPerM": 0.6,
-      "free": false
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
+      "id": "tencent/hy4",
+      "name": "Tencent: Hy4",
       "contextLength": 1048576,
-      "promptPerM": 0.834,
-      "completionPerM": 2.501,
+      "promptPerM": 0.417,
+      "completionPerM": 1.2505,
+      "free": false
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "contextLength": 1048576,
+      "promptPerM": 0.07,
+      "completionPerM": 0.281,
       "free": false
     },
     {
@@ -3445,9 +3541,41 @@
     {
       "id": "thinkingmachines/inkling",
       "name": "Thinking Machines: Inkling",
+      "contextLength": 1048576,
+      "promptPerM": 1.2,
+      "completionPerM": 5,
+      "free": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "contextLength": 1048576,
+      "promptPerM": 0.06,
+      "completionPerM": 0.24,
+      "free": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "contextLength": 262144,
+      "promptPerM": 0.06,
+      "completionPerM": 0.24,
+      "free": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "contextLength": 1048576,
+      "promptPerM": 0.15,
+      "completionPerM": 0.5,
+      "free": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
       "contextLength": 524288,
-      "promptPerM": 1,
-      "completionPerM": 4.05,
+      "promptPerM": 0.3,
+      "completionPerM": 1,
       "free": false
     },
     {
@@ -3459,59 +3587,51 @@
       "free": false
     },
     {
+      "id": "thinkingmachines/inkling-small:batch",
+      "name": "Thinking Machines: Inkling Small (batch)",
+      "contextLength": 524288,
+      "promptPerM": 0.36,
+      "completionPerM": 0.96,
+      "free": false
+    },
+    {
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "contextLength": 131072,
+      "promptPerM": 1,
+      "completionPerM": 2.625,
+      "free": false
+    },
+    {
       "id": "typesafe/jev-router",
       "name": "TypeSafe: Jev Router",
       "contextLength": 1000000,
-      "promptPerM": -1000000,
-      "completionPerM": -1000000,
+      "promptPerM": null,
+      "completionPerM": null,
       "free": false
     },
     {
-      "id": "unbiased/pareto-26.10",
-      "name": "Pareto 26.10",
-      "contextLength": 1048576,
-      "promptPerM": 0.8,
-      "completionPerM": 3.2,
-      "free": false
-    },
-    {
-      "id": "unbiased/pareto-26.9",
-      "name": "Pareto 26.9",
-      "contextLength": 262144,
-      "promptPerM": 2.5,
-      "completionPerM": 7.5,
-      "free": false
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "contextLength": 6144,
-      "promptPerM": 0.35,
-      "completionPerM": 0.65,
-      "free": false
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
+      "id": "upstage/solar-mini-4-5",
+      "name": "Upstage: Solar Mini 4.5",
       "contextLength": 524288,
-      "promptPerM": 0.05,
-      "completionPerM": 0.2,
+      "promptPerM": 0.03,
+      "completionPerM": 0.12,
       "free": false
     },
     {
-      "id": "upstage/solar-pro-3",
-      "name": "Upstage: Solar Pro 3",
-      "contextLength": 131072,
-      "promptPerM": 0.15,
-      "completionPerM": 0.6,
+      "id": "upstage/solar-pro-4-contributor",
+      "name": "Upstage: Solar Pro 4 Contributor",
+      "contextLength": 524288,
+      "promptPerM": 0.09,
+      "completionPerM": 0.36,
       "free": false
     },
     {
       "id": "upstage/solar-pro4",
       "name": "Upstage: Solar Pro 4",
       "contextLength": 524288,
-      "promptPerM": 0.09,
-      "completionPerM": 0.36,
+      "promptPerM": 0.15,
+      "completionPerM": 0.6,
       "free": false
     },
     {
@@ -3524,7 +3644,7 @@
     },
     {
       "id": "x-ai/grok-4.20",
-      "name": "SpaceXAI: Grok 4.20",
+      "name": "SpaceXSI: Grok 4.20",
       "contextLength": 2000000,
       "promptPerM": 1.25,
       "completionPerM": 2.5,
@@ -3532,7 +3652,7 @@
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
-      "name": "SpaceXAI: Grok 4.20 Multi-Agent",
+      "name": "SpaceXSI: Grok 4.20 Multi-Agent",
       "contextLength": 2000000,
       "promptPerM": 1.25,
       "completionPerM": 2.5,
@@ -3540,7 +3660,7 @@
     },
     {
       "id": "x-ai/grok-4.3",
-      "name": "SpaceXAI: Grok 4.3",
+      "name": "SpaceXSI: Grok 4.3",
       "contextLength": 1000000,
       "promptPerM": 1.25,
       "completionPerM": 2.5,
@@ -3548,7 +3668,7 @@
     },
     {
       "id": "x-ai/grok-4.3:batch",
-      "name": "SpaceXAI: Grok 4.3 (batch)",
+      "name": "SpaceXSI: Grok 4.3 (batch)",
       "contextLength": 1000000,
       "promptPerM": 1,
       "completionPerM": 2,
@@ -3556,7 +3676,7 @@
     },
     {
       "id": "x-ai/grok-4.5",
-      "name": "SpaceXAI: Grok 4.5",
+      "name": "SpaceXSI: Grok 4.5",
       "contextLength": 500000,
       "promptPerM": 2,
       "completionPerM": 6,
@@ -3564,56 +3684,56 @@
     },
     {
       "id": "x-ai/grok-4.6",
-      "name": "SpaceXAI: Grok 4.6",
+      "name": "SpaceXSI: Grok 4.6",
       "contextLength": 500000,
       "promptPerM": 2,
       "completionPerM": 6,
+      "free": false
+    },
+    {
+      "id": "x-ai/grok-4.6:batch",
+      "name": "SpaceXSI: Grok 4.6 (batch)",
+      "contextLength": 500000,
+      "promptPerM": 1.6,
+      "completionPerM": 4.8,
       "free": false
     },
     {
       "id": "x-ai/grok-4.7",
-      "name": "SpaceXAI: Grok 4.7",
+      "name": "SpaceXSI: Grok 4.7",
       "contextLength": 500000,
       "promptPerM": 2,
       "completionPerM": 6,
       "free": false
     },
     {
-      "id": "x-ai/grok-build-0.1",
-      "name": "SpaceXAI: Grok Build 0.1",
-      "contextLength": 256000,
-      "promptPerM": 1,
-      "completionPerM": 2,
-      "free": false
-    },
-    {
-      "id": "xiaomi/mimo-v2.5",
-      "name": "Xiaomi: MiMo-V2.5",
-      "contextLength": 1050000,
-      "promptPerM": 0.14,
-      "completionPerM": 0.28,
-      "free": false
-    },
-    {
-      "id": "xiaomi/mimo-v2.5-pro",
-      "name": "Xiaomi: MiMo-V2.5-Pro",
-      "contextLength": 1050000,
-      "promptPerM": 0.435,
-      "completionPerM": 0.87,
+      "id": "x-ai/grok-4.7:batch",
+      "name": "SpaceXSI: Grok 4.7 (batch)",
+      "contextLength": 500000,
+      "promptPerM": 1.6,
+      "completionPerM": 4.8,
       "free": false
     },
     {
       "id": "xiaomi/mimo-v2.6-flash",
       "name": "Xiaomi: MiMo-V2.6-Flash",
-      "contextLength": 1050000,
+      "contextLength": 1048576,
       "promptPerM": 0.14,
       "completionPerM": 0.28,
       "free": false
     },
     {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "contextLength": 1048576,
+      "promptPerM": 0.5,
+      "completionPerM": 1,
+      "free": false
+    },
+    {
       "id": "xiaomi/mimo-v2.6-pro",
       "name": "Xiaomi: MiMo-V2.6-Pro",
-      "contextLength": 1050000,
+      "contextLength": 1048576,
       "promptPerM": 0.435,
       "completionPerM": 0.87,
       "free": false
@@ -3627,33 +3747,17 @@
       "free": false
     },
     {
-      "id": "z-ai/glm-4.5",
-      "name": "Z.ai: GLM 4.5",
-      "contextLength": 131072,
-      "promptPerM": 0.6,
-      "completionPerM": 2.2,
-      "free": false
-    },
-    {
       "id": "z-ai/glm-4.5-air",
       "name": "Z.ai: GLM 4.5 Air",
       "contextLength": 131072,
-      "promptPerM": 0.13,
-      "completionPerM": 0.85,
-      "free": false
-    },
-    {
-      "id": "z-ai/glm-4.5v",
-      "name": "Z.ai: GLM 4.5V",
-      "contextLength": 65536,
-      "promptPerM": 0.6,
-      "completionPerM": 1.8,
+      "promptPerM": 0.2,
+      "completionPerM": 1.1,
       "free": false
     },
     {
       "id": "z-ai/glm-4.6",
       "name": "Z.ai: GLM 4.6",
-      "contextLength": 204800,
+      "contextLength": 202752,
       "promptPerM": 0.5,
       "completionPerM": 2,
       "free": false
@@ -3669,15 +3773,15 @@
     {
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
-      "contextLength": 204800,
-      "promptPerM": 0.54,
-      "completionPerM": 1.98,
+      "contextLength": 202752,
+      "promptPerM": 0.4,
+      "completionPerM": 1.75,
       "free": false
     },
     {
       "id": "z-ai/glm-4.7-flash",
       "name": "Z.ai: GLM 4.7 Flash",
-      "contextLength": 200000,
+      "contextLength": 131072,
       "promptPerM": 0.0605,
       "completionPerM": 0.4,
       "free": false
@@ -3686,16 +3790,8 @@
       "id": "z-ai/glm-5",
       "name": "Z.ai: GLM 5",
       "contextLength": 204800,
-      "promptPerM": 1,
-      "completionPerM": 3.2,
-      "free": false
-    },
-    {
-      "id": "z-ai/glm-5-turbo",
-      "name": "Z.ai: GLM 5 Turbo",
-      "contextLength": 202752,
-      "promptPerM": 1.2,
-      "completionPerM": 4,
+      "promptPerM": 0.6,
+      "completionPerM": 1.92,
       "free": false
     },
     {
@@ -3704,6 +3800,14 @@
       "contextLength": 204800,
       "promptPerM": 0.966,
       "completionPerM": 3.036,
+      "free": false
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "contextLength": 202752,
+      "promptPerM": 1.25,
+      "completionPerM": 4,
       "free": false
     },
     {
@@ -3718,24 +3822,32 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "contextLength": 1048576,
-      "promptPerM": 0.079,
-      "completionPerM": 1.8,
+      "promptPerM": 0.0774,
+      "completionPerM": 1.554,
       "free": false
     },
     {
       "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "contextLength": 1048576,
-      "promptPerM": 0.048,
-      "completionPerM": 0.2,
+      "promptPerM": 0.075,
+      "completionPerM": 0.25,
       "free": false
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
       "name": "Z.ai: GLM 5.3 Flash (batch)",
       "contextLength": 1048576,
-      "promptPerM": 0.05,
-      "completionPerM": 0.18,
+      "promptPerM": 0.023,
+      "completionPerM": 0.068,
+      "free": false
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 0.08,
+      "completionPerM": 0.5,
       "free": false
     },
     {
@@ -3747,19 +3859,43 @@
       "free": false
     },
     {
+      "id": "z-ai/glm-5.3-flashx-legal",
+      "name": "Z.ai: GLM 5.3 FlashX Legal",
+      "contextLength": 1048576,
+      "promptPerM": 0.37,
+      "completionPerM": 1.25,
+      "free": false
+    },
+    {
       "id": "z-ai/glm-5.3-prime",
       "name": "Z.ai: GLM 5.3 Prime",
       "contextLength": 1000000,
-      "promptPerM": 2.8,
-      "completionPerM": 8.8,
+      "promptPerM": 1.68,
+      "completionPerM": 5.28,
       "free": false
     },
     {
       "id": "z-ai/glm-5.3:batch",
       "name": "Z.ai: GLM 5.3 (batch)",
       "contextLength": 1048576,
-      "promptPerM": 0.45,
-      "completionPerM": 2,
+      "promptPerM": 0.28,
+      "completionPerM": 1.249,
+      "free": false
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "contextLength": 1048576,
+      "promptPerM": 1.8,
+      "completionPerM": 5.75,
+      "free": false
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "contextLength": 1048576,
+      "promptPerM": 1.4,
+      "completionPerM": 4.4,
       "free": false
     },
     {

@@ -1,87 +1,69 @@
 {
   "source": "hackernews",
-  "fetchedAt": "2026-10-18T13:50:35.116Z",
+  "fetchedAt": "2026-12-23T05:42:16.071Z",
   "items": [
     {
       "kind": "launch",
       "source": "hackernews",
-      "title": "Show HN: Independent LLM benchmark index tracking 22 frontier models",
-      "url": "https://news.ycombinator.com/item?id=50140560",
-      "detail": "https://vibecoderjournal.com/rankings/",
-      "stats": "▲ 1 · 💬 0",
-      "when": "2026-10-18T12:36:53Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Shipback – SFTP deploys your AI agent can undo",
-      "url": "https://news.ycombinator.com/item?id=50140229",
-      "detail": "https://github.com/aldohushi1-stack/shipback-sftp",
-      "stats": "▲ 4 · 💬 0",
-      "when": "2026-10-18T11:48:48Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Flying Car AI – make your car or your product fly from one photo",
-      "url": "https://news.ycombinator.com/item?id=50140152",
-      "detail": "https://flyingcar-ai.org",
-      "stats": "▲ 1 · 💬 0",
-      "when": "2026-10-18T11:38:42Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Chrome extension that types one prompt into many AI chat tabs",
-      "url": "https://news.ycombinator.com/item?id=50139795",
-      "detail": "https://chromewebstore.google.com/detail/use-multiple-chat-ai-at-o/pcpciffaliaooacnhiefjiegigjidehp",
-      "stats": "▲ 1 · 💬 0",
-      "when": "2026-10-18T10:36:16Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: AIOps Cockpit – An open-source AI SRE with human-in-the-loop safety",
-      "url": "https://news.ycombinator.com/item?id=50139640",
-      "detail": "https://github.com/matricphase-dot/aiops",
-      "stats": "▲ 1 · 💬 0",
-      "when": "2026-10-18T10:11:16Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Benchmarking LLM ability to code in an adversarial language",
-      "url": "https://news.ycombinator.com/item?id=50139549",
-      "detail": "https://bench.killswitch-lang.org/",
-      "stats": "▲ 3 · 💬 1",
-      "when": "2026-10-18T09:53:06Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Open-Source BitTorrent Client for macOS That Looks Nice",
-      "url": "https://news.ycombinator.com/item?id=50139493",
-      "detail": "https://github.com/kronzhq/torrie",
-      "stats": "▲ 1 · 💬 0",
-      "when": "2026-10-18T09:41:31Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Risphai – picks the AI model, tools and prompt for each request",
-      "url": "https://news.ycombinator.com/item?id=50139344",
-      "detail": "https://risphai.com",
-      "stats": "▲ 1 · 💬 2",
-      "when": "2026-10-18T09:11:39Z"
-    },
-    {
-      "kind": "launch",
-      "source": "hackernews",
-      "title": "Show HN: Connecting Captions Local Private AI Interpreter",
-      "url": "https://news.ycombinator.com/item?id=50138839",
-      "detail": "https://local-host.ai/connectingCaptions/",
+      "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+      "url": "https://news.ycombinator.com/item?id=51018468",
+      "detail": "https://github.com/ambujone/frugl",
       "stats": "▲ 2 · 💬 0",
-      "when": "2026-10-18T07:41:31Z"
+      "when": "2026-12-23T04:43:21Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://news.ycombinator.com/item?id=51017780",
+      "detail": "https://github.com/zachgrayio/freehands",
+      "stats": "▲ 8 · 💬 4",
+      "when": "2026-12-23T03:00:31Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: AI Chicken",
+      "url": "https://news.ycombinator.com/item?id=51017413",
+      "detail": "https://chicken.fluphies.dev/",
+      "stats": "▲ 2 · 💬 0",
+      "when": "2026-12-23T02:19:21Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
+      "url": "https://news.ycombinator.com/item?id=51016629",
+      "detail": "https://codeosx.dev",
+      "stats": "▲ 2 · 💬 0",
+      "when": "2026-12-23T00:47:55Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+      "url": "https://news.ycombinator.com/item?id=51016012",
+      "detail": "https://arena.salihy.com",
+      "stats": "▲ 2 · 💬 0",
+      "when": "2026-12-22T23:54:26Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: Loopi, AI/Automation power tools for everyone",
+      "url": "https://news.ycombinator.com/item?id=51015784",
+      "detail": "https://loopibot.com/",
+      "stats": "▲ 2 · 💬 0",
+      "when": "2026-12-22T23:34:54Z"
+    },
+    {
+      "kind": "launch",
+      "source": "hackernews",
+      "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+      "url": "https://news.ycombinator.com/item?id=51014124",
+      "detail": "https://truediff.onetothousand.com",
+      "stats": "▲ 2 · 💬 0",
+      "when": "2026-12-22T21:40:07Z"
     }
   ]
 }

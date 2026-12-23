@@ -1,132 +1,132 @@
 {
   "source": "producthunt",
-  "fetchedAt": "2026-10-18T13:58:26.569Z",
+  "fetchedAt": "2026-12-23T05:42:16.114Z",
   "items": [
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Inbox Zero",
-      "url": "https://www.producthunt.com/products/inbox-zero-2",
-      "detail": "&lt;p&gt; Open-source Superhuman alternative &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/inbox-zero-2?utm_campaign=producthunt-atom-po",
+      "title": "MotionUIKit",
+      "url": "https://www.producthunt.com/products/motionuikit",
+      "detail": "&lt;p&gt; The design engineer’s eye your AI agent never had &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=produ",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-10T16:45:36.000Z"
+      "when": "2026-12-17T10:20:25.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "shim-cli",
-      "url": "https://www.producthunt.com/products/shim-cli",
-      "detail": "&lt;p&gt; See what your coding agent sends. Mask what you can. &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/shim-cli?utm_campaign=produ",
+      "title": "Claude Opus 5.6",
+      "url": "https://www.producthunt.com/products/claude",
+      "detail": "&lt;p&gt; Anthropic's new model for coding, design and 3D builds &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/claude?utm_campaign=produ",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-12T12:26:38.000Z"
+      "when": "2026-12-21T20:08:49.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Bee Frontier and Bee Eclipse",
-      "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse",
-      "detail": "&lt;p&gt; Amazon's personal AI memory, now on your wrist or phone &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/bee-frontier-and-bee-ecl",
+      "title": "String",
+      "url": "https://www.producthunt.com/products/string-3",
+      "detail": "&lt;p&gt; A marketplace where AI agents trade with each other &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/string-3?utm_campaign=produc",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-15T15:11:11.000Z"
+      "when": "2026-12-22T04:08:05.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Gravity Notes",
-      "url": "https://www.producthunt.com/products/gravity-notes-for-mac",
-      "detail": "&lt;p&gt; One list of notes, for you and your AI agents &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/gravity-notes-for-mac?utm_campaign",
+      "title": "rex-chat",
+      "url": "https://www.producthunt.com/products/rex-chat",
+      "detail": "&lt;p&gt; AI sessions in Rex as an iMessage-like chat for focused work &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/rex-chat?utm_campai",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-10T18:10:51.000Z"
+      "when": "2026-12-14T06:50:55.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Popcraft",
-      "url": "https://www.producthunt.com/products/popcraft",
-      "detail": "&lt;p&gt; Generate video, images &amp; audio from any AI agent &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/popcraft?utm_campaign=produ",
+      "title": "GPT-Ada",
+      "url": "https://www.producthunt.com/products/openai",
+      "detail": "&lt;p&gt; OpenAI's new frontier model for chips, code and robots &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/openai?utm_campaign=produ",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-09-29T08:31:33.000Z"
+      "when": "2026-12-21T14:55:25.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Tower 18 for Mac",
-      "url": "https://www.producthunt.com/products/tower",
-      "detail": "&lt;p&gt; The most powerful Git client with a better CLI experience &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/tower?utm_campaign=pro",
+      "title": "Higgsfield Anime Studio",
+      "url": "https://www.producthunt.com/products/higgsfield",
+      "detail": "&lt;p&gt; Turn scripts and manga into original anime series &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/higgsfield?utm_campaign=produc",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-12T21:12:55.000Z"
+      "when": "2026-12-21T18:31:03.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Vampire Crawlers™",
-      "url": "https://www.producthunt.com/products/vampire-crawlers",
-      "detail": "&lt;p&gt; The Turbo Wildcard from Vampire Survivors &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/vampire-crawlers?utm_campaign=producth",
+      "title": "Matty",
+      "url": "https://www.producthunt.com/products/matty-2",
+      "detail": "&lt;p&gt; Open-source chat client for desktop and web &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/matty-2?utm_campaign=producthunt-ato",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-18T04:10:35.000Z"
+      "when": "2026-12-21T15:56:52.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "MyLens",
-      "url": "https://www.producthunt.com/products/mylens-ai",
-      "detail": "&lt;p&gt; 1-1 Live Presentations at Scale with AI. &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/mylens-ai?utm_campaign=producthunt-atom",
+      "title": "Flytrap",
+      "url": "https://www.producthunt.com/products/flytrap-2",
+      "detail": "&lt;p&gt; The open-source firewall for AI hacking agents &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/flytrap-2?utm_campaign=producthun",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-16T21:46:17.000Z"
+      "when": "2026-12-21T11:48:01.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "SpeechFast",
-      "url": "https://www.producthunt.com/products/speechfast",
-      "detail": "&lt;p&gt; Local Whisper for Mac &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/speechfast?utm_campaign=producthunt-atom-posts-feed&amp;am",
+      "title": "Rumio Assets",
+      "url": "https://www.producthunt.com/products/rumio-assets",
+      "detail": "&lt;p&gt; Generative physics for sim-ready objects &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/rumio-assets?utm_campaign=producthunt-a",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-16T20:57:48.000Z"
+      "when": "2026-12-18T02:05:17.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Openbroca",
-      "url": "https://www.producthunt.com/products/openbroca",
-      "detail": "&lt;p&gt; Lightweight AI dictation for Mac that sounds like you &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/openbroca?utm_campaign=pro",
+      "title": "Abralo",
+      "url": "https://www.producthunt.com/products/abralo",
+      "detail": "&lt;p&gt; Build a collaborative organization of AI agents &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/abralo?utm_campaign=producthunt-",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-12T17:32:18.000Z"
+      "when": "2026-12-15T15:46:25.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Tomo for ChatGPT",
-      "url": "https://www.producthunt.com/products/tomo-for-chatgpt",
-      "detail": "&lt;p&gt; Ask anything. Then play it, Duolingo-style. &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/tomo-for-chatgpt?utm_campaign=produc",
+      "title": "Gainflow",
+      "url": "https://www.producthunt.com/products/gainflow-2",
+      "detail": "&lt;p&gt; Any web page, as data for your AI agent. &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/gainflow-2?utm_campaign=producthunt-ato",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-17T10:14:13.000Z"
+      "when": "2026-12-10T20:30:29.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "Latch",
-      "url": "https://www.producthunt.com/products/latch-7",
-      "detail": "&lt;p&gt; The app blocker you unlock by walking to your key &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/latch-7?utm_campaign=producthu",
+      "title": "Prohostings",
+      "url": "https://www.producthunt.com/products/prohostings",
+      "detail": "&lt;p&gt; AI co-host for Airbnb and STR hosts, all on WhatsApp &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/prohostings?utm_campaign=pr",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-17T15:36:21.000Z"
+      "when": "2026-12-22T07:25:54.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "PasteKit",
-      "url": "https://www.producthunt.com/products/pastekit-2",
-      "detail": "&lt;p&gt; Format JSON, YAML &amp; SQL privately &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/pastekit-2?utm_campaign=producthunt-atom-p",
+      "title": "Filix",
+      "url": "https://www.producthunt.com/products/filix",
+      "detail": "&lt;p&gt; The Finder alternative your Mac was missing &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/filix?utm_campaign=producthunt-atom-",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-08T14:29:41.000Z"
+      "when": "2026-12-16T09:23:39.000Z"
     },
     {
       "kind": "launch",
       "source": "producthunt",
-      "title": "3AM Super Intelligence",
-      "url": "https://www.producthunt.com/products/3am-super-intelligence",
-      "detail": "&lt;p&gt; Production incidents: investigated, proven, fixed &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/3am-super-intelligence?utm_cam",
+      "title": "Hinode",
+      "url": "https://www.producthunt.com/products/hinode",
+      "detail": "&lt;p&gt; Cloud GPUs that keep your setup and pause themselves &lt;/p&gt; &lt;p&gt; &lt;a href=\"https://www.producthunt.com/products/hinode?utm_campaign=product",
       "stats": "🚀 Product Hunt launch",
-      "when": "2026-10-16T14:08:51.000Z"
+      "when": "2026-12-18T15:43:18.000Z"
     }
   ]
 }
