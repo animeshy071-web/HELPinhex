@@ -17,6 +17,7 @@ async function fetchPrices() {
     const toPerM = (v) => {
       const n = Number(v);
       if (!Number.isFinite(n)) return null;
+      if (n < 0) return null; // OpenRouter sends -1 when the price varies, so there is no real price to show
       const perM = n * 1_000_000;
       return perM < 0.01 && perM > 0 ? Number(perM.toFixed(6)) : Number(perM.toFixed(4));
     };
