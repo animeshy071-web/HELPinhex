@@ -13,14 +13,14 @@ Checked on 23 Dec 2026 by building the site and using it in Microsoft Edge on Wi
 - **Jargon decoder:** hover a dotted word to see what it means (29 terms).
 - **Catalog:** 15 tools, 7 model families, 6 guides and 3 learning paths.
 - **Laptop checker:** pick your RAM and see which local AI models fit.
+- **Cost calculator:** estimates what an AI model would cost you per month, from OpenRouter prices.
 - **My page:** learning-path progress and saved tools stay in your browser. No account.
 - **Offline:** a page you've already visited opens without internet.
-- **Scrapers:** collect new items from GitHub, Hacker News, Product Hunt and DEV.to, and model prices from OpenRouter. Started by hand. The site shows the date of the last run.
+- **Scrapers:** collect new items from GitHub, Hacker News, Product Hunt and DEV.to, and model prices from OpenRouter. Started by hand, on your computer or with a button on GitHub. The site shows the date of the last run.
 
 ## What doesn't work yet
 
 - **The guides and workflows have no test records yet.** From Phase 2, each one will say who tested it, when, and on what computer.
-- **Cost calculator:** shows a negative price for some models (known bug).
 - **Hugging Face and hackathon scrapers:** run, but find nothing right now.
 - **Chat with HEX, Ask HEX+ and the API playground:** built, but not tested. They need your own OpenRouter key.
 
