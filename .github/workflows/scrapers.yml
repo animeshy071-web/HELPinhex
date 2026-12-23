@@ -1,0 +1,53 @@
+# Refreshes the scraped data in content/generated/. Started by hand only:
+# GitHub → Actions → scrapers → Run workflow. The daily timer comes in Phase 3.
+#
+# The results go to a new branch, never straight to main, because a scraper that
+# finds nothing still overwrites the old data with an empty list. So the owner
+# checks the numbers in a pull request first.
+
+name: scrapers
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scrapers
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # needed to push the review branch
+    steps:
+      # Actions are pinned to an exact commit, because a version tag can be moved to other code.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Run all scrapers
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # higher GitHub API limits
+        run: node scrapers/run-all.mjs
+
+      - name: Push the new data to a review branch
+        env:
+          BRANCH: content/scraped-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          git add content/generated/
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "helpinhex-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -m "content: refresh scraped data"
+          git push origin "$BRANCH"
+          echo "Pushed **$BRANCH**. Open a pull request and check that no file lost its items." >> "$GITHUB_STEP_SUMMARY"

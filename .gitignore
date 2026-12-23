@@ -18,6 +18,8 @@ functions/knowledge.json
 # Environment & secrets
 .env
 .env.*
+.dev.vars
+.dev.vars.*
 *.local
 *.key
 
