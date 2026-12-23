@@ -62,6 +62,7 @@ node scrapers/run-all.mjs       # run scrapers (from repo root)
 
 ## Security rules
 
+- **From Phase 1 on, anything touching sign-in, keys, the database or hosting needs the owner's OK before merging.** Open the pull request, explain it, and wait.
 - Never read, print, or commit secrets. Secrets live in `wrangler secret`, GitHub Secrets, or gitignored `.dev.vars`.
 - Never put API keys in frontend code. The browser may only see public values (Supabase anon key, Turnstile site key).
 - Escape all scraped/external text. Treat every `set:html` as a risk; don't add new ones with untrusted data.
