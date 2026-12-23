@@ -54,18 +54,15 @@ key needed** — the chat page detects the function automatically.
 
 ## 5. Keep it continuously fresh
 
-`workflows/freshness.yml` scrapes GitHub / HN / Product Hunt / DEV.to /
-Hugging Face / OpenRouter **every 6 hours** and commits new data.
-
-To enable GitHub Actions automation, copy `workflows/freshness.yml` into
-`.github/workflows/freshness.yml` on GitHub (or push with a personal access
-token having `workflow` scope). To push the
-fresh data live automatically, either:
+`.github/workflows/scrapers.yml` scrapes GitHub / HN / Product Hunt / DEV.to /
+Hugging Face / OpenRouter when you click **Actions → scrapers → Run workflow**, and
+pushes the new data to a branch for you to review and merge. To put the merged data
+live, either:
 
 - add a deploy hook: create `Firebase Hosting` release via CI, or simply run
   `firebase deploy --only hosting` on a schedule, or
 - keep manual: whenever you want the newest data live, run `firebase deploy --only hosting`
-  (data is already committed by the bot).
+  (after merging the data branch).
 
 To let GitHub Actions deploy for you:
 ```bash
@@ -90,7 +87,7 @@ firebase emulators:start      # hosting + function on :5000/:5001
 
 | Piece | Runs | Feeds |
 |---|---|---|
-| `scrapers/run-all.mjs` | GitHub Actions, every 6h | `content/generated/*.json` |
+| `scrapers/run-all.mjs` | GitHub Actions, started by hand | `content/generated/*.json` |
 | `scrapers/knowledge-pack.mjs` | after scrapers + every site build | `site/public/knowledge.json` + `functions/knowledge.json` |
 | Astro static site | Firebase Hosting | everything |
 | `hexAsk` function | Firebase Functions | keyless HEX answers, grounded in the knowledge pack |

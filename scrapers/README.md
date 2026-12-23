@@ -25,10 +25,12 @@ node scrapers/run-all.mjs        # from repo root
 
 ## Automation
 
-`.github/workflows/freshness.yml` runs this **every 6 hours** on GitHub Actions (free),
-plus on demand via the "Run workflow" button. It commits whatever changed under
-`content/generated/` and pushes. The site rebuilds itself from the updated JSON
-(deploy hook on push, once hosting is connected).
+`.github/workflows/scrapers.yml` runs this on GitHub Actions (free) when you click
+**Actions → scrapers → Run workflow**. It pushes the new data to a `content/scraped-…`
+branch. Open a pull request from that branch and check the numbers before merging.
+
+Known problem: a scraper that finds nothing still overwrites the old data with an empty
+list. Phase 3 fixes that and adds the daily timer (planned).
 
 The `fetchedAt` timestamp in every generated file is the honesty mechanism: the site shows it,
 so data can never pretend to be fresher than it is.

@@ -1,7 +1,7 @@
 // HELPINhex freshness engine — orchestrator
 // Runs every connector; each is isolated (one failing source never kills the others).
 // Run manually:  node scrapers/run-all.mjs
-// Runs daily via .github/workflows/freshness.yml (GitHub Actions cron — free).
+// Or on GitHub: the "Run workflow" button of .github/workflows/scrapers.yml. (Daily timer: planned, Phase 3.)
 
 const scrapers = ['./hugging-face.mjs', './github.mjs', './hackernews.mjs', './producthunt.mjs', './devto.mjs', './openrouter.mjs', './events.mjs'];
 
