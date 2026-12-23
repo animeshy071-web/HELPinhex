@@ -9,7 +9,7 @@ const models = getModels();
 const byCategory = [...new Set(tools.map((t) => t.category))];
 ---
 
-<Base title="Catalog — tools, platforms and models · HELPINhex" description="Every tool and model as a playbook card: what it is, why it matters, how to use it, what it costs, when NOT to use it.">
+<Base title="Catalog — tools, platforms and models · HELPinhex" description="Every tool and model as a playbook card: what it is, why it matters, how to use it, what it costs, when NOT to use it.">
   <section class="section">
     <div class="container">
       <h1 style="font-size:2.2rem">Catalog</h1>
@@ -28,7 +28,7 @@ const byCategory = [...new Set(tools.map((t) => t.category))];
 
       <div class="section-head mt-3">
         <h2>Model families</h2>
-        <span class="muted small">{models.length} families · live prices arrive with the Phase 2 feed</span>
+        <span class="muted small">{models.length} families</span>
       </div>
       <div class="grid">
         {models.map((m) => <ModelCard model={m} />)}

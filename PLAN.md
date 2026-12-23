@@ -1,4 +1,4 @@
-# 🧠 HELPINhex — Master Plan
+# 🧠 HELPinhex — Master Plan
 
 > **v1.0 — Oct 17, 2026** · status: ✅ approved foundation → Phase 1 building starts next
 
@@ -6,7 +6,7 @@
 
 ## 1. The one-liner
 
-> **HELPINhex is a living map of tech that catches everything new, keeps everything old, and hands every beginner a personal path through it.**
+> **HELPinhex is a living map of tech that catches everything new, keeps everything old, and hands every beginner a personal path through it.**
 
 Not a directory. Not a newsletter. A **guide that never sleeps**.
 
@@ -57,7 +57,7 @@ First user: **us.** The site must be genuinely useful deployed for personal use 
 - **Fresh Engine** — scrapers catch everything new daily, auto-classified, auto-explained.
 - **The Archive** — evergreen guides, playbooks, glossary. Written once, updated rarely. The trust layer.
 - **Path Giver** — quiz → personal learning path → progress tracking.
-- **Answer Engine** — Google gives links, HELPINhex gives a plan (see §5.1 — the centerpiece).
+- **Answer Engine** — Google gives links, HELPinhex gives a plan (see §5.1 — the centerpiece).
 
 ---
 
@@ -118,7 +118,7 @@ And gets a **sequenced workflow**, not links:
 
 ### 5.4 Later / global (Tier 3)
 
-Accounts (GitHub OAuth) · community submissions + upvotes · weekly digest email · i18n (multi-language) · visual skill-tree map · browser extension (highlight any term anywhere → HELPINhex explains it) · auto-generated starter-kit repos ("I want to build a chatbot" → generates a GitHub repo skeleton).
+Accounts (GitHub OAuth) · community submissions + upvotes · weekly digest email · i18n (multi-language) · visual skill-tree map · browser extension (highlight any term anywhere → HELPinhex explains it) · auto-generated starter-kit repos ("I want to build a chatbot" → generates a GitHub repo skeleton).
 
 ---
 
@@ -188,7 +188,7 @@ Rules:
 └───────────────────────────────┬────────────────────────────────┘
                                 │ auto-deploys on push
 ┌───────────────────── Cloudflare Pages / Vercel (free) ─────────┐
-│  HELPINhex (static + islands, PWA, offline)                     │
+│  HELPinhex (static + islands, PWA, offline)                     │
 │  personal layer: localStorage (progress, bookmarks, API key)   │
 │  Ask HEX+: browser → provider API directly (key never leaves)  │
 └────────────────────────────────────────────────────────────────┘
@@ -359,4 +359,4 @@ User accounts · comments · native mobile apps · paid tiers · community moder
 
 ---
 
-*HELPINhex — "help in hex." Like a hex editor for the world of tech: everything, laid out, readable, decoded.*
+*HELPinhex — "help in hex." Like a hex editor for the world of tech: everything, laid out, readable, decoded.*

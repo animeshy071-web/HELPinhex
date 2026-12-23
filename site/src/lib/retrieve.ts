@@ -47,7 +47,7 @@ export async function retrieve(question: string, k = 10): Promise<KnowledgeDoc[]
 export function buildContext(docs: KnowledgeDoc[]): string {
   if (!docs.length) return 'CONTEXT: (nothing relevant found in the knowledge base for this question)';
   return (
-    'CONTEXT (verified knowledge base of HELPINhex — catalog entries are human-verified; ' +
+    'CONTEXT (verified knowledge base of HELPinhex — catalog entries are human-verified; ' +
     'fresh/repo items are auto-scraped from GitHub, Hacker News, Product Hunt and DEV.to with their dates):\n' +
     docs
       .map((d, i) => {

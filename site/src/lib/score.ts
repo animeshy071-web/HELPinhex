@@ -1,4 +1,4 @@
-// HELPINhex client-side scoring — powers ⌘K search and the Answer Engine's
+// HELPinhex client-side scoring — powers ⌘K search and the Answer Engine's
 // instant mode. Zero dependencies; small, explainable, tunable.
 
 export interface SearchDocLite {

@@ -72,8 +72,8 @@ const tickerModels = [...models, ...models];
         </div>
         <div class="card" data-reveal data-reveal-delay="0.08">
           <span class="feature-icon violet"><Radar size={20} /></span>
-          <h3>Always fresh</h3>
-          <p class="muted small" set:html={linkTerms('A daily freshness engine catches new models, tools and repos the moment they drop — then explains why they matter (and when they do not).', terms)} />
+          <h3>What's new</h3>
+          <p class="muted small" set:html={linkTerms('Our scrapers collect new AI launches and repos from GitHub, Hacker News, Product Hunt and DEV.to. We run them by hand for now, and show the date of the last run.', terms)} />
         </div>
         <div class="card" data-reveal data-reveal-delay="0.16">
           <span class="feature-icon lime"><Compass size={20} /></span>
@@ -137,11 +137,11 @@ const tickerModels = [...models, ...models];
     </div>
   </section>
 
-  <!-- ============ Fresh today ============ -->
+  <!-- ============ Recent finds ============ -->
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <h2>Fresh today</h2>
+        <h2>Recent finds</h2>
         <a class="small" href="/today/">the Today page →</a>
       </div>
       <div class="grid">
@@ -157,8 +157,7 @@ const tickerModels = [...models, ...models];
         }
       </div>
       <p class="muted small mt-2" data-reveal>
-        Caught {fetched ?? '—'} by the freshness engine —
-        it runs daily on GitHub Actions, no human in the loop, no opinions. Want to build something? <a href="/ask/">Ask →</a>
+        Collected {fetched ?? '—'} by our scrapers, and not checked by a human. Want to build something? <a href="/ask/">Ask →</a>
       </p>
     </div>
   </section>

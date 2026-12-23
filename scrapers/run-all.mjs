@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — orchestrator
+// HELPinhex freshness engine — orchestrator
 // Runs every connector; each is isolated (one failing source never kills the others).
 // Run manually:  node scrapers/run-all.mjs
 // Or on GitHub: the "Run workflow" button of .github/workflows/scrapers.yml. (Daily timer: planned, Phase 3.)

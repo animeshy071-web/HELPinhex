@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — OpenRouter price feed
+// HELPinhex freshness engine — OpenRouter price feed
 // One public call → live prices + context sizes for hundreds of models.
 // This kills hardcoded prices forever: model pages read from here (fetchedAt = honesty).
 
@@ -9,7 +9,7 @@ import path from 'node:path';
 const OUT = fileURLToPath(new URL('../content/generated/prices.json', import.meta.url));
 
 async function fetchPrices() {
-  const res = await fetch('https://openrouter.ai/api/v1/models', { headers: { 'User-Agent': 'HELPINhex-freshness/1.0' } });
+  const res = await fetch('https://openrouter.ai/api/v1/models', { headers: { 'User-Agent': 'HELPinhex-freshness/1.0' } });
   if (!res.ok) throw new Error(`OpenRouter ${res.status}`);
   const json = await res.json();
   const models = (json.data ?? []).map((m) => {

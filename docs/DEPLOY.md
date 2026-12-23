@@ -1,4 +1,4 @@
-# Deploying HELPINhex to Firebase (project: `helpinhex`)
+# Deploying HELPinhex to Firebase (project: `helpinhex`)
 
 The site is static Astro output + one Firebase Function (`hexAsk`) that serves
 keyless chatbot answers. Everything below runs from the repo root.

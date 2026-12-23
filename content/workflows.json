@@ -67,7 +67,7 @@
       "free ai without account"
     ],
     "steps": [
-      { "title": "Check what your machine can run", "tool": "HELPINhex laptop checker", "how": "Match your RAM to model sizes: 8GB → 1–3B models, 16GB → 7–8B, 32GB → 13–14B.", "cost": "$0", "time": "2 min" },
+      { "title": "Check what your machine can run", "tool": "HELPinhex laptop checker", "how": "Match your RAM to model sizes: 8GB → 1–3B models, 16GB → 7–8B, 32GB → 13–14B.", "cost": "$0", "time": "2 min" },
       { "title": "Install Ollama", "tool": "Ollama", "how": "Download from ollama.com — it installs like any normal app, no terminal heroics needed for setup.", "cost": "$0", "time": "5 min", "guide": "run-ai-on-your-laptop", "toolId": "ollama" },
       { "title": "Run your first local model", "tool": "Terminal", "how": "ollama run llama3.2:3b — wait for the download, then chat. No key, no account, no internet after download.", "cost": "$0", "time": "10 min" },
       { "title": "Level up the interface", "tool": "Open WebUI (optional)", "how": "If you want a ChatGPT-style face over Ollama, install Open WebUI — or skip it; the terminal works.", "cost": "$0", "time": "15 min" }

@@ -1,6 +1,6 @@
-// HELPINhex browser-side OpenRouter client — used by Ask HEX+ and the Playground.
+// HELPinhex browser-side OpenRouter client — used by Ask HEX+ and the Playground.
 // SECURITY MODEL: the key lives in localStorage and is sent ONLY to openrouter.ai
-// from the user's own browser. It never touches any HELPINhex server (we have none).
+// from the user's own browser. It never touches any HELPinhex server (we have none).
 
 const KEY_STORE = 'hx:orkey';
 const ENDPOINT = 'https://openrouter.ai/api/v1/chat/completions';

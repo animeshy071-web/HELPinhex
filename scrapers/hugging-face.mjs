@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — Hugging Face connector
+// HELPinhex freshness engine — Hugging Face connector
 // Catches notable NEW open-weight models (filters test-repo noise with a likes/downloads floor).
 
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ const OUT = fileURLToPath(new URL('../content/generated/fresh-huggingface.json',
 
 async function fetchNewest() {
   const url = 'https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=200';
-  const res = await fetch(url, { headers: { 'User-Agent': 'HELPINhex-freshness/1.0' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'HELPinhex-freshness/1.0' } });
   if (!res.ok) throw new Error(`HF ${res.status}`);
   const all = await res.json();
   const notable = all

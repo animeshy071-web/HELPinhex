@@ -115,3 +115,29 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Study this weekend**
 - `.github/workflows/ci.yml`: why does this job get only `contents: read`?
 - `.github/workflows/scrapers.yml`: why does it push to a new branch instead of `main`?
+
+## 2026-12-23 — Phase 0, cleanup 3: honest claims
+
+**Branch:** `docs/honest-claims`
+
+**What changed**
+- The name is spelled HELPinhex everywhere (78 lines in 55 files). Nothing else changed in that commit.
+- Site text: removed claims that the scrapers run every 6 hours, daily or hourly, that prices are "live", and that scraped items are "verified". The Ask box no longer stamps workflows "verified" with the current year.
+- `README.md`: rewritten as "works today", "doesn't work yet" and "planned".
+
+**What was run, and the results**
+- `npm run build` before each commit: passed, 51 pages.
+- The built site, used in Microsoft Edge by a script: Ask, Ctrl K search, jargon hover, laptop checker, path progress after a reload, My Kit, offline page, 404 page and all internal links work.
+- Not tested: Chat with HEX, Ask HEX+ and the playground (they need an OpenRouter key), and the scraper button on GitHub.
+
+**Problems found, not fixed yet**
+- Cost calculator: 7 of its 30 paid models show a negative cost. OpenRouter sends `-1` for "price varies", and `scrapers/openrouter.mjs` treats it as a real price.
+- "Verified" labels: tool, model and guide pages, the 21 workflows and the prompts say "verified" or "tested", but there are no records of who tested them. The owner must decide.
+
+**What's left in Phase 0**
+- Dependabot and branch protection on `main`.
+- Owner: Bobby 404 page, `docs/HOW-IT-WORKS.md`.
+
+**Study this weekend**
+- `scrapers/openrouter.mjs`, `toPerM`: what goes in, what comes out, and what does it do with `-1`?
+- `site/src/components/AskBox.astro`: what does it show when no workflow matches?

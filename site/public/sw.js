@@ -1,4 +1,4 @@
-// HELPINhex service worker — Phase 1 shell
+// HELPinhex service worker — Phase 1 shell
 // cache-first for same-origin GETs, offline fallback to the cached homepage.
 const CACHE = 'hx-v1';
 const SHELL = ['/', '/ask/', '/today/', '/glossary/', '/manifest.webmanifest'];

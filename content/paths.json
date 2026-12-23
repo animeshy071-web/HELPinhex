@@ -26,7 +26,7 @@
       { "title": "Terminal 101", "description": "Open it, learn five commands (dir/ls, cd, mkdir, echo, cls/clear), and win the 'black window' fear forever.", "minutes": 20 },
       { "title": "Install VS Code", "description": "The editor everyone uses. Learn Ctrl-P, Ctrl-Shift-P, and the built-in terminal — those three keys run your life after.", "tool": "vs-code", "minutes": 15 },
       { "title": "Git basics: save-points for code", "description": "git init, git add, git commit — a time machine in three commands. You only need save-points today; branches can wait.", "minutes": 30 },
-      { "title": "GitHub account + first repo", "description": "Push your first repo (this is literally how HELPINhex itself started). Star three tools you find interesting.", "tool": "github", "minutes": 20 },
+      { "title": "GitHub account + first repo", "description": "Push your first repo (this is literally how HELPinhex itself started). Star three tools you find interesting.", "tool": "github", "minutes": 20 },
       { "title": "JSON and .env", "description": "The two file formats that run everything: data travels as JSON, secrets live in .env. Read both guides.", "guide": "keep-your-keys-safe", "minutes": 25 },
       { "title": "Where to ask for help", "description": "How to read a README, search GitHub issues, and ask a good question — the most underrated skill in tech.", "minutes": 25 }
     ]

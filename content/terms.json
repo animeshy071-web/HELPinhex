@@ -122,7 +122,7 @@
     "id": "json",
     "word": "JSON",
     "plain": "A text format that's easy for programs to read: labels and values in curly braces. The language APIs speak — requests and answers travel as JSON.",
-    "example": "{ \"name\": \"HELPINhex\", \"free\": true }",
+    "example": "{ \"name\": \"HELPinhex\", \"free\": true }",
     "related": ["api", "env-file"]
   },
   {
@@ -178,7 +178,7 @@
     "id": "pwa",
     "word": "PWA",
     "plain": "Progressive Web App — a website that can install like a phone app and work offline. Same code as the site, zero app-store hassle.",
-    "example": "Install HELPINhex from your browser menu and it opens like an app, even with bad Wi-Fi.",
+    "example": "Install HELPinhex from your browser menu and it opens like an app, even with bad Wi-Fi.",
     "related": ["localhost"]
   },
   {
