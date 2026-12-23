@@ -47,6 +47,19 @@ node scrapers/run-all.mjs       # run scrapers (from repo root)
 - Before every commit: run the build, `git status`, check no secrets / `.env` / `.dev.vars` / large files are staged.
 - Commit after every working step with prefixes: `feat:` `fix:` `docs:` `content:` `chore:` `test:`.
 
+## When to push and when to stop
+
+- **Commit** after every small change that works. The build must pass first.
+- **Push** to the working branch after every finished task and at the end of every session. Never push to `main`.
+- **When a feature is done:** open a pull request, tell the owner what to check and click, and stop until he has merged it.
+- **At every "You write" task:** stop and only give hints.
+- **At the end of a phase, stop:**
+  1. Check each "Done when" item in the PRD and show proof for each one.
+  2. List anything not finished.
+  3. Update `docs/BUILD-LOG.md`.
+  4. Ask the owner the questions he should be able to answer.
+  5. Don't start the next phase until the owner says "start Phase X".
+
 ## Security rules
 
 - Never read, print, or commit secrets. Secrets live in `wrangler secret`, GitHub Secrets, or gitignored `.dev.vars`.
