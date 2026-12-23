@@ -1,0 +1,65 @@
+# Build log
+
+One entry per work session: what changed, what was run, what's left, and what to study.
+
+## 2026-12-18 — Setup before Phase 0
+
+**Branch:** `claude/gracious-franklin-6hbn8h`
+
+**What changed**
+- `docs/PRD-TRD.md`: added the plan (PRD + TRD), then replaced it with the updated version (security hardening, working rhythm, git workflow).
+- `AGENTS.md`: first draft of the rules for AI tools. It now repeats `CLAUDE.md` (see "What's left").
+- `CLAUDE.md`: the owner's instructions for Claude Code. Replaced the first draft, which only pointed to `AGENTS.md`.
+- `.claude/settings.json`: Claude Code permissions (deny / ask lists) and a Stop hook that runs the build when files changed.
+- `docs/BUILD-LOG.md`: this log.
+
+**What was run, and the results**
+- `npm ci` and `npm run build` in `site/` (Node 22.23.5): passed, 51 pages built. Run again before every commit: passed every time.
+- PRD, `CLAUDE.md` and `settings.json` copies checked byte for byte against the uploaded files: identical.
+- The Stop hook command, run by hand: clean tree → exit 0, no build. Changed files → build ran, exit 0. Failing build (simulated with a missing npm script) → exit 2.
+- Permission rules in `.claude/settings.json`: not tested.
+- `npm audit`: 10 known vulnerabilities (2 critical: astro, vite; 3 high: sharp, zod, zod-to-ts). Not fixed yet. Most fixes need Astro 5 → 7.
+
+**Notes**
+- Commits `6bad40d` and `c1e38a0` have garbled titles (a shell quoting mistake). Their contents are correct. History was not rewritten, because the rules forbid it. Use "Squash and merge" for a clean history on `main`.
+- This cloud session has to use the branch `claude/gracious-franklin-6hbn8h`, so it doesn't follow the `feat/...` naming.
+- Every build rewrites two tracked files, `site/public/knowledge.json` and `functions/knowledge.json`. They were put back after each build. Phase 0 stops tracking them.
+
+**What's left**
+- Owner: turn on 2FA on GitHub, create a Cloudflare account, claim the `.me` domain (Student Pack), run the build on your laptop.
+- Merge this branch into `main` with a pull request.
+- Decide what happens to `AGENTS.md`, since `CLAUDE.md` now covers it.
+- Optional: make the Stop hook check `stop_hook_active`, so a build Claude can't fix doesn't keep sending it back to work.
+- Phase 0 tasks (PRD Part C).
+
+**Study this weekend**
+- `.claude/settings.json`, the Stop hook: what happens when Claude ends a turn with uncommitted changes and the build fails?
+- `.claude/settings.json`, `deny` vs `ask`: what's the difference, and why is every `git push` on the ask list?
+- `site/package.json` (`prebuild`) and `scrapers/knowledge-pack.mjs`: why does every build change `site/public/knowledge.json`?
+- `CLAUDE.md`, "How to work" rule 6: which actions must Claude ask you about before doing them?
+
+## 2026-12-23 — Moved to the laptop, setup ready to merge
+
+**Branch:** `claude/gracious-franklin-6hbn8h`
+
+**What changed**
+- `CLAUDE.md`: new section "When to push and when to stop".
+- `docs/BUILD-LOG.md`: this entry.
+
+**What was run, and the results**
+- `npm ci` and `npm run build` in `site/` on the owner's laptop (Windows 11, Node 24.20.0): passed, 51 pages built.
+- `npm audit` (run in the cloud session): 14 known vulnerabilities, 2 critical. Not fixed yet.
+
+**Decisions by the owner**
+- Phase 0 deletes `.agents/`, `skills-lock.json` and `AGENTS.md` (it repeats `CLAUDE.md`).
+- The scraper workflow gets only a manual "run" button for now. The daily timer comes in Phase 3.
+- The name is spelled **HELPinhex** everywhere.
+
+**What's left**
+- Owner: merge the setup pull request with "Squash and merge", then delete the branch.
+- Owner: 2FA on GitHub, Cloudflare account, `.me` domain.
+- Then the Phase 0 cleanup starts, on a new branch.
+
+**Study this weekend**
+- `CLAUDE.md`, "When to push and when to stop": what must happen before Phase 1 is allowed to start?
+- `workflows/freshness.yml`: why does GitHub not run this file where it is now?
