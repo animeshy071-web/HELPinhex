@@ -85,3 +85,33 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Study this weekend**
 - `scrapers/knowledge-pack.mjs`: which files go in, and what comes out?
 - `.gitignore`: why did adding the two files there not stop Git from tracking them by itself?
+
+## 2026-12-23 — Phase 0, cleanup 2: automation
+
+**Branch:** `chore/automation`
+
+**What changed**
+- `.github/workflows/ci.yml` (new): installs and builds the site on every push and pull request.
+- `.github/workflows/scrapers.yml`: moved from `workflows/freshness.yml`. Timer removed, manual button only. Results go to a `content/scraped-…` branch, never to `main`.
+- `.gitignore`: now ignores `.dev.vars` (Cloudflare's local secrets file).
+- `docs/DEPLOY.md`, `scrapers/README.md`, `scrapers/run-all.mjs`: describe the manual button instead of the 6-hour timer.
+
+**What was run, and the results**
+- `npm run build` before each commit: passed, 51 pages.
+- CI on GitHub: passed, 51 pages.
+- The scraper workflow's commands, run by hand in a throwaway copy: data landed on a new branch, `main` untouched, a run with no changes exits cleanly.
+- Not tested: the real "Run workflow" button. It only appears once the file is on `main`.
+
+**Problems found, not fixed yet**
+- All 7 scrapers overwrite old data with an empty list when they find nothing. Hugging Face and MLH events find 0 items today. Phase 3.
+- `site/src/pages/chat.astro` says the data is "scraped every 6 hours". That isn't true. Next pull request.
+- `npm audit` isn't in CI yet, because it would fail until Astro is upgraded.
+
+**What's left in Phase 0**
+- README and site claims, and the name HELPinhex everywhere.
+- Dependabot and branch protection on `main`.
+- Owner: Bobby 404 page, `docs/HOW-IT-WORKS.md`.
+
+**Study this weekend**
+- `.github/workflows/ci.yml`: why does this job get only `contents: read`?
+- `.github/workflows/scrapers.yml`: why does it push to a new branch instead of `main`?
