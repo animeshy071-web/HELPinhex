@@ -1,6 +1,6 @@
 // HELPinhex freshness engine — hackathon/events connector
 // Attempts public MLH event feeds. If MLH changes/blocks, we degrade gracefully to []
-// and the /events page falls back to its hand-verified portal list. No fake events, ever.
+// and the /events page falls back to its hand-picked portal list. No fake events, ever.
 
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

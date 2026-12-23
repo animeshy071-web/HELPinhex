@@ -13,7 +13,7 @@
     "strengths": ["General knowledge and instructions", " multimodal understanding", " huge ecosystem of tools built around it"],
     "weaknesses": ["Usage caps on free tiers", " can be confidently wrong — verify facts"],
     "bestFor": "The safe default when you're not sure what to pick — the ecosystem around GPT models means almost every tool integrates with them.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "claude",
@@ -29,7 +29,7 @@
     "strengths": ["Writing quality and tone", " careful reasoning", " popular for coding help"],
     "weaknesses": ["Free tier message limits", " less third-party tool coverage than GPT"],
     "bestFor": "Long documents, careful writing, and coding — try it when an answer needs to actually be read by humans.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "gemini",
@@ -45,7 +45,7 @@
     "strengths": ["Integration with Google's ecosystem", " multimodal (video!) input", " fast generous free tier"],
     "weaknesses": ["Naming/versioning is confusing", " answers can feel inconsistent between versions"],
     "bestFor": "Multimodal work (video understanding, screenshots) and anyone living in Google Docs/Sheets/Gmail.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "glm",
@@ -61,7 +61,7 @@
     "strengths": ["Strong price/performance", " coding and agentic variants", " open-weight options for local use"],
     "weaknesses": ["Smaller beginner ecosystem than GPT/Claude", " fewer third-party integrations"],
     "bestFor": "Budget API projects and coding assistants; the open-weight versions make it a serious local-AI option.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "llama",
@@ -77,7 +77,7 @@
     "strengths": ["The default local-AI family", " sizes for every machine", " huge fine-tune ecosystem"],
     "weaknesses": ["Behind the best closed models in raw quality", " licensing has conditions for big commercial use"],
     "bestFor": "Local, private, offline AI with Ollama — the 'ollama run llama3.2' experience is the on-ramp for a reason.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "deepseek",
@@ -93,7 +93,7 @@
     "strengths": ["Famous price/performance", " strong reasoning variants", " open weights"],
     "weaknesses": ["Less polish in apps/UX", " multimodal support behind the big closed labs"],
     "bestFor": "Cheap, good-quality API usage for text-heavy projects — and a benchmark for 'do I really need the expensive model?'",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "qwen",
@@ -109,6 +109,6 @@
     "strengths": ["Huge range of sizes and specialties", " strong multilingual ability", " open weights"],
     "weaknesses": ["So many variants it's hard to pick", " app experience outside Asia is limited"],
     "bestFor": "Local models on modest hardware and multilingual projects — one of the best 'small model' lineups.",
-    "lastVerified": "2026-10-17"
+    "verified": false
   }
 ]

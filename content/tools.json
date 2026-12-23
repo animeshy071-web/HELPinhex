@@ -20,7 +20,7 @@
     "alternatives": ["Replicate (paid, easier demos)", "Kaggle Models", "Ollama's built-in library"],
     "links": { "official": "https://huggingface.co" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "github",
@@ -43,7 +43,7 @@
     "alternatives": ["GitLab", "Codeberg"],
     "links": { "official": "https://github.com" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "openrouter",
@@ -66,7 +66,7 @@
     "alternatives": ["Direct provider APIs (OpenAI, Anthropic, Google)", "Groq (fast open models)", "Together AI"],
     "links": { "official": "https://openrouter.ai" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "ollama",
@@ -89,7 +89,7 @@
     "alternatives": ["LM Studio (point-and-click version)", "llama.cpp (the engine under everything)"],
     "links": { "official": "https://ollama.com" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "n8n",
@@ -112,7 +112,7 @@
     "alternatives": ["Zapier (easier, pricier)", "Make (middle ground)"],
     "links": { "official": "https://n8n.io" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "google-colab",
@@ -135,7 +135,7 @@
     "alternatives": ["Kaggle Notebooks (similar, generous free GPU)", "Lightning AI"],
     "links": { "official": "https://colab.research.google.com" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "capcut",
@@ -159,7 +159,7 @@
     "alternatives": ["DaVinci Resolve (pro, free)", "Clipchamp"],
     "links": { "official": "https://www.capcut.com" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "vs-code",
@@ -182,7 +182,7 @@
     "alternatives": ["Cursor (VS Code with AI first)", "Zed (fast, newer)"],
     "links": { "official": "https://code.visualstudio.com" },
     "status": "alive",
-    "lastVerified": "2026-10-17"
+    "verified": false
   },
   {
     "id": "davinci-resolve",
@@ -206,7 +206,7 @@
     "alternatives": ["CapCut (easier start)", "Premiere Pro (industry standard, subscription)", "Kdenlive (open source)"],
     "links": { "official": "https://www.blackmagicdesign.com/products/davinciresolve" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "premiere-pro",
@@ -230,7 +230,7 @@
     "alternatives": ["DaVinci Resolve (free, pro)", "Final Cut Pro (Mac, one-time)", "CapCut (free, easy)"],
     "links": { "official": "https://www.adobe.com/products/premiere.html" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "filmora",
@@ -254,7 +254,7 @@
     "alternatives": ["CapCut (free, no watermark tier)", "DaVinci Resolve (free, professional)"],
     "links": { "official": "https://filmora.wondershare.com" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "kdenlive",
@@ -278,7 +278,7 @@
     "alternatives": ["CapCut (easier)", "DaVinci Resolve (pro features)", "Shotcut (simpler open source)"],
     "links": { "official": "https://kdenlive.org" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "descript",
@@ -302,7 +302,7 @@
     "alternatives": ["Premiere text-based editing (pro, paid)", "CapCut (timeline style)", "Riverside (podcast recording + edit)"],
     "links": { "official": "https://www.descript.com" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "opus-clip",
@@ -326,7 +326,7 @@
     "alternatives": ["Vizard (similar)", "CapCut long-to-shorts", "Klap (alternative)"],
     "links": { "official": "https://www.opus.pro" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   },
   {
     "id": "veed",
@@ -350,6 +350,6 @@
     "alternatives": ["CapCut (desktop, free)", "Clipchamp (built into Windows)", "Descript (transcript editing)"],
     "links": { "official": "https://www.veed.io" },
     "status": "alive",
-    "lastVerified": "2026-10-18"
+    "verified": false
   }
 ]

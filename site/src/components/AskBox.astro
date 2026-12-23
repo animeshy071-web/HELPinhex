@@ -84,7 +84,7 @@ const chips = [
     if (!found.length) {
       return `
         <div class="card">
-          <p style="margin-top:0"><strong>No verified playbook for that yet.</strong> Two honest options:</p>
+          <p style="margin-top:0"><strong>No playbook for that yet.</strong> Two honest options:</p>
           <ul class="muted small">
             <li>Try fewer words — e.g. <em>"video editing"</em> or <em>"edit youtube videos"</em></li>
             <li>Ask HEX+ (AI mode) to compose a fresh answer for this exact question</li>
@@ -103,7 +103,7 @@ const chips = [
     const models = group(['model']);
 
     const item = (d: any, external = false) =>
-      `<li><a href="${esc(d.url)}"${external ? ' target="_blank" rel="noopener"' : ''}>${esc(d.title)}</a> <span class="badge">${esc(d.kind)}</span>${d.when ? ` <span class="muted small">· ${external ? 'dated' : 'verified'} ${esc(String(d.when).slice(0, 10))}</span>` : ''}<br><span class="muted small">${esc(d.extra || '')}</span></li>`;
+      `<li><a href="${esc(d.url)}"${external ? ' target="_blank" rel="noopener"' : ''}>${esc(d.title)}</a> <span class="badge">${esc(d.kind)}</span>${d.when ? ` <span class="muted small">· dated ${esc(String(d.when).slice(0, 10))}</span>` : ''}<br><span class="muted small">${esc(d.extra || '')}</span></li>`;
 
     let html = '<div class="card"><p style="margin-top:0"><strong>No exact playbook — but here\'s what the site knows:</strong></p><ul>';
     if (tools.length) html += tools.map((d) => item(d)).join('');

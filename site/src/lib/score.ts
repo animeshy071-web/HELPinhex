@@ -31,7 +31,7 @@ const SYN: Record<string, string[]> = {
   design: ['design', 'logo', 'poster', 'thumbnail', 'graphic', 'banner'],
 };
 
-// Words that trigger a freshness sort ("latest tools" = newest verified stuff).
+// Words that trigger a freshness sort ("latest tools" = newest dated stuff).
 const FRESH_WORDS = ['latest', 'newest', 'new', 'recent', 'fresh', 'hot', 'trending', '2025', '2026', 'right now', 'this month', 'this week'];
 // Words that hint the user wants tools specifically.
 const TOOL_WORDS = ['tool', 'tools', 'app', 'apps', 'software', 'editor', 'editors', 'platform', 'website', 'site', 'recommendation', 'recommendations'];

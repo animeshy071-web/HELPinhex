@@ -30,8 +30,8 @@ const alive = tools.filter((t) => t.status === 'alive');
           </div>
         ) : (
           <div class="card">
-            <p style="margin:0">✓ Every tool in the HELPinhex catalog is currently <strong>alive</strong> ({alive.length}/{tools.length}).
-            When one dies, it moves here — visibly, with its verified date. Directories never tell you when a tool died; we consider that the actual job.</p>
+            <p style="margin:0">No tool in the HELPinhex catalog is marked dead yet ({alive.length}/{tools.length} marked <strong>alive</strong>).
+            When one dies, it moves here — visibly. Directories never tell you when a tool died; we consider that the actual job.</p>
           </div>
         )
       }

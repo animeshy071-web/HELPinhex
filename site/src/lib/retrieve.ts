@@ -1,4 +1,4 @@
-// HEX retrieval — loads the knowledge pack (built from verified content + scraped
+// HEX retrieval — loads the knowledge pack (built from our content + scraped
 // feeds) and ranks it against the user's question using the site scorer.
 // This is what lets ANY model answer like it "knows things": context first.
 
@@ -47,7 +47,7 @@ export async function retrieve(question: string, k = 10): Promise<KnowledgeDoc[]
 export function buildContext(docs: KnowledgeDoc[]): string {
   if (!docs.length) return 'CONTEXT: (nothing relevant found in the knowledge base for this question)';
   return (
-    'CONTEXT (verified knowledge base of HELPinhex — catalog entries are human-verified; ' +
+    'CONTEXT (knowledge base of HELPinhex — catalog entries are not human-tested yet; ' +
     'fresh/repo items are auto-scraped from GitHub, Hacker News, Product Hunt and DEV.to with their dates):\n' +
     docs
       .map((d, i) => {

@@ -550,7 +550,7 @@
       "latest tools for video editing"
     ],
     "steps": [
-      { "title": "Pick the editor that matches your goal (all verified this month)", "tool": "CapCut · DaVinci Resolve · VEED", "how": "Phone clips / captions / TikTok → CapCut (free, easiest). YouTube talking-heads → CapCut or Descript (edit by transcript). Films, color, 'make it look expensive' → DaVinci Resolve (free). No install allowed → VEED in the browser. Forever-free and open source → Kdenlive.", "cost": "$0", "time": "5 min", "toolId": "capcut" },
+      { "title": "Pick the editor that matches your goal", "tool": "CapCut · DaVinci Resolve · VEED", "how": "Phone clips / captions / TikTok → CapCut (free, easiest). YouTube talking-heads → CapCut or Descript (edit by transcript). Films, color, 'make it look expensive' → DaVinci Resolve (free). No install allowed → VEED in the browser. Forever-free and open source → Kdenlive.", "cost": "$0", "time": "5 min", "toolId": "capcut" },
       { "title": "Do the rough cut first — story before sparkle", "tool": "Any of the above", "how": "Trim dead air and mistakes in timeline order. Don't touch effects yet; a tight cut beats a shiny mess every time.", "cost": "$0", "time": "30 min" },
       { "title": "Auto-captions (the highest-ROI 60 seconds in editing)", "tool": "CapCut / Descript / VEED", "how": "All three generate captions from speech in one click. 80% of social video is watched muted — captions are not optional.", "cost": "$0", "time": "5 min" },
       { "title": "Turn one video into five shorts", "tool": "Opus Clip", "how": "Paste the long video link; the AI finds the best moments, reframes vertical and adds captions. Post the top 2 by virality score.", "cost": "$0–15/mo", "time": "15 min", "toolId": "opus-clip" },
