@@ -42,7 +42,8 @@ node scrapers/run-all.mjs       # run scrapers (from repo root)
 
 ## Git rules
 
-- Never push to `main`. Work on `feat/...`, `fix/...`, `content/...`, `chore/...` branches; owner merges via Pull Request.
+- Claude does every Git step: pull, branch, commit, push, open the pull request, merge, delete the branch. Never ask the owner to type Git commands.
+- Never push to `main`. Work on `feat/...`, `fix/...`, `content/...`, `docs/...`, `chore/...` branches; changes reach `main` only through a pull request.
 - Never `git push --force`, never rewrite history, never `git reset --hard` without asking.
 - Before every commit: run the build, `git status`, check no secrets / `.env` / `.dev.vars` / large files are staged.
 - Commit after every working step with prefixes: `feat:` `fix:` `docs:` `content:` `chore:` `test:`.
@@ -51,7 +52,10 @@ node scrapers/run-all.mjs       # run scrapers (from repo root)
 
 - **Commit** after every small change that works. The build must pass first.
 - **Push** to the working branch after every finished task and at the end of every session. Never push to `main`.
-- **When a feature is done:** open a pull request, tell the owner what to check and click, and stop until he has merged it.
+- **When a pull request is ready:** wait for the build check on GitHub.
+  - It passes: Claude may squash and merge its own pull request with `gh`, delete the branch, pull `main`, and carry on with the next task.
+  - It fails: fix it first. Never merge a pull request with a failing check.
+- **Skip and write down** anything that deletes something the owner hasn't approved, costs money, or can't be undone.
 - **At every "You write" task:** stop and only give hints.
 - **At the end of a phase, stop:**
   1. Check each "Done when" item in the PRD and show proof for each one.
