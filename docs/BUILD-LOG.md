@@ -37,3 +37,29 @@ One entry per work session: what changed, what was run, what's left, and what to
 - `.claude/settings.json`, `deny` vs `ask`: what's the difference, and why is every `git push` on the ask list?
 - `site/package.json` (`prebuild`) and `scrapers/knowledge-pack.mjs`: why does every build change `site/public/knowledge.json`?
 - `CLAUDE.md`, "How to work" rule 6: which actions must Claude ask you about before doing them?
+
+## 2026-12-23 — Moved to the laptop, setup ready to merge
+
+**Branch:** `claude/gracious-franklin-6hbn8h`
+
+**What changed**
+- `CLAUDE.md`: new section "When to push and when to stop".
+- `docs/BUILD-LOG.md`: this entry.
+
+**What was run, and the results**
+- `npm ci` and `npm run build` in `site/` on the owner's laptop (Windows 11, Node 24.20.0): passed, 51 pages built.
+- `npm audit` (run in the cloud session): 14 known vulnerabilities, 2 critical. Not fixed yet.
+
+**Decisions by the owner**
+- Phase 0 deletes `.agents/`, `skills-lock.json` and `AGENTS.md` (it repeats `CLAUDE.md`).
+- The scraper workflow gets only a manual "run" button for now. The daily timer comes in Phase 3.
+- The name is spelled **HELPinhex** everywhere.
+
+**What's left**
+- Owner: merge the setup pull request with "Squash and merge", then delete the branch.
+- Owner: 2FA on GitHub, Cloudflare account, `.me` domain.
+- Then the Phase 0 cleanup starts, on a new branch.
+
+**Study this weekend**
+- `CLAUDE.md`, "When to push and when to stop": what must happen before Phase 1 is allowed to start?
+- `workflows/freshness.yml`: why does GitHub not run this file where it is now?
