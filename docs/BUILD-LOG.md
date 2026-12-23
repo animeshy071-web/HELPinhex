@@ -218,10 +218,9 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Phase 0 "Done when" check**
 - CI is green: **yes**. The build check passes on `main`.
 - README has no claim we can't show: **yes**. Every feature listed as working was used in Edge on 23 Dec, and the counts match the files in `content/`.
-- You can explain the four pieces out loud without notes: **not yet**. Only the owner can do this one.
+- Explaining the four pieces out loud: **not done, and no longer needed**. The owner took it out of the Phase 0 check, and the PRD now says so.
 
-**What's left in Phase 0**
-- Owner: explain the four pieces. The 4 study questions are in the entry "Phase 0 cleanup finished".
+**Phase 0 is done.** Phase 1 starts when the owner says "start Phase 1". The 4 study questions in the entry "Phase 0 cleanup finished" are still good practice.
 
 **Study this weekend**
 - `site/src/pages/404.astro`: when does a visitor see this page, and what does `Base` add around it?

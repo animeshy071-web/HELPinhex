@@ -752,10 +752,10 @@ Total core (Phases 0–10, excluding optional training): roughly **200–340 hou
 
 ## Phase 0 — Own it & clean the repo
 
-**Goal:** you can explain the existing machine; the repo is honest and clean.
+**Goal:** the repo is honest and clean, and you've started learning the existing machine.
 
 **Tasks**
-1. Learn the four pieces (mechanic method: input → output → what breaks → why): `site/src/lib/load.ts`; `scrapers/github.mjs`; `site/src/lib/score.ts` + `retrieve.ts`; `functions/index.js` + `site/src/lib/openrouter-client.ts`. (`docs/HOW-IT-WORKS.md` is the owner's separate work and isn't needed to finish a phase.)
+1. Learn the four pieces (mechanic method: input → output → what breaks → why): `site/src/lib/load.ts`; `scrapers/github.mjs`; `site/src/lib/score.ts` + `retrieve.ts`; `functions/index.js` + `site/src/lib/openrouter-client.ts`. (`docs/HOW-IT-WORKS.md` is the owner's separate work and isn't needed to finish a phase. Explaining the four pieces isn't needed to finish Phase 0.)
 2. Delete `/.agents/`. Move `workflows/freshness.yml` → `.github/workflows/scrapers.yml`.
 3. Stop committing build artifacts (`knowledge.json` ×2) → `.gitignore`.
 4. Turn on GitHub secret scanning + push protection, Dependabot, branch protection on `main`.
@@ -763,7 +763,7 @@ Total core (Phases 0–10, excluding optional training): roughly **200–340 hou
 6. Write the Bobby 404 page (Claude writes it): text only, *"Idjit, that page doesn't exist."*, links to the home page and Ask.
 7. Fix README: only true claims; mark everything else "planned."
 
-**Done when:** you can explain each of the four files out loud without notes; CI is green; README has no claim you can't show.
+**Done when:** CI is green; README has no claim you can't show.
 
 ## Phase 1 — Infrastructure & first deploy
 
@@ -1001,6 +1001,7 @@ Community re-tests & contributor PRs, workshop mode, embeddable widget, Hinglish
 | 8 | Frontend redesign last | Stable APIs first; UI built once | Design-first |
 | 9 | `.me` domain via Namecheap | Cheapest renewal among Pack options | `.tech` (expensive renewal) |
 | 10 | Claude writes the 404 page; HOW-IT-WORKS isn't needed to finish a phase (23 Dec 2026) | Owner's decision; the owner writes HOW-IT-WORKS separately | Both as "You write" tasks in Phase 0 |
+| 11 | Explaining the four pieces isn't needed to finish Phase 0 (23 Dec 2026) | Owner's decision | Keeping it in Phase 0's "Done when" |
 
 ## D5. Glossary (plain language)
 
