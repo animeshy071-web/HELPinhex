@@ -1,166 +1,157 @@
 {
   "source": "github",
-  "fetchedAt": "2026-10-18T13:50:34.457Z",
+  "fetchedAt": "2026-12-23T05:42:15.739Z",
   "latest": [
     {
       "kind": "repo",
       "source": "github",
-      "title": "LosaLosSantos/aurelio-finance",
-      "url": "https://github.com/LosaLosSantos/aurelio-finance",
-      "detail": "Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer.",
-      "stats": "⭐ 3953 · updated 2026-10-17",
-      "when": "2026-10-17T13:14:11Z"
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "detail": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stats": "⭐ 40538 · updated 2026-12-23",
+      "when": "2026-12-23T05:30:01Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "onehumanbeing/esp32-iphone-agent",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "detail": "Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer acc",
-      "stats": "⭐ 3072 · updated 2026-10-18",
-      "when": "2026-10-18T00:06:23Z"
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "detail": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla",
+      "stats": "⭐ 8433 · updated 2026-12-21",
+      "when": "2026-12-21T07:18:02Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "deeplethe/solid-glass",
-      "url": "https://github.com/deeplethe/solid-glass",
-      "detail": "A design system for AI applications. Material, physical, tactile, technical.",
-      "stats": "⭐ 2002 · updated 2026-10-18",
-      "when": "2026-10-18T08:47:04Z"
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "detail": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "stats": "⭐ 3160 · updated 2026-12-22",
+      "when": "2026-12-22T14:39:51Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "rociiu/talorys",
-      "url": "https://github.com/rociiu/talorys",
-      "detail": "Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx cr",
-      "stats": "⭐ 1316 · updated 2026-10-18",
-      "when": "2026-10-18T01:32:57Z"
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "detail": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stats": "⭐ 2856 · updated 2026-12-23",
+      "when": "2026-12-23T05:37:48Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "feder-cr/git-ai",
-      "url": "https://github.com/feder-cr/git-ai",
-      "detail": "Git designed for AI agents.",
-      "stats": "⭐ 1268 · updated 2026-10-16",
-      "when": "2026-10-16T23:02:12Z"
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "detail": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
+      "stats": "⭐ 1740 · updated 2026-12-23",
+      "when": "2026-12-23T01:04:39Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "trhhubsd/ARTEX",
-      "url": "https://github.com/trhhubsd/ARTEX",
-      "detail": "ARTEX，AI 自主渗透测试系统。百度 agent+ 攻防挑战赛冠军项目。",
-      "stats": "⭐ 1236 · updated 2026-10-16",
-      "when": "2026-10-16T07:32:16Z"
+      "title": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "detail": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
+      "stats": "⭐ 1381 · updated 2026-12-22",
+      "when": "2026-12-22T19:05:10Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "mw00/project-maya",
-      "url": "https://github.com/mw00/project-maya",
-      "detail": "Project Maya - run GLM-5.3-Flash (321B MoE) privately on your own GPU(s), from one card to 16, NVIDIA or AMD, Linux or Windows. Engine, serv",
-      "stats": "⭐ 1022 · updated 2026-10-16",
-      "when": "2026-10-16T22:22:14Z"
+      "title": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "detail": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "stats": "⭐ 1229 · updated 2026-12-23",
+      "when": "2026-12-23T03:00:42Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "jwuthri-cloud/Tracely-ai",
-      "url": "https://github.com/jwuthri-cloud/Tracely-ai",
-      "detail": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs tha",
-      "stats": "⭐ 985 · updated 2026-10-15",
-      "when": "2026-10-15T23:52:25Z"
+      "title": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "detail": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
+      "stats": "⭐ 1224 · updated 2026-12-14",
+      "when": "2026-12-14T19:25:22Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "outcrawlai/scout",
-      "url": "https://github.com/outcrawlai/scout",
-      "detail": "Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository.",
-      "stats": "⭐ 945 · updated 2026-10-16",
-      "when": "2026-10-16T07:57:53Z"
+      "title": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "detail": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
+      "stats": "⭐ 1037 · updated 2026-12-22",
+      "when": "2026-12-22T07:39:08Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "Tejashmakwana/motionmaxxing",
-      "url": "https://github.com/Tejashmakwana/motionmaxxing",
-      "detail": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
-      "stats": "⭐ 857 · updated 2026-10-06",
-      "when": "2026-10-06T18:20:43Z"
+      "title": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "detail": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "stats": "⭐ 883 · updated 2026-12-22",
+      "when": "2026-12-22T14:06:29Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "franzenzenhofer/big-arrow-on-the-screen",
-      "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
-      "detail": "Let your AI agents paint big arrows, boxes and text on your Mac screen. One CLI, click-through, gone by itself. Skill for Claude Code and Co",
-      "stats": "⭐ 778 · updated 2026-10-12",
-      "when": "2026-10-12T16:38:15Z"
+      "title": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "detail": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "stats": "⭐ 814 · updated 2026-12-23",
+      "when": "2026-12-23T03:15:13Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "LiCinCan/blender-ai-mcp-addon",
-      "url": "https://github.com/LiCinCan/blender-ai-mcp-addon",
-      "detail": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with OpenAI, ChatGPT, Claude, Gemini, Ollama",
-      "stats": "⭐ 736 · updated 2026-10-17",
-      "when": "2026-10-17T09:46:44Z"
+      "title": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "detail": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex A",
+      "stats": "⭐ 806 · updated 2026-12-17",
+      "when": "2026-12-17T06:05:49Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "Leonxlnx/earshot",
-      "url": "https://github.com/Leonxlnx/earshot",
-      "detail": "Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.",
-      "stats": "⭐ 733 · updated 2026-10-18",
-      "when": "2026-10-18T07:22:49Z"
+      "title": "hg552/magpie-armor",
+      "url": "https://github.com/hg552/magpie-armor",
+      "detail": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "stats": "⭐ 799 · updated 2026-12-22",
+      "when": "2026-12-22T03:14:32Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "yeyuxin777/baoyan-agent-benchmark",
-      "url": "https://github.com/yeyuxin777/baoyan-agent-benchmark",
-      "detail": "Sprix AI at 屿智同行 × 保研岛 — an open-source benchmark for AI agents in Baoyan advising and application planning.",
-      "stats": "⭐ 599 · updated 2026-10-15",
-      "when": "2026-10-15T03:41:22Z"
+      "title": "crispens/fanqiecli",
+      "url": "https://github.com/crispens/fanqiecli",
+      "detail": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+      "stats": "⭐ 689 · updated 2026-12-21",
+      "when": "2026-12-21T03:37:32Z"
     },
     {
       "kind": "repo",
       "source": "github",
-      "title": "thesysdev/open-intelligent-ui",
-      "url": "https://github.com/thesysdev/open-intelligent-ui",
-      "detail": "An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built ",
-      "stats": "⭐ 531 · updated 2026-10-17",
-      "when": "2026-10-17T18:40:14Z"
+      "title": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "detail": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies —",
+      "stats": "⭐ 640 · updated 2026-12-18",
+      "when": "2026-12-18T08:02:06Z"
     }
   ],
   "channels": [
     {
       "name": "🧠 LLMs & model tools",
-      "query": "topic:llm stars:>200 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Allm%20stars%3A%3E200%20pushed%3A%3E2026-07-20",
+      "query": "topic:llm stars:>200 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Allm%20stars%3A%3E200%20pushed%3A%3E2026-09-24",
       "items": [
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "morluto/rea",
-          "url": "https://github.com/morluto/rea",
-          "detail": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-          "stats": "⭐ 316367 · updated 2026-10-18",
-          "when": "2026-10-18T12:47:06Z"
-        },
         {
           "kind": "repo",
           "source": "github",
           "title": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
           "detail": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
-          "stats": "⭐ 283002 · updated 2026-10-15",
-          "when": "2026-10-15T19:17:01Z"
+          "stats": "⭐ 327017 · updated 2026-12-22",
+          "when": "2026-12-22T11:17:20Z"
         },
         {
           "kind": "repo",
@@ -168,105 +159,17 @@
           "title": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "detail": "The agent that grows with you",
-          "stats": "⭐ 254841 · updated 2026-10-18",
-          "when": "2026-10-18T13:48:58Z"
+          "stats": "⭐ 275559 · updated 2026-12-23",
+          "when": "2026-12-23T05:41:48Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
-          "detail": "Supercharge your AI agents with data from the web and beyond. Building the library for superintelligence. 🔥",
-          "stats": "⭐ 192651 · updated 2026-10-18",
-          "when": "2026-10-18T13:01:47Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "Significant-Gravitas/AutoGPT",
-          "url": "https://github.com/Significant-Gravitas/AutoGPT",
-          "detail": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on w",
-          "stats": "⭐ 187636 · updated 2026-10-18",
-          "when": "2026-10-18T13:41:33Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "ollama/ollama",
-          "url": "https://github.com/ollama/ollama",
-          "detail": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stats": "⭐ 183704 · updated 2026-10-18",
-          "when": "2026-10-18T06:06:02Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "f/prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "detail": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat",
-          "stats": "⭐ 173317 · updated 2026-10-18",
-          "when": "2026-10-18T03:17:54Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "huggingface/transformers",
-          "url": "https://github.com/huggingface/transformers",
-          "detail": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, ",
-          "stats": "⭐ 167814 · updated 2026-10-18",
-          "when": "2026-10-18T04:14:43Z"
-        }
-      ]
-    },
-    {
-      "name": "🤖 AI agents",
-      "query": "topic:ai-agents stars:>200 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Aai-agents%20stars%3A%3E200%20pushed%3A%3E2026-07-20",
-      "items": [
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "morluto/rea",
-          "url": "https://github.com/morluto/rea",
-          "detail": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-          "stats": "⭐ 316368 · updated 2026-10-18",
-          "when": "2026-10-18T12:47:06Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "affaan-m/ECC",
-          "url": "https://github.com/affaan-m/ECC",
-          "detail": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
-          "stats": "⭐ 283002 · updated 2026-10-15",
-          "when": "2026-10-15T19:17:01Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "detail": "The agent that grows with you",
-          "stats": "⭐ 254841 · updated 2026-10-18",
-          "when": "2026-10-18T13:48:58Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "deepseek-ai/deepseek-harness",
-          "url": "https://github.com/deepseek-ai/deepseek-harness",
-          "detail": "DeepSeek Harness: Everything is a Plugin.",
-          "stats": "⭐ 252811 · updated 2026-10-17",
-          "when": "2026-10-17T08:16:09Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "firecrawl/firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "detail": "Supercharge your AI agents with data from the web and beyond. Building the library for superintelligence. 🔥",
-          "stats": "⭐ 192651 · updated 2026-10-18",
-          "when": "2026-10-18T13:01:47Z"
+          "detail": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+          "stats": "⭐ 223200 · updated 2026-12-22",
+          "when": "2026-12-22T20:56:33Z"
         },
         {
           "kind": "repo",
@@ -274,17 +177,114 @@
           "title": "DietrichGebert/ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
           "detail": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stats": "⭐ 166680 · updated 2026-10-18",
-          "when": "2026-10-18T01:55:14Z"
+          "stats": "⭐ 218440 · updated 2026-12-14",
+          "when": "2026-12-14T17:44:57Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "langchain-ai/langchain",
-          "url": "https://github.com/langchain-ai/langchain",
-          "detail": "The agent engineering platform.",
-          "stats": "⭐ 148020 · updated 2026-10-18",
-          "when": "2026-10-18T08:25:06Z"
+          "title": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama",
+          "detail": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+          "stats": "⭐ 191108 · updated 2026-12-23",
+          "when": "2026-12-23T04:31:50Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "detail": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
+          "stats": "⭐ 188682 · updated 2026-12-23",
+          "when": "2026-12-23T05:38:51Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "detail": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat",
+          "stats": "⭐ 180603 · updated 2026-12-22",
+          "when": "2026-12-22T07:02:49Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "detail": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, ",
+          "stats": "⭐ 170172 · updated 2026-12-23",
+          "when": "2026-12-23T01:08:19Z"
+        }
+      ]
+    },
+    {
+      "name": "🤖 AI agents",
+      "query": "topic:ai-agents stars:>200 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Aai-agents%20stars%3A%3E200%20pushed%3A%3E2026-09-24",
+      "items": [
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "detail": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
+          "stats": "⭐ 327017 · updated 2026-12-22",
+          "when": "2026-12-22T11:17:20Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "detail": "DeepSeek Harness: Everything is a Plugin.",
+          "stats": "⭐ 298931 · updated 2026-12-17",
+          "when": "2026-12-17T11:51:47Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "detail": "The agent that grows with you",
+          "stats": "⭐ 275559 · updated 2026-12-23",
+          "when": "2026-12-23T05:41:48Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "detail": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+          "stats": "⭐ 223200 · updated 2026-12-22",
+          "when": "2026-12-22T20:56:33Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "detail": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stats": "⭐ 218440 · updated 2026-12-14",
+          "when": "2026-12-14T17:44:57Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "detail": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
+          "stats": "⭐ 205707 · updated 2026-12-23",
+          "when": "2026-12-23T05:37:30Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "detail": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
+          "stats": "⭐ 188682 · updated 2026-12-23",
+          "when": "2026-12-23T05:38:51Z"
         },
         {
           "kind": "repo",
@@ -292,24 +292,24 @@
           "title": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "detail": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
-          "stats": "⭐ 128098 · updated 2026-10-16",
-          "when": "2026-10-16T17:57:21Z"
+          "stats": "⭐ 164109 · updated 2026-12-20",
+          "when": "2026-12-20T21:13:47Z"
         }
       ]
     },
     {
       "name": "🏠 Local AI (Ollama & friends)",
-      "query": "topic:ollama stars:>300 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Aollama%20stars%3A%3E300%20pushed%3A%3E2026-07-20",
+      "query": "topic:ollama stars:>300 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Aollama%20stars%3A%3E300%20pushed%3A%3E2026-09-24",
       "items": [
         {
           "kind": "repo",
           "source": "github",
           "title": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
-          "detail": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stats": "⭐ 183704 · updated 2026-10-18",
-          "when": "2026-10-18T06:06:02Z"
+          "detail": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+          "stats": "⭐ 191108 · updated 2026-12-23",
+          "when": "2026-12-23T04:31:50Z"
         },
         {
           "kind": "repo",
@@ -317,8 +317,8 @@
           "title": "open-webui/open-webui",
           "url": "https://github.com/open-webui/open-webui",
           "detail": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stats": "⭐ 156052 · updated 2026-10-16",
-          "when": "2026-10-16T14:59:01Z"
+          "stats": "⭐ 161790 · updated 2026-12-23",
+          "when": "2026-12-23T03:55:31Z"
         },
         {
           "kind": "repo",
@@ -326,8 +326,26 @@
           "title": "ChatGPTNextWeb/NextChat",
           "url": "https://github.com/ChatGPTNextWeb/NextChat",
           "detail": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models",
-          "stats": "⭐ 88854 · updated 2026-10-15",
-          "when": "2026-10-15T07:27:55Z"
+          "stats": "⭐ 88981 · updated 2026-10-20",
+          "when": "2026-10-20T10:19:31Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "CherryHQ/cherry-studio",
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "detail": "Your AI workspace for models, agents, and productivity.",
+          "stats": "⭐ 54724 · updated 2026-12-23",
+          "when": "2026-12-23T05:37:56Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "LibreChat-AI/LibreChat",
+          "url": "https://github.com/LibreChat-AI/LibreChat",
+          "detail": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagent",
+          "stats": "⭐ 48501 · updated 2026-12-23",
+          "when": "2026-12-23T05:30:34Z"
         },
         {
           "kind": "repo",
@@ -335,17 +353,17 @@
           "title": "chatboxai/chatbox",
           "url": "https://github.com/chatboxai/chatbox",
           "detail": "Powerful AI Client",
-          "stats": "⭐ 42061 · updated 2026-09-24",
-          "when": "2026-09-24T14:09:13Z"
+          "stats": "⭐ 42842 · updated 2026-12-18",
+          "when": "2026-12-18T04:02:47Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "1Panel-dev/1Panel",
-          "url": "https://github.com/1Panel-dev/1Panel",
-          "detail": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform.",
-          "stats": "⭐ 37197 · updated 2026-10-16",
-          "when": "2026-10-16T09:27:51Z"
+          "title": "codewhale-hq/Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale",
+          "detail": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session recei",
+          "stats": "⭐ 41312 · updated 2026-12-23",
+          "when": "2026-12-23T05:10:43Z"
         },
         {
           "kind": "repo",
@@ -353,42 +371,33 @@
           "title": "Tencent/WeKnora",
           "url": "https://github.com/Tencent/WeKnora",
           "detail": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-          "stats": "⭐ 34588 · updated 2026-10-18",
-          "when": "2026-10-18T12:38:01Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "Zackriya-Solutions/meetily",
-          "url": "https://github.com/Zackriya-Solutions/meetily",
-          "detail": "Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built ",
-          "stats": "⭐ 31885 · updated 2026-09-15",
-          "when": "2026-09-15T18:32:32Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "1Panel-dev/MaxKB",
-          "url": "https://github.com/1Panel-dev/MaxKB",
-          "detail": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
-          "stats": "⭐ 22991 · updated 2026-10-16",
-          "when": "2026-10-16T14:02:35Z"
+          "stats": "⭐ 39868 · updated 2026-12-23",
+          "when": "2026-12-23T04:37:25Z"
         }
       ]
     },
     {
       "name": "🔎 RAG & search",
-      "query": "topic:rag stars:>100 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Arag%20stars%3A%3E100%20pushed%3A%3E2026-07-20",
+      "query": "topic:rag stars:>100 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Arag%20stars%3A%3E100%20pushed%3A%3E2026-09-24",
       "items": [
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "detail": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
+          "stats": "⭐ 164109 · updated 2026-12-20",
+          "when": "2026-12-20T21:13:47Z"
+        },
         {
           "kind": "repo",
           "source": "github",
           "title": "open-webui/open-webui",
           "url": "https://github.com/open-webui/open-webui",
           "detail": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stats": "⭐ 156052 · updated 2026-10-16",
-          "when": "2026-10-16T14:59:01Z"
+          "stats": "⭐ 161790 · updated 2026-12-23",
+          "when": "2026-12-23T03:55:31Z"
         },
         {
           "kind": "repo",
@@ -396,8 +405,8 @@
           "title": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "detail": "The agent engineering platform.",
-          "stats": "⭐ 148020 · updated 2026-10-18",
-          "when": "2026-10-18T08:25:06Z"
+          "stats": "⭐ 151113 · updated 2026-12-22",
+          "when": "2026-12-22T18:24:56Z"
         },
         {
           "kind": "repo",
@@ -405,17 +414,8 @@
           "title": "Shubhamsaboo/awesome-llm-apps",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "detail": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-          "stats": "⭐ 142185 · updated 2026-10-17",
-          "when": "2026-10-17T16:56:09Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "Graphify-Labs/graphify",
-          "url": "https://github.com/Graphify-Labs/graphify",
-          "detail": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
-          "stats": "⭐ 128099 · updated 2026-10-16",
-          "when": "2026-10-16T17:57:21Z"
+          "stats": "⭐ 148970 · updated 2026-12-23",
+          "when": "2026-12-23T02:27:31Z"
         },
         {
           "kind": "repo",
@@ -423,17 +423,17 @@
           "title": "thedotmack/claude-mem",
           "url": "https://github.com/thedotmack/claude-mem",
           "detail": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and inject",
-          "stats": "⭐ 101536 · updated 2026-10-18",
-          "when": "2026-10-18T10:21:21Z"
+          "stats": "⭐ 123887 · updated 2026-12-23",
+          "when": "2026-12-23T05:31:46Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "infiniflow/ragflow",
           "url": "https://github.com/infiniflow/ragflow",
-          "detail": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a",
-          "stats": "⭐ 92414 · updated 2026-10-17",
-          "when": "2026-10-17T13:11:26Z"
+          "detail": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "stats": "⭐ 95809 · updated 2026-12-23",
+          "when": "2026-12-23T05:41:42Z"
         },
         {
           "kind": "repo",
@@ -441,24 +441,24 @@
           "title": "PaddlePaddle/PaddleOCR",
           "url": "https://github.com/PaddlePaddle/PaddleOCR",
           "detail": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDF",
-          "stats": "⭐ 91306 · updated 2026-09-16",
-          "when": "2026-09-16T03:31:50Z"
+          "stats": "⭐ 94862 · updated 2026-12-03",
+          "when": "2026-12-03T07:14:18Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "unclecode/crawl4ai",
-          "url": "https://github.com/unclecode/crawl4ai",
-          "detail": "Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM-ready Markdown. Run it yourself, or use Crawl4AI Clo",
-          "stats": "⭐ 85757 · updated 2026-10-15",
-          "when": "2026-10-15T10:16:13Z"
+          "title": "datawhalechina/hello-agents",
+          "url": "https://github.com/datawhalechina/hello-agents",
+          "detail": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+          "stats": "⭐ 90717 · updated 2026-12-16",
+          "when": "2026-12-16T08:31:49Z"
         }
       ]
     },
     {
       "name": "🎨 Image & video gen",
-      "query": "topic:stable-diffusion stars:>500 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Astable-diffusion%20stars%3A%3E500%20pushed%3A%3E2026-07-20",
+      "query": "topic:stable-diffusion stars:>500 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Astable-diffusion%20stars%3A%3E500%20pushed%3A%3E2026-09-24",
       "items": [
         {
           "kind": "repo",
@@ -466,26 +466,26 @@
           "title": "Comfy-Org/ComfyUI",
           "url": "https://github.com/Comfy-Org/ComfyUI",
           "detail": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
-          "stats": "⭐ 138232 · updated 2026-10-18",
-          "when": "2026-10-18T13:32:33Z"
+          "stats": "⭐ 152584 · updated 2026-12-23",
+          "when": "2026-12-23T03:31:34Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "OpenMontageInc/OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "detail": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete",
+          "stats": "⭐ 90505 · updated 2026-12-18",
+          "when": "2026-12-18T17:19:47Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "unslothai/unsloth",
           "url": "https://github.com/unslothai/unsloth",
-          "detail": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4, MiniMax-H3, Gemma 4, FLUX and more.",
-          "stats": "⭐ 78213 · updated 2026-10-18",
-          "when": "2026-10-18T13:49:31Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "calesthio/OpenMontage",
-          "url": "https://github.com/calesthio/OpenMontage",
-          "detail": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge f",
-          "stats": "⭐ 69390 · updated 2026-10-16",
-          "when": "2026-10-16T15:07:33Z"
+          "detail": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "stats": "⭐ 84978 · updated 2026-12-23",
+          "when": "2026-12-23T05:40:07Z"
         },
         {
           "kind": "repo",
@@ -493,8 +493,8 @@
           "title": "mudler/LocalAI",
           "url": "https://github.com/mudler/LocalAI",
           "detail": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-          "stats": "⭐ 49619 · updated 2026-10-18",
-          "when": "2026-10-18T11:46:46Z"
+          "stats": "⭐ 51092 · updated 2026-12-23",
+          "when": "2026-12-23T04:24:43Z"
         },
         {
           "kind": "repo",
@@ -502,17 +502,17 @@
           "title": "huggingface/diffusers",
           "url": "https://github.com/huggingface/diffusers",
           "detail": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-          "stats": "⭐ 34750 · updated 2026-10-18",
-          "when": "2026-10-18T10:35:26Z"
+          "stats": "⭐ 35180 · updated 2026-12-23",
+          "when": "2026-12-23T03:18:21Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "invoke-ai/InvokeAI",
           "url": "https://github.com/invoke-ai/InvokeAI",
-          "detail": "Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create v",
-          "stats": "⭐ 28726 · updated 2026-10-18",
-          "when": "2026-10-18T11:38:46Z"
+          "detail": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to genera",
+          "stats": "⭐ 29470 · updated 2026-12-22",
+          "when": "2026-12-22T18:40:36Z"
         },
         {
           "kind": "repo",
@@ -520,8 +520,8 @@
           "title": "openvinotoolkit/openvino",
           "url": "https://github.com/openvinotoolkit/openvino",
           "detail": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-          "stats": "⭐ 11018 · updated 2026-10-17",
-          "when": "2026-10-17T18:51:35Z"
+          "stats": "⭐ 13916 · updated 2026-12-23",
+          "when": "2026-12-23T00:03:56Z"
         },
         {
           "kind": "repo",
@@ -529,15 +529,15 @@
           "title": "Acly/krita-ai-diffusion",
           "url": "https://github.com/Acly/krita-ai-diffusion",
           "detail": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
-          "stats": "⭐ 10738 · updated 2026-10-03",
-          "when": "2026-10-03T10:54:01Z"
+          "stats": "⭐ 11089 · updated 2026-12-22",
+          "when": "2026-12-22T21:14:14Z"
         }
       ]
     },
     {
       "name": "🎙️ Voice & audio",
-      "query": "topic:whisper stars:>300 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Awhisper%20stars%3A%3E300%20pushed%3A%3E2026-07-20",
+      "query": "topic:whisper stars:>300 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Awhisper%20stars%3A%3E300%20pushed%3A%3E2026-09-24",
       "items": [
         {
           "kind": "repo",
@@ -545,8 +545,8 @@
           "title": "jamiepine/voicebox",
           "url": "https://github.com/jamiepine/voicebox",
           "detail": "The open-source AI voice studio. Clone, dictate, create.",
-          "stats": "⭐ 57914 · updated 2026-10-07",
-          "when": "2026-10-07T01:17:58Z"
+          "stats": "⭐ 63471 · updated 2026-12-16",
+          "when": "2026-12-16T05:30:15Z"
         },
         {
           "kind": "repo",
@@ -554,17 +554,17 @@
           "title": "ggml-org/whisper.cpp",
           "url": "https://github.com/ggml-org/whisper.cpp",
           "detail": "Port of OpenAI's Whisper model in C/C++",
-          "stats": "⭐ 54464 · updated 2026-10-12",
-          "when": "2026-10-12T05:01:56Z"
+          "stats": "⭐ 56390 · updated 2026-12-11",
+          "when": "2026-12-11T11:43:49Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "Zackriya-Solutions/meetily",
           "url": "https://github.com/Zackriya-Solutions/meetily",
-          "detail": "Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built ",
-          "stats": "⭐ 31885 · updated 2026-09-15",
-          "when": "2026-09-15T18:32:32Z"
+          "detail": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and spea",
+          "stats": "⭐ 33641 · updated 2026-12-17",
+          "when": "2026-12-17T16:13:48Z"
         },
         {
           "kind": "repo",
@@ -572,8 +572,8 @@
           "title": "SYSTRAN/faster-whisper",
           "url": "https://github.com/SYSTRAN/faster-whisper",
           "detail": "Faster Whisper transcription with CTranslate2",
-          "stats": "⭐ 25934 · updated 2026-10-16",
-          "when": "2026-10-16T11:12:55Z"
+          "stats": "⭐ 27727 · updated 2026-12-21",
+          "when": "2026-12-21T12:13:34Z"
         },
         {
           "kind": "repo",
@@ -581,8 +581,17 @@
           "title": "m-bain/whisperX",
           "url": "https://github.com/m-bain/whisperX",
           "detail": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
-          "stats": "⭐ 24644 · updated 2026-09-26",
-          "when": "2026-09-26T20:53:59Z"
+          "stats": "⭐ 27070 · updated 2026-11-21",
+          "when": "2026-11-21T12:32:21Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "detail": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程",
+          "stats": "⭐ 24877 · updated 2026-12-23",
+          "when": "2026-12-23T04:44:42Z"
         },
         {
           "kind": "repo",
@@ -590,33 +599,24 @@
           "title": "chidiwilliams/buzz",
           "url": "https://github.com/chidiwilliams/buzz",
           "detail": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.",
-          "stats": "⭐ 22053 · updated 2026-10-17",
-          "when": "2026-10-17T09:14:59Z"
+          "stats": "⭐ 23612 · updated 2026-12-22",
+          "when": "2026-12-22T08:33:08Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "PaddlePaddle/PaddleSpeech",
-          "url": "https://github.com/PaddlePaddle/PaddleSpeech",
-          "detail": "Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, ",
-          "stats": "⭐ 12694 · updated 2026-08-12",
-          "when": "2026-08-12T01:07:51Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "QuentinFuxa/WhisperLiveKit",
-          "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
-          "detail": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
-          "stats": "⭐ 11150 · updated 2026-10-01",
-          "when": "2026-10-01T04:24:41Z"
+          "title": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "detail": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex.",
+          "stats": "⭐ 18556 · updated 2026-12-23",
+          "when": "2026-12-23T01:19:12Z"
         }
       ]
     },
     {
       "name": "🔗 Automation & n8n",
-      "query": "n8n stars:>100 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=n8n%20stars%3A%3E100%20pushed%3A%3E2026-07-20",
+      "query": "n8n stars:>100 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=n8n%20stars%3A%3E100%20pushed%3A%3E2026-09-24",
       "items": [
         {
           "kind": "repo",
@@ -624,35 +624,35 @@
           "title": "n8n-io/n8n",
           "url": "https://github.com/n8n-io/n8n",
           "detail": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
-          "stats": "⭐ 207886 · updated 2026-10-18",
-          "when": "2026-10-18T13:44:51Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "enescingoz/awesome-n8n-templates",
-          "url": "https://github.com/enescingoz/awesome-n8n-templates",
-          "detail": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and",
-          "stats": "⭐ 25998 · updated 2026-09-12",
-          "when": "2026-09-12T13:00:32Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "czlonkowski/n8n-mcp",
-          "url": "https://github.com/czlonkowski/n8n-mcp",
-          "detail": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you ",
-          "stats": "⭐ 23098 · updated 2026-10-18",
-          "when": "2026-10-18T09:32:34Z"
+          "stats": "⭐ 215016 · updated 2026-12-23",
+          "when": "2026-12-23T05:20:32Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "langbot-app/LangBot",
           "url": "https://github.com/langbot-app/LangBot",
-          "detail": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / We",
-          "stats": "⭐ 18248 · updated 2026-10-18",
-          "when": "2026-10-18T11:29:43Z"
+          "detail": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微",
+          "stats": "⭐ 26681 · updated 2026-12-23",
+          "when": "2026-12-23T05:26:21Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "czlonkowski/n8n-mcp",
+          "url": "https://github.com/czlonkowski/n8n-mcp",
+          "detail": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n",
+          "stats": "⭐ 23443 · updated 2026-12-21",
+          "when": "2026-12-21T09:43:13Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "windmill-labs/windmill",
+          "url": "https://github.com/windmill-labs/windmill",
+          "detail": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and T",
+          "stats": "⭐ 19211 · updated 2026-12-22",
+          "when": "2026-12-22T22:52:40Z"
         },
         {
           "kind": "repo",
@@ -660,8 +660,8 @@
           "title": "n8n-io/self-hosted-ai-starter-kit",
           "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
           "detail": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential",
-          "stats": "⭐ 15295 · updated 2026-10-12",
-          "when": "2026-10-12T08:50:13Z"
+          "stats": "⭐ 15453 · updated 2026-12-05",
+          "when": "2026-12-05T22:34:41Z"
         },
         {
           "kind": "repo",
@@ -669,33 +669,33 @@
           "title": "nanobrowser/nanobrowser",
           "url": "https://github.com/nanobrowser/nanobrowser",
           "detail": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.",
-          "stats": "⭐ 14110 · updated 2026-10-15",
-          "when": "2026-10-15T15:44:39Z"
+          "stats": "⭐ 14645 · updated 2026-12-04",
+          "when": "2026-12-04T13:37:49Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "Osmantic/ODS",
-          "url": "https://github.com/Osmantic/ODS",
-          "detail": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.",
-          "stats": "⭐ 7569 · updated 2026-10-18",
-          "when": "2026-10-18T10:57:33Z"
+          "title": "evolution-foundation/evolution-api",
+          "url": "https://github.com/evolution-foundation/evolution-api",
+          "detail": "Evolution API is an open-source WhatsApp integration API",
+          "stats": "⭐ 10413 · updated 2026-12-18",
+          "when": "2026-12-18T12:14:48Z"
         },
         {
           "kind": "repo",
           "source": "github",
-          "title": "czlonkowski/n8n-skills",
-          "url": "https://github.com/czlonkowski/n8n-skills",
-          "detail": "n8n skillset for Claude Code to build flawless n8n workflows",
-          "stats": "⭐ 6455 · updated 2026-10-15",
-          "when": "2026-10-15T21:35:32Z"
+          "title": "irinabuht12-oss/google-ads-meta-ads-mcp",
+          "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+          "detail": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, C",
+          "stats": "⭐ 9830 · updated 2026-10-27",
+          "when": "2026-10-27T08:57:57Z"
         }
       ]
     },
     {
       "name": "🧩 LLM frameworks",
-      "query": "topic:langchain stars:>300 pushed:>2026-07-20",
-      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Alangchain%20stars%3A%3E300%20pushed%3A%3E2026-07-20",
+      "query": "topic:langchain stars:>300 pushed:>2026-09-24",
+      "searchUrl": "https://github.com/search?type=repositories&s=stars&o=desc&q=topic%3Alangchain%20stars%3A%3E300%20pushed%3A%3E2026-09-24",
       "items": [
         {
           "kind": "repo",
@@ -703,8 +703,8 @@
           "title": "microsoft/markitdown",
           "url": "https://github.com/microsoft/markitdown",
           "detail": "Python tool for converting files and office documents to Markdown.",
-          "stats": "⭐ 190851 · updated 2026-10-04",
-          "when": "2026-10-04T03:59:52Z"
+          "stats": "⭐ 203785 · updated 2026-12-14",
+          "when": "2026-12-14T08:12:46Z"
         },
         {
           "kind": "repo",
@@ -712,8 +712,8 @@
           "title": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "detail": "The agent engineering platform.",
-          "stats": "⭐ 148020 · updated 2026-10-18",
-          "when": "2026-10-18T08:25:06Z"
+          "stats": "⭐ 151113 · updated 2026-12-22",
+          "when": "2026-12-22T18:24:56Z"
         },
         {
           "kind": "repo",
@@ -721,8 +721,8 @@
           "title": "bytedance/deer-flow",
           "url": "https://github.com/bytedance/deer-flow",
           "detail": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
-          "stats": "⭐ 84066 · updated 2026-10-18",
-          "when": "2026-10-18T13:17:02Z"
+          "stats": "⭐ 86715 · updated 2026-12-23",
+          "when": "2026-12-23T04:09:25Z"
         },
         {
           "kind": "repo",
@@ -730,8 +730,8 @@
           "title": "headroomlabs-ai/headroom",
           "url": "https://github.com/headroomlabs-ai/headroom",
           "detail": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
-          "stats": "⭐ 75722 · updated 2026-10-17",
-          "when": "2026-10-17T18:29:50Z"
+          "stats": "⭐ 82486 · updated 2026-12-23",
+          "when": "2026-12-23T05:26:59Z"
         },
         {
           "kind": "repo",
@@ -739,17 +739,8 @@
           "title": "BerriAI/litellm",
           "url": "https://github.com/BerriAI/litellm",
           "detail": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
-          "stats": "⭐ 61480 · updated 2026-10-18",
-          "when": "2026-10-18T13:12:02Z"
-        },
-        {
-          "kind": "repo",
-          "source": "github",
-          "title": "FlowiseAI/Flowise",
-          "url": "https://github.com/FlowiseAI/Flowise",
-          "detail": "Build AI Agents, Visually",
-          "stats": "⭐ 55510 · updated 2026-08-13",
-          "when": "2026-08-13T12:38:19Z"
+          "stats": "⭐ 65562 · updated 2026-12-23",
+          "when": "2026-12-23T05:41:44Z"
         },
         {
           "kind": "repo",
@@ -757,17 +748,26 @@
           "title": "langchain-ai/langgraph",
           "url": "https://github.com/langchain-ai/langgraph",
           "detail": "Build resilient agents.",
-          "stats": "⭐ 43441 · updated 2026-10-18",
-          "when": "2026-10-18T01:27:12Z"
+          "stats": "⭐ 46671 · updated 2026-12-22",
+          "when": "2026-12-22T18:54:43Z"
         },
         {
           "kind": "repo",
           "source": "github",
           "title": "langfuse/langfuse",
           "url": "https://github.com/langfuse/langfuse",
-          "detail": "🪢 Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform.",
-          "stats": "⭐ 35990 · updated 2026-10-18",
-          "when": "2026-10-18T13:10:11Z"
+          "detail": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One ope",
+          "stats": "⭐ 38954 · updated 2026-12-23",
+          "when": "2026-12-23T05:21:19Z"
+        },
+        {
+          "kind": "repo",
+          "source": "github",
+          "title": "huggingface/agents-course",
+          "url": "https://github.com/huggingface/agents-course",
+          "detail": "This repository contains the Hugging Face Agents Course. ",
+          "stats": "⭐ 36995 · updated 2026-12-01",
+          "when": "2026-12-01T00:56:11Z"
         }
       ]
     }
