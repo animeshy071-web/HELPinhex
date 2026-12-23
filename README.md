@@ -1,52 +1,74 @@
-# HELPinhex 🧠
+# HELPinhex
 
-> **A living map of tech that catches everything new, keeps everything old, and hands every beginner a personal path through it.**
+**A guide for tech beginners: say what you want to do, and get the steps in order.** Free-first, made for ordinary laptops, India-first.
 
-Not a directory. Not a newsletter. A **guide that never sleeps**.
+> **Status: in development. There is no public site yet.** It runs on your own computer (see below). The plan is in [docs/PRD-TRD.md](./docs/PRD-TRD.md); we are in Phase 0, cleaning up.
 
-- Ask a question → get a sequenced workflow (tools + steps + costs)
-- Every model, tool, platform, repo, and hardware — explained in beginner language
-- New stuff scraped daily; evergreen learning paths forever
-- Built for the person who doesn't know how to use Hugging Face, terminals, or API keys — yet
+## What works today
 
-**Status:** ✅ Phases 1–4 shipped — 43 static pages, live freshness engine, AI layer. Run it:
+Checked on 23 Dec 2026 by building the site and using it in Microsoft Edge on Windows 11.
+
+- **Ask:** type a goal and get a matching workflow with its tools, costs and times (21 workflows). If nothing matches, it searches the site.
+- **Search:** `Ctrl K` finds tools, models, guides, paths and terms.
+- **Jargon decoder:** hover a dotted word to see what it means (29 terms).
+- **Catalog:** 15 tools, 7 model families, 6 guides and 3 learning paths.
+- **Laptop checker:** pick your RAM and see which local AI models fit.
+- **My page:** learning-path progress and saved tools stay in your browser. No account.
+- **Offline:** a page you've already visited opens without internet.
+- **Scrapers:** collect new items from GitHub, Hacker News, Product Hunt and DEV.to, and model prices from OpenRouter. Started by hand. The site shows the date of the last run.
+
+## What doesn't work yet
+
+- **The guides and workflows have no test records yet.** From Phase 2, each one will say who tested it, when, and on what computer.
+- **Cost calculator:** shows a negative price for some models (known bug).
+- **Hugging Face and hackathon scrapers:** run, but find nothing right now.
+- **Chat with HEX, Ask HEX+ and the API playground:** built, but not tested. They need your own OpenRouter key.
+
+## Planned
+
+In this order. None of it exists yet.
+
+1. Public site on Cloudflare
+2. Workflows where every step says what you should see and what to do if it fails, each tested on a real computer
+3. Daily scrapers that warn when a guide may be out of date
+4. Feedback on every step
+5. Better search, including Hinglish, and routes that fit your laptop and budget
+6. HEX, an AI helper that answers only from our tested content
+7. Optional accounts, then a full redesign
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
-cd site
-npm install
-npm run dev        # dev server at http://localhost:4321
-npm run build      # static build → site/dist (deploy anywhere free)
-node scrapers/run-all.mjs   # (from repo root) refresh all live data now
+git clone https://github.com/animeshy071-web/HELPinhex.git
+cd HELPinhex/site
+npm ci
+npm run build
+npm run preview
 ```
 
-- 📋 [Master Plan (PLAN.md)](./PLAN.md) — the full product spec, architecture, and roadmap
-- 🤖 [Model Guide (docs/MODEL-GUIDE.md)](./docs/MODEL-GUIDE.md) — which AI builds what (Flash vs 5.3)
+Then open http://localhost:4321.
 
-## What shipped
+To refresh the scraped data, run this from the main folder and build again:
 
-| Phase | Delivered |
+```bash
+node scrapers/run-all.mjs
+```
+
+## What's in this repo
+
+| Folder | What it holds |
 |---|---|
-| **1 — Skeleton** | Home + Ask (instant) + catalog (8 tools, 7 model families) + 3 paths + 6 guides + 29-term glossary w/ hover decoder + ⌘K + PWA + Me dashboard (streaks, My Kit, backlog) |
-| **2 — Freshness engine** | 5 scrapers (Hugging Face, GitHub **Repo Radar**, Hacker News, OpenRouter prices, events) + daily GitHub Actions cron + live Today page + live prices on model pages |
-| **3 — Answer Engine ×4** | 20 verified workflows, live-price Compare table, laptop checker, Events portals, honest Opportunities page |
-| **4 — AI layer** | **Ask HEX+** (bring-your-own-key streaming answers, ELI5/Builder/Dev depth), first-API-call playground, 15-prompt library, 4 curated stacks, cost calculator, AI Graveyard |
+| `site/` | The website (Astro) |
+| `content/` | The guides, tools, workflows and terms, as JSON files |
+| `content/generated/` | What the scrapers collected |
+| `scrapers/` | The scrapers |
+| `functions/` | Old chat server for Firebase. Not in use; will be replaced |
+| `docs/` | The plan, build log and notes |
+| `.github/workflows/` | The build check, and the button that runs the scrapers |
 
-**Phase 5 backlog (ongoing):** hosting + domain, SEO pass (sitemap/structured data), i18n, accounts/community, per-repo activity tracking for the graveyard radar, weekly digest.
-
-**One pending item:** run `gh auth refresh --scopes workflow` once to unlock pushing the daily-cron file (`.github/workflows/freshness.yml` is ready, waiting on token scope).
-
-## Repository layout (target)
-
-```
-/site        → the Astro app (static + islands, PWA)
-/content     → data files (catalog, guides, paths, workflows, news)
-/scrapers    → data fetchers + classifiers (run by GitHub Actions daily)
-/docs        → plan, decisions, content templates
-```
-
-## Why it can run at $0
-
-Free hosting (Cloudflare Pages/Vercel) · free data sources (Hugging Face, GitHub, HN Algolia, MLH, RSS) · free automation (GitHub Actions) · personal features via browser localStorage. Optional domain later (~$12/yr).
+[PLAN.md](./PLAN.md), [docs/DEPLOY.md](./docs/DEPLOY.md) and [docs/MODEL-GUIDE.md](./docs/MODEL-GUIDE.md) are from the first version of the project. Where they disagree with the PRD, the PRD is right.
 
 ## License
 
