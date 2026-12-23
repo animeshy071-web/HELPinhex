@@ -179,3 +179,26 @@ One entry per work session: what changed, what was run, what's left, and what to
 2. `scrapers/github.mjs`: what does it save if GitHub refuses one of its searches?
 3. `site/src/lib/score.ts` and `retrieve.ts`: why does a question with the word "latest" give different results?
 4. `functions/index.js` and `site/src/lib/openrouter-client.ts`: where is the OpenRouter key kept in each one, and which is safer for visitors?
+
+## 2026-12-23 — Labels removed, Astro 5 to 7
+
+**What changed, and why**
+- **"Verified" and "tested" labels are gone** (#15), because nobody has tested that content yet. Tools and models now say `"verified": false`.
+- **New rule in `CLAUDE.md`** (#16): from Phase 1 on, anything touching sign-in, keys, the database or hosting needs the owner's OK before merging.
+- **Astro went from 5.18.2 to 7.5.3** (#17), which brings the security fixes for astro, vite, esbuild and sharp. `compressHTML: true` was added in `site/astro.config.mjs`, because Astro 7 removes the space between some words by default.
+
+**What was run, and the results**
+- `npm run build`: passed, 51 pages. The check on GitHub passed too.
+- The Astro 5 and Astro 7 builds were compared in Microsoft Edge: same text on all 51 pages, same results for every feature tried, no errors, and identical screenshots of the main pages.
+- Not tested: real AI answers in Chat with HEX, Ask HEX+ and the playground. They need an OpenRouter key.
+
+**Found, not fixed**
+- Security alerts went from 31 to 9 (2 high, 7 medium). All 9 come from `svgo`, a package Astro uses. Its newest version still needs the old packages, so we wait for an update.
+- On a phone-sized screen, `/ask/` and `/chat/` scroll sideways. They did before the upgrade too. Design is Phase 9.
+
+**What's left in Phase 0**
+- Owner: the Bobby 404 page and `docs/HOW-IT-WORKS.md`, and merging pull request #5, which is still open.
+
+**Study this weekend**
+- `site/astro.config.mjs`: what would visitors see if `compressHTML: true` was removed?
+- `site/package.json` and `site/package-lock.json`: why do we need both?
