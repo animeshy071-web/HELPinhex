@@ -304,7 +304,7 @@ Options in the Pack (each one year free): **Namecheap `.me`**, **`.tech`**, **Na
 /supabase      migrations/*.sql, RLS policies, seed.sql
 /ml            notebooks, eval sets, training scripts, model cards
 /tests         unit (score, composer, matchers), scraper fixtures, API tests
-/docs          this PRD/TRD, HOW-IT-WORKS.md (owner's own words), ADRs, runbook
+/docs          this PRD/TRD, HOW-IT-WORKS.md (owner's own words, written separately), ADRs, runbook
 /.github/workflows   ci.yml, scrapers.yml, backup.yml
 ```
 
@@ -673,7 +673,7 @@ Rule: if the fast tier gets something subtly wrong twice → move up a tier. Any
 ### Working rhythm
 
 - **Weekdays (5 days): build** with an AI coding assistant, one or two features per week.
-- **Weekends: study** what was built — explain it out loud, make one small change by hand, add a section to `docs/HOW-IT-WORKS.md`.
+- **Weekends: study** what was built — explain it out loud, make one small change by hand. `docs/HOW-IT-WORKS.md` is written separately; no phase waits for it.
 - **Weekly gate:** next week's build starts only when last week's work can be explained (input → output → what breaks → why).
 
 ### Git workflow (every session)
@@ -755,12 +755,12 @@ Total core (Phases 0–10, excluding optional training): roughly **200–340 hou
 **Goal:** you can explain the existing machine; the repo is honest and clean.
 
 **Tasks**
-1. Learn the four pieces (mechanic method: input → output → what breaks → why): `site/src/lib/load.ts`; `scrapers/github.mjs`; `site/src/lib/score.ts` + `retrieve.ts`; `functions/index.js` + `site/src/lib/openrouter-client.ts`. Write `docs/HOW-IT-WORKS.md` in your own words.
+1. Learn the four pieces (mechanic method: input → output → what breaks → why): `site/src/lib/load.ts`; `scrapers/github.mjs`; `site/src/lib/score.ts` + `retrieve.ts`; `functions/index.js` + `site/src/lib/openrouter-client.ts`. (`docs/HOW-IT-WORKS.md` is the owner's separate work and isn't needed to finish a phase.)
 2. Delete `/.agents/`. Move `workflows/freshness.yml` → `.github/workflows/scrapers.yml`.
 3. Stop committing build artifacts (`knowledge.json` ×2) → `.gitignore`.
 4. Turn on GitHub secret scanning + push protection, Dependabot, branch protection on `main`.
 5. Add `ci.yml` (install → build).
-6. **You write:** the Bobby 404 page (first change you make yourself).
+6. Write the Bobby 404 page (Claude writes it): text only, *"Idjit, that page doesn't exist."*, links to the home page and Ask.
 7. Fix README: only true claims; mark everything else "planned."
 
 **Done when:** you can explain each of the four files out loud without notes; CI is green; README has no claim you can't show.
@@ -1000,6 +1000,7 @@ Community re-tests & contributor PRs, workshop mode, embeddable widget, Hinglish
 | 7 | No fine-tuning until eval proves the need | Cheapest path to quality; explainable | Fine-tune first |
 | 8 | Frontend redesign last | Stable APIs first; UI built once | Design-first |
 | 9 | `.me` domain via Namecheap | Cheapest renewal among Pack options | `.tech` (expensive renewal) |
+| 10 | Claude writes the 404 page; HOW-IT-WORKS isn't needed to finish a phase (23 Dec 2026) | Owner's decision; the owner writes HOW-IT-WORKS separately | Both as "You write" tasks in Phase 0 |
 
 ## D5. Glossary (plain language)
 

@@ -202,3 +202,27 @@ One entry per work session: what changed, what was run, what's left, and what to
 **Study this weekend**
 - `site/astro.config.mjs`: what would visitors see if `compressHTML: true` was removed?
 - `site/package.json` and `site/package-lock.json`: why do we need both?
+
+## 2026-12-23 — Bobby 404 page, plan changes, Phase 0 check
+
+**What changed, and why**
+- **The Bobby 404 page is written** (#19): "Idjit, that page doesn't exist.", with links to the home page and Ask. Text only, same design. The owner decided that Claude writes it.
+- **`docs/HOW-IT-WORKS.md` isn't needed to finish a phase.** The owner writes it separately. `CLAUDE.md` and the PRD now say so.
+- **Claude may merge its own pull requests** once the build check passes. The owner merged that rule (#5).
+- **README:** you need Node.js 22.23.4 or newer, because Astro 7 does.
+
+**What was run, and the results**
+- `npm run build`: passed, 51 pages.
+- In Microsoft Edge: a missing page returns 404 with the new text, both links work, and it fits a phone screen. Visited pages still open with the server stopped and the network off.
+
+**Phase 0 "Done when" check**
+- CI is green: **yes**. The build check passes on `main`.
+- README has no claim we can't show: **yes**. Every feature listed as working was used in Edge on 23 Dec, and the counts match the files in `content/`.
+- You can explain the four pieces out loud without notes: **not yet**. Only the owner can do this one.
+
+**What's left in Phase 0**
+- Owner: explain the four pieces. The 4 study questions are in the entry "Phase 0 cleanup finished".
+
+**Study this weekend**
+- `site/src/pages/404.astro`: when does a visitor see this page, and what does `Base` add around it?
+- `.github/workflows/ci.yml`: what stops a broken change from reaching `main`?
