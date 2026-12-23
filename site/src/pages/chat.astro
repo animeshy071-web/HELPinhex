@@ -18,7 +18,7 @@ const knowledgeDate = feed?.fetchedAt ? feed.fetchedAt.slice(0, 10) : null;
 const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
 ---
 
-<Base title="Chat with HEX — the chatbot grounded in freshly scraped tech data" description="HEX answers from HELPINhex's verified catalog + a live feed scraped every 6 hours from GitHub, Hacker News, Product Hunt and DEV.to — with sources.">
+<Base title="Chat with HEX — the chatbot grounded in freshly scraped tech data" description="HEX answers from HELPinhex's verified catalog + a live feed scraped every 6 hours from GitHub, Hacker News, Product Hunt and DEV.to — with sources.">
   <section class="section" style="padding-bottom:0.5rem">
     <div class="container">
       <div class="section-head" style="margin-bottom:0.5rem">
@@ -142,7 +142,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
       const m: Msg = {
         role: 'assistant',
         content:
-          "I'm HEX — I answer from the HELPINhex knowledge base: the verified tool/model catalog plus a live feed scraped every 6 hours from GitHub, Hacker News, Product Hunt and DEV.to.\n\nAsk me things like:\n• latest tools for video editing\n• trending open source RAG repos this week\n• which AI models are free right now\n\nEvery answer lists its sources — tap them to read the full pages.",
+          "I'm HEX — I answer from the HELPinhex knowledge base: the verified tool/model catalog plus a live feed scraped every 6 hours from GitHub, Hacker News, Product Hunt and DEV.to.\n\nAsk me things like:\n• latest tools for video editing\n• trending open source RAG repos this week\n• which AI models are free right now\n\nEvery answer lists its sources — tap them to read the full pages.",
       };
       renderMsg(m, false);
     }
@@ -163,7 +163,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
 
     function systemPrompt(docs: KnowledgeDoc[]): string {
       return [
-        `You are HEX, the chatbot of HELPINhex — a beginner-first map of tech and AI. Today is ${today}.`,
+        `You are HEX, the chatbot of HELPinhex — a beginner-first map of tech and AI. Today is ${today}.`,
         'RULES:',
         '1. Answer using the CONTEXT below — it is freshly scraped and verified site data. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
         '2. Cite sources inline like [1], [2] matching the context numbers.',

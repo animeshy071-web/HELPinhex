@@ -91,7 +91,7 @@ function retrieve(question, k = 10) {
 function buildContext(docs) {
   if (!docs.length) return 'CONTEXT: (nothing relevant found in the knowledge base for this question)';
   return (
-    'CONTEXT (verified knowledge base of HELPINhex — catalog entries are human-verified; ' +
+    'CONTEXT (verified knowledge base of HELPinhex — catalog entries are human-verified; ' +
     'fresh/repo items are auto-scraped from GitHub, Hacker News, Product Hunt and DEV.to with their dates):\n' +
     docs
       .map((d, i) => {
@@ -124,7 +124,7 @@ exports.hexAsk = onRequest(
       const picked = model || knowledge.freeModels.find((m) => !/gemini/i.test(m)) || 'meta-llama/llama-3.3-70b-instruct:free';
       const today = new Date().toISOString().slice(0, 10);
       const system = [
-        `You are HEX, the chatbot of HELPINhex — a beginner-first map of tech and AI. Today is ${today}.`,
+        `You are HEX, the chatbot of HELPinhex — a beginner-first map of tech and AI. Today is ${today}.`,
         'RULES:',
         '1. Answer using the CONTEXT below — it is freshly scraped and verified site data. This data is your knowledge; do not lean on your own training memory when the context covers the topic.',
         '2. Cite sources inline like [1], [2] matching the context numbers.',

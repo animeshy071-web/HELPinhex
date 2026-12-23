@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — hackathon/events connector
+// HELPinhex freshness engine — hackathon/events connector
 // Attempts public MLH event feeds. If MLH changes/blocks, we degrade gracefully to []
 // and the /events page falls back to its hand-verified portal list. No fake events, ever.
 
@@ -16,7 +16,7 @@ const CANDIDATE_URLS = [
 async function tryFetchEvents() {
   for (const url of CANDIDATE_URLS) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': 'HELPINhex-freshness/1.0', Accept: 'application/json' } });
+      const res = await fetch(url, { headers: { 'User-Agent': 'HELPinhex-freshness/1.0', Accept: 'application/json' } });
       if (!res.ok) continue;
       const json = await res.json();
       const raw = Array.isArray(json) ? json : json.data ?? json.events ?? [];

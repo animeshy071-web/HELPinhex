@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — GitHub connector ("Repo Radar")
+// HELPinhex freshness engine — GitHub connector ("Repo Radar")
 // Two jobs:
 //   1. LATEST: catch brand-new AI repos (created in last 14 days, gaining stars)
 //   2. CHANNELS: keep browsable, curated-by-query lists per AI topic
@@ -11,7 +11,7 @@ import path from 'node:path';
 const OUT = fileURLToPath(new URL('../content/generated/repos.json', import.meta.url));
 const TOKEN = process.env.GITHUB_TOKEN;
 const headers = {
-  'User-Agent': 'HELPINhex-freshness/1.0',
+  'User-Agent': 'HELPinhex-freshness/1.0',
   Accept: 'application/vnd.github+json',
   ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}),
 };

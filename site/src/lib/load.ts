@@ -1,4 +1,4 @@
-// HELPINhex loaders — read the single source of truth from /content at build time.
+// HELPinhex loaders — read the single source of truth from /content at build time.
 // IMPORTANT: run all site commands from inside /site (npm run dev / build / preview).
 
 import fs from 'node:fs';
@@ -116,7 +116,7 @@ function readJson<T>(name: string): T {
   const file = path.join(contentDir, name);
   if (!fs.existsSync(file)) {
     throw new Error(
-      `[HELPINhex] Content file not found: ${file}.\n` +
+      `[HELPinhex] Content file not found: ${file}.\n` +
       `Did you run the command from inside /site? Try: cd site && npm run dev`
     );
   }

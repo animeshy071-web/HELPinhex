@@ -11,7 +11,7 @@ interface Props {
 }
 
 const {
-  title = 'HELPINhex — everything tech, decoded for beginners',
+  title = 'HELPinhex — everything tech, decoded for beginners',
   description = 'Ask what you want to make → get the tools, the steps and the path. Every AI model, tool and platform explained in plain English — always fresh, always beginner-first.',
 } = Astro.props;
 
@@ -60,7 +60,7 @@ const jsonSafe = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
     <script type="application/json" id="hx-terms" set:html={jsonSafe(terms)} />
 
     <script>
-      // ===== HELPINhex base client layer (bundled once) =====
+      // ===== HELPinhex base client layer (bundled once) =====
       import Lenis from 'lenis';
       import gsap from 'gsap';
       import { ScrollTrigger } from 'gsap/ScrollTrigger';

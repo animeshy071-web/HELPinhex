@@ -1,4 +1,4 @@
-// HELPINhex format helpers — HTML escaping + build-time jargon linking.
+// HELPinhex format helpers — HTML escaping + build-time jargon linking.
 
 import type { Term } from './types';
 

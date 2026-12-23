@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — Hacker News connector
+// HELPinhex freshness engine — Hacker News connector
 // Catches "Show HN" AI launches the day they appear (Algolia API — free, no key).
 
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ const OUT = fileURLToPath(new URL('../content/generated/fresh-hackernews.json', 
 
 async function fetchLaunches() {
   const url = 'https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=30';
-  const res = await fetch(url, { headers: { 'User-Agent': 'HELPINhex-freshness/1.0' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'HELPinhex-freshness/1.0' } });
   if (!res.ok) throw new Error(`HN ${res.status}`);
   const json = await res.json();
   const aiRe = /\bai\b|llm|gpt|agent|model|chatbot|diffusion|stable.?diffusion|open.?source/i;

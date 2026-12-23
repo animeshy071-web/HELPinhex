@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — Product Hunt connector
+// HELPinhex freshness engine — Product Hunt connector
 // Catches brand-new product launches the day they ship (official RSS — free, no key).
 
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -33,7 +33,7 @@ function firstHref(block) {
 
 async function fetchLaunches() {
   const res = await fetch('https://www.producthunt.com/feed', {
-    headers: { 'User-Agent': 'HELPINhex-freshness/1.0' },
+    headers: { 'User-Agent': 'HELPinhex-freshness/1.0' },
   });
   if (!res.ok) throw new Error(`Product Hunt ${res.status}`);
   const xml = await res.text();

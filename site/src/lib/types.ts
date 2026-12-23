@@ -1,4 +1,4 @@
-// HELPINhex content types — the data contract (see /content/README.md)
+// HELPinhex content types — the data contract (see /content/README.md)
 // Keep types loose and honest; prices never live here (Phase 2 price feed handles that).
 
 export interface Tool {

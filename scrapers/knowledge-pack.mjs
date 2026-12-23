@@ -1,4 +1,4 @@
-// HELPINhex — Knowledge Pack builder
+// HELPinhex — Knowledge Pack builder
 // Compiles the verified catalog (tools, models, guides, workflows, terms...)
 // PLUS the live scraped feeds (GitHub radar, HN, Product Hunt, DEV.to, prices)
 // into one compact RAG corpus: site/public/knowledge.json

@@ -1,6 +1,6 @@
 {
   "name": "helpinhex-functions",
-  "description": "HEX chatbot brain - keyless RAG answers over the HELPINhex knowledge pack",
+  "description": "HEX chatbot brain - keyless RAG answers over the HELPinhex knowledge pack",
   "engines": {
     "node": "20"
   },

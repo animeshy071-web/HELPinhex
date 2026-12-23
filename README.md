@@ -1,4 +1,4 @@
-# HELPINhex 🧠
+# HELPinhex 🧠
 
 > **A living map of tech that catches everything new, keeps everything old, and hands every beginner a personal path through it.**
 

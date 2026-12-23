@@ -1,4 +1,4 @@
-// HELPINhex freshness engine — DEV.to connector
+// HELPinhex freshness engine — DEV.to connector
 // Top AI articles of the week (public API — free, no key).
 
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -10,7 +10,7 @@ const OUT = fileURLToPath(new URL('../content/generated/fresh-devto.json', impor
 async function fetchArticles() {
   // top=7 → most-liked articles published in the last 7 days
   const res = await fetch('https://dev.to/api/articles?tag=ai&top=7&per_page=15', {
-    headers: { 'User-Agent': 'HELPINhex-freshness/1.0' },
+    headers: { 'User-Agent': 'HELPinhex-freshness/1.0' },
   });
   if (!res.ok) throw new Error(`DEV.to ${res.status}`);
   const json = await res.json();
